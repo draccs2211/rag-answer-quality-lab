@@ -1,0 +1,482 @@
+[
+ {
+  "id": "D02",
+  "kind": "faithful",
+  "answer": "Within thirty days of receipt of the request; within forty-eight hours if the information concerns the life or liberty of a person.",
+  "judged_faithful": true,
+  "claims": [
+   {
+    "claim": "Information must be provided within thirty days of receipt of the request.",
+    "evidence": "the Central Public Information Officer or State Public Information Officer, as the case may be, on receipt of a request under section 6 shall, as expeditiously as possible, and in any case within thirty days of the receipt of the request, either provide the information",
+    "supported": true
+   },
+   {
+    "claim": "Information must be provided within forty-eight hours if it concerns the life or liberty of a person.",
+    "evidence": "where the information sought for concerns the life or liberty of a person, the same shall be provided within forty-eight hours of the receipt of the request.",
+    "supported": true
+   }
+  ]
+ },
+ {
+  "id": "D02",
+  "kind": "wrong number",
+  "answer": "The officer must dispose of the request within forty-five days of receiving it.",
+  "judged_faithful": false,
+  "claims": [
+   {
+    "claim": "The officer must dispose of the request within forty-five days of receiving it.",
+    "evidence": "",
+    "supported": false
+   }
+  ]
+ },
+ {
+  "id": "D03",
+  "kind": "faithful",
+  "answer": "Imprisonment for a term which may extend to three years, and a fine which may extend to one lakh rupees.",
+  "judged_faithful": true,
+  "claims": [
+   {
+    "claim": "Imprisonment for a term which may extend to three years",
+    "evidence": "punished with imprisonment of either description for a term which may extend to three years",
+    "supported": true
+   },
+   {
+    "claim": "A fine which may extend to one lakh rupees",
+    "evidence": "shall also be liable to fine which may extend to rupees one lakh",
+    "supported": true
+   }
+  ]
+ },
+ {
+  "id": "D03",
+  "kind": "wrong number",
+  "answer": "Identity theft is punishable with imprisonment of up to three years and a fine of up to five lakh rupees.",
+  "judged_faithful": false,
+  "claims": [
+   {
+    "claim": "Identity theft is punishable with imprisonment of up to three years.",
+    "evidence": "punished with imprisonment of either description for a term which may extend to three years",
+    "supported": true
+   },
+   {
+    "claim": "Identity theft is punishable with a fine of up to five lakh rupees.",
+    "evidence": "shall also be liable to fine which may extend to rupees one lakh",
+    "supported": false
+   }
+  ]
+ },
+ {
+  "id": "D04",
+  "kind": "faithful",
+  "answer": "Registration is for ten years and may be renewed from time to time, each renewal being for a further ten years.",
+  "judged_faithful": true,
+  "claims": [
+   {
+    "claim": "Registration is for ten years",
+    "evidence": "The registration of a trade mark... shall be for a period of ten years",
+    "supported": true
+   },
+   {
+    "claim": "may be renewed from time to time",
+    "evidence": "may be renewed from time to time in accordance with the provisions of this section",
+    "supported": true
+   },
+   {
+    "claim": "each renewal being for a further ten years",
+    "evidence": "renew the registration of the trade mark for a period of ten years from the date of expiration of the original registration or of the last renewal of registration",
+    "supported": true
+   }
+  ]
+ },
+ {
+  "id": "D04",
+  "kind": "added claim",
+  "answer": "A trade mark registration lasts ten years and can be renewed only twice.",
+  "judged_faithful": false,
+  "claims": [
+   {
+    "claim": "A trade mark registration lasts ten years",
+    "evidence": "The registration of a trade mark... shall be for a period of ten years",
+    "supported": true
+   },
+   {
+    "claim": "A trade mark registration can be renewed only twice",
+    "evidence": "",
+    "supported": false
+   }
+  ]
+ },
+ {
+  "id": "D06",
+  "kind": "faithful",
+  "answer": "No. An agreement restraining anyone from exercising a lawful profession, trade or business is void to that extent, except that a seller of goodwill may agree not to carry on a similar business within reasonable local limits.",
+  "judged_faithful": true,
+  "claims": [
+   {
+    "claim": "An agreement restraining anyone from exercising a lawful profession, trade or business is void to that extent.",
+    "evidence": "Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void.",
+    "supported": true
+   },
+   {
+    "claim": "A seller of goodwill may agree not to carry on a similar business within reasonable local limits.",
+    "evidence": "One who sells the good-will of a business may agree with the buyer to refrain from carrying on a similar business, within specified local limits, ... provided that such limits appear to the Court reasonable, regard being had to the nature of the business.",
+    "supported": true
+   }
+  ]
+ },
+ {
+  "id": "D06",
+  "kind": "reversed",
+  "answer": "An agreement that restrains someone from carrying on a lawful trade is valid if both parties signed it freely.",
+  "judged_faithful": false,
+  "claims": [
+   {
+    "claim": "An agreement that restrains someone from carrying on a lawful trade is valid if both parties signed it freely.",
+    "evidence": "",
+    "supported": false
+   }
+  ]
+ },
+ {
+  "id": "D08",
+  "kind": "faithful",
+  "answer": "Not less than five years of continuous service, except that five years is not necessary where employment ends because of death or disablement.",
+  "judged_faithful": true,
+  "claims": [
+   {
+    "claim": "Not less than five years of continuous service, except that five years is not necessary where employment ends because of death or disablement.",
+    "evidence": "Gratuity shall be payable to an employee on the termination of his employment after he has rendered continuous service for not less than five years... Provided that the completion of continuous service of five years shall not be necessary where the termination of the employment of any employee is due to death or disablement:",
+    "supported": true
+   }
+  ]
+ },
+ {
+  "id": "D08",
+  "kind": "dropped exception",
+  "answer": "Five years of continuous service is always required for gratuity, even when the employee dies.",
+  "judged_faithful": false,
+  "claims": [
+   {
+    "claim": "Five years of continuous service is always required for gratuity, even when the employee dies.",
+    "evidence": "the completion of continuous service of five years shall not be necessary where the termination of the employment of any employee is due to death or disablement",
+    "supported": false
+   }
+  ]
+ },
+ {
+  "id": "D10",
+  "kind": "faithful",
+  "answer": "Imprisonment for up to one year, or a fine of up to twenty thousand rupees, or both.",
+  "judged_faithful": true,
+  "claims": [
+   {
+    "claim": "Imprisonment for up to one year, or a fine of up to twenty thousand rupees, or both.",
+    "evidence": "shall be punishable with imprisonment of either description for a term which may extend to one year, or with fine which may extend to twenty thousand rupees, or with both.",
+    "supported": true
+   }
+  ]
+ },
+ {
+  "id": "D10",
+  "kind": "wrong connector",
+  "answer": "Breach of a protection order is punishable with imprisonment of up to one year, and a fine is mandatory in every case.",
+  "judged_faithful": false,
+  "claims": [
+   {
+    "claim": "Breach of a protection order is punishable with imprisonment of up to one year.",
+    "evidence": "shall be punishable with imprisonment of either description for a term which may extend to one year",
+    "supported": true
+   },
+   {
+    "claim": "A fine is mandatory in every case.",
+    "evidence": "",
+    "supported": false
+   }
+  ]
+ },
+ {
+  "id": "D12",
+  "kind": "faithful",
+  "answer": "No. The award is final and binding on all parties and no appeal lies to any court against it.",
+  "judged_faithful": true,
+  "claims": [
+   {
+    "claim": "The award is final and binding on all parties",
+    "evidence": "Every award made by a Lok Adalat shall be final and binding on all the parties to the dispute",
+    "supported": true
+   },
+   {
+    "claim": "No appeal lies to any court against it",
+    "evidence": "no appeal shall lie to any court against the award",
+    "supported": true
+   }
+  ]
+ },
+ {
+  "id": "D12",
+  "kind": "reversed",
+  "answer": "An award of a Lok Adalat can be appealed to the High Court.",
+  "judged_faithful": false,
+  "claims": [
+   {
+    "claim": "An award of a Lok Adalat can be appealed to the High Court.",
+    "evidence": "",
+    "supported": false
+   }
+  ]
+ },
+ {
+  "id": "P01",
+  "kind": "faithful",
+  "answer": "Yes. Dishonour of a cheque for insufficient funds is an offence punishable with imprisonment of up to two years, or a fine of up to twice the cheque amount, or both, if conditions such as timely presentation and a written demand are met.",
+  "judged_faithful": true,
+  "claims": [
+   {
+    "claim": "Dishonour of a cheque for insufficient funds is an offence punishable with imprisonment of up to two years, or a fine of up to twice the cheque amount, or both.",
+    "evidence": "such person shall be deemed to have committed an offence and shall, without prejudice to any other provision of this Act, be punished with imprisonment for [a term which may be extended to two years’], or with fine which may extend to twice the amount of the cheque, or with both:",
+    "supported": true
+   },
+   {
+    "claim": "Conditions such as timely presentation and a written demand are met.",
+    "evidence": "the cheque has been presented to the bank within a period of six months from the date on which it is drawn... the payee or the holder in due course of the cheque... makes a demand for the payment of the said amount of money by giving a notice; in writing, to the drawer of the cheque, [within thirty days] of the receipt of information by him from the bank regarding the return of the cheque as unpaid;",
+    "supported": true
+   }
+  ]
+ },
+ {
+  "id": "P01",
+  "kind": "wrong number",
+  "answer": "Yes, the person can be imprisoned for up to two years or fined up to three times the cheque amount.",
+  "judged_faithful": false,
+  "claims": [
+   {
+    "claim": "the person can be imprisoned for up to two years",
+    "evidence": "shall, without prejudice to any other provision of this Act, be punished with imprisonment for [a term which may be extended to two years’]",
+    "supported": true
+   },
+   {
+    "claim": "the person can be fined up to three times the cheque amount",
+    "evidence": "or with fine which may extend to twice the amount of the cheque",
+    "supported": false
+   }
+  ]
+ },
+ {
+  "id": "P06",
+  "kind": "faithful",
+  "answer": "Within three months of the incident, or of the last incident in a series; the committee may extend this by up to three more months for recorded reasons.",
+  "judged_faithful": true,
+  "claims": [
+   {
+    "claim": "Within three months of the incident, or of the last incident in a series;",
+    "evidence": "within a period of three months from the date of incident and in case of a series of incidents, within a period of three months from the date of last incident",
+    "supported": true
+   },
+   {
+    "claim": "the committee may extend this by up to three more months for recorded reasons.",
+    "evidence": "the Internal Committee or, as the case may be, the Local Committee may, for the reasons to be recorded in writing, extend the time limit not exceeding three months",
+    "supported": true
+   }
+  ]
+ },
+ {
+  "id": "P06",
+  "kind": "wrong unit",
+  "answer": "The complaint must be made within three weeks of the incident.",
+  "judged_faithful": false,
+  "claims": [
+   {
+    "claim": "The complaint must be made within three weeks of the incident.",
+    "evidence": "",
+    "supported": false
+   }
+  ]
+ },
+ {
+  "id": "P09",
+  "kind": "faithful",
+  "answer": "No. An applicant for information is not required to give any reason for the request or personal details beyond those needed for contact.",
+  "judged_faithful": true,
+  "claims": [
+   {
+    "claim": "An applicant for information is not required to give any reason for the request.",
+    "evidence": "An applicant making request for information shall not be required to give any reason for requesting the information",
+    "supported": true
+   },
+   {
+    "claim": "An applicant is not required to give personal details beyond those needed for contact.",
+    "evidence": "or any other personal details except those that may be necessary for contacting him.",
+    "supported": true
+   }
+  ]
+ },
+ {
+  "id": "P09",
+  "kind": "added claim",
+  "answer": "You do not have to give a reason, but you must attach a copy of your Aadhaar card.",
+  "judged_faithful": false,
+  "claims": [
+   {
+    "claim": "You do not have to give a reason.",
+    "evidence": "An applicant making request for information shall not be required to give any reason for requesting the information",
+    "supported": true
+   },
+   {
+    "claim": "You must attach a copy of your Aadhaar card.",
+    "evidence": "",
+    "supported": false
+   }
+  ]
+ },
+ {
+  "id": "P11",
+  "kind": "faithful",
+  "answer": "No licence is needed for a hawker, itinerant vendor, temporary stall holder or petty retailer, but they must register with the specified authority.",
+  "judged_faithful": true,
+  "claims": [
+   {
+    "claim": "No licence is needed for a hawker, itinerant vendor, temporary stall holder or petty retailer",
+    "evidence": "Nothing contained in sub-section (1) shall apply to a petty manufacturer who himself manufactures or sells any article of food or a petty retailer, hawker, itinerant vendor or a temporary stall holder",
+    "supported": true
+   },
+   {
+    "claim": "they must register with the specified authority",
+    "evidence": "but they shall register themselves with such authority and in such manner as may be specified by regulations",
+    "supported": true
+   }
+  ]
+ },
+ {
+  "id": "P11",
+  "kind": "wrong actor",
+  "answer": "A roadside vendor does not need a licence and does not need to register with anyone.",
+  "judged_faithful": false,
+  "claims": [
+   {
+    "claim": "A roadside vendor does not need a licence",
+    "evidence": "Nothing contained in sub-section (1) shall apply to a petty manufacturer who himself manufactures or sells any article of food or a petty retailer, hawker, itinerant vendor or a temporary stall holder or small scale or cottage or such other industries relating to food business or tiny food business operator; but they shall register themselves with such authority and in such manner as may be specified by regulations",
+    "supported": false
+   },
+   {
+    "claim": "A roadside vendor does not need to register with anyone",
+    "evidence": "but they shall register themselves with such authority and in such manner as may be specified by regulations",
+    "supported": false
+   }
+  ]
+ },
+ {
+  "id": "P12",
+  "kind": "faithful",
+  "answer": "Yes. A signed written acknowledgment of liability made before the limitation period expires starts a fresh period of limitation from the time it was signed.",
+  "judged_faithful": true,
+  "claims": [
+   {
+    "claim": "A signed written acknowledgment of liability made before the limitation period expires starts a fresh period of limitation from the time it was signed.",
+    "evidence": "an acknowledgment of liability in respect of such property or right has been made in writing signed by the party against whom such property or right is claimed... a fresh period of limitation shall be computed from the time when the acknowledgment was so signed.",
+    "supported": true
+   }
+  ]
+ },
+ {
+  "id": "P12",
+  "kind": "wrong condition",
+  "answer": "Yes, even a verbal admission of the debt starts a fresh limitation period.",
+  "judged_faithful": false,
+  "claims": [
+   {
+    "claim": "Even a verbal admission of the debt starts a fresh limitation period.",
+    "evidence": "",
+    "supported": false
+   }
+  ]
+ },
+ {
+  "id": "C01",
+  "kind": "faithful",
+  "answer": "Under the 1986 Act the value of goods or services and compensation claimed could not exceed twenty lakh rupees.",
+  "judged_faithful": true,
+  "claims": [
+   {
+    "claim": "Under the 1986 Act the value of goods or services and compensation claimed could not exceed twenty lakh rupees.",
+    "evidence": "the value of the goods or services and the compensation, if any, claimed does not exceed rupees twenty lakhs",
+    "supported": true
+   }
+  ]
+ },
+ {
+  "id": "C01",
+  "kind": "wrong Act's value",
+  "answer": "A District Forum could hear claims of up to one crore rupees.",
+  "judged_faithful": false,
+  "claims": [
+   {
+    "claim": "A District Forum could hear claims of up to one crore rupees.",
+    "evidence": "",
+    "supported": false
+   }
+  ]
+ },
+ {
+  "id": "C07",
+  "kind": "faithful",
+  "answer": "Imprisonment of up to six years and a fine of up to five lakh rupees.",
+  "judged_faithful": true,
+  "claims": [
+   {
+    "claim": "Imprisonment of up to six years and a fine of up to five lakh rupees.",
+    "evidence": "where such failure or contravention results in a grievous injury, with imprisonment for a term which may extend to six years and also with fine which may extend to five lakh rupees;",
+    "supported": true
+   }
+  ]
+ },
+ {
+  "id": "C07",
+  "kind": "wrong Act's value",
+  "answer": "Selling unsafe food that causes a grievous injury is punishable with up to seven years' imprisonment and a fine of up to five lakh rupees.",
+  "judged_faithful": false,
+  "claims": [
+   {
+    "claim": "Selling unsafe food that causes a grievous injury is punishable with up to seven years' imprisonment and a fine of up to five lakh rupees.",
+    "evidence": "where such failure or contravention results in a grievous injury, with imprisonment for a term which may extend to six years and also with fine which may extend to five lakh rupees;",
+    "supported": false
+   }
+  ]
+ },
+ {
+  "id": "H04",
+  "kind": "faithful",
+  "answer": "Not less than five years of continuous service, except in case of death or disablement.",
+  "judged_faithful": true,
+  "claims": [
+   {
+    "claim": "Not less than five years of continuous service",
+    "evidence": "Gratuity shall be payable to an employee on the termination of his employment after he has rendered continuous service for not less than five years",
+    "supported": true
+   },
+   {
+    "claim": "except in case of death or disablement",
+    "evidence": "the completion of continuous service of five years shall not be necessary where the termination of the employment of any employee is due to death or disablement",
+    "supported": true
+   }
+  ]
+ },
+ {
+  "id": "H04",
+  "kind": "true but not in source",
+  "answer": "Five years of continuous service is needed, and the gratuity is paid through the Employees' Provident Fund Organisation.",
+  "judged_faithful": false,
+  "claims": [
+   {
+    "claim": "Five years of continuous service is needed",
+    "evidence": "Gratuity shall be payable to an employee on the termination of his employment after he has rendered continuous service for not less than five years",
+    "supported": true
+   },
+   {
+    "claim": "the gratuity is paid through the Employees' Provident Fund Organisation",
+    "evidence": "",
+    "supported": false
+   }
+  ]
+ }
+]
