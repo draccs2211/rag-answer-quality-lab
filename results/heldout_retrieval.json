@@ -1,0 +1,5010 @@
+{
+ "fixed + bm25": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "contract-1872#227",
+     "contract-1872#228"
+    ],
+    [
+     "negotiable-instruments-1881#83",
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "negotiable-instruments-1881#134",
+     "negotiable-instruments-1881#135"
+    ],
+    [
+     "negotiable-instruments-1881#4"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#4"
+    ],
+    [
+     "special-marriage-1954#13"
+    ],
+    [
+     "contract-1872#29",
+     "contract-1872#30"
+    ],
+    [
+     "negotiable-instruments-1881#50",
+     "negotiable-instruments-1881#51"
+    ],
+    [
+     "negotiable-instruments-1881#49",
+     "negotiable-instruments-1881#50"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#15",
+     "sexual-harassment-workplace-2013#16"
+    ],
+    [
+     "domestic-violence-2005#3",
+     "domestic-violence-2005#4",
+     "domestic-violence-2005#5"
+    ],
+    [
+     "competition-2002#53",
+     "competition-2002#53A"
+    ],
+    [
+     "right-to-information-2005#10"
+    ],
+    [
+     "right-to-information-2005#20",
+     "right-to-information-2005#21",
+     "right-to-information-2005#22"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.125,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "arbitration-1996#42A",
+     "arbitration-1996#42B",
+     "arbitration-1996#43"
+    ],
+    [
+     "food-safety-2006#71"
+    ],
+    [
+     "information-technology-2000#60",
+     "information-technology-2000#61"
+    ],
+    [
+     "food-safety-2006#71",
+     "food-safety-2006#72"
+    ],
+    [
+     "copyright-1957#59",
+     "copyright-1957#60"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "real-estate-2016#71"
+    ],
+    [
+     "competition-2002#66"
+    ],
+    [
+     "consumer-protection-2019#106",
+     "consumer-protection-2019#107"
+    ],
+    [
+     "competition-2002#66"
+    ],
+    [
+     "competition-2002#66"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#28A",
+     "hindu-marriage-1955#29"
+    ],
+    [
+     "special-marriage-1954#15"
+    ],
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "special-marriage-1954#41",
+     "special-marriage-1954#42",
+     "special-marriage-1954#43"
+    ],
+    [
+     "hindu-marriage-1955#29",
+     "hindu-marriage-1955#30"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#94",
+     "negotiable-instruments-1881#95"
+    ],
+    [
+     "negotiable-instruments-1881#93",
+     "negotiable-instruments-1881#94"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "negotiable-instruments-1881#72",
+     "negotiable-instruments-1881#73",
+     "negotiable-instruments-1881#74"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "contract-1872#227",
+     "contract-1872#228"
+    ],
+    [
+     "contract-1872#37",
+     "contract-1872#38"
+    ],
+    [
+     "contract-1872#21",
+     "contract-1872#22",
+     "contract-1872#23"
+    ],
+    [
+     "contract-1872#226",
+     "contract-1872#227"
+    ],
+    [
+     "contract-1872#10",
+     "contract-1872#11"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#14"
+    ],
+    [
+     "consumer-protection-1986#11"
+    ],
+    [
+     "consumer-protection-1986#17",
+     "consumer-protection-1986#17A"
+    ],
+    [
+     "consumer-protection-2019#34"
+    ],
+    [
+     "consumer-protection-2019#47"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  }
+ ],
+ "fixed + bm25 + rewrite": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "information-technology-2000#81",
+     "information-technology-2000#81A"
+    ],
+    [
+     "information-technology-2000#81A"
+    ],
+    [
+     "negotiable-instruments-1881#142A"
+    ],
+    [
+     "negotiable-instruments-1881#138",
+     "negotiable-instruments-1881#139",
+     "negotiable-instruments-1881#140",
+     "negotiable-instruments-1881#141"
+    ],
+    [
+     "negotiable-instruments-1881#142"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.25,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "minimum-wages-1948#22E",
+     "minimum-wages-1948#22F"
+    ],
+    [
+     "minimum-wages-1948#12",
+     "minimum-wages-1948#13"
+    ],
+    [
+     "minimum-wages-1948#15",
+     "minimum-wages-1948#16",
+     "minimum-wages-1948#17"
+    ],
+    [
+     "minimum-wages-1948#14",
+     "minimum-wages-1948#15"
+    ],
+    [
+     "gratuity-1972#4"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.1111111111111111,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#15",
+     "sexual-harassment-workplace-2013#16"
+    ],
+    [
+     "right-to-information-2005#20",
+     "right-to-information-2005#21",
+     "right-to-information-2005#22"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "right-to-information-2005#20"
+    ],
+    [
+     "right-to-information-2005#26"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "arbitration-1996#42A",
+     "arbitration-1996#42B",
+     "arbitration-1996#43"
+    ],
+    [
+     "food-safety-2006#71"
+    ],
+    [
+     "information-technology-2000#60",
+     "information-technology-2000#61"
+    ],
+    [
+     "food-safety-2006#71",
+     "food-safety-2006#72"
+    ],
+    [
+     "copyright-1957#59",
+     "copyright-1957#60"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "real-estate-2016#71"
+    ],
+    [
+     "competition-2002#66"
+    ],
+    [
+     "consumer-protection-2019#106",
+     "consumer-protection-2019#107"
+    ],
+    [
+     "consumer-protection-1986#1",
+     "consumer-protection-1986#2"
+    ],
+    [
+     "competition-2002#66"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#29",
+     "hindu-marriage-1955#30"
+    ],
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "hindu-marriage-1955#28A",
+     "hindu-marriage-1955#29"
+    ],
+    [
+     "special-marriage-1954#15"
+    ],
+    [
+     "hindu-marriage-1955#5",
+     "hindu-marriage-1955#6",
+     "hindu-marriage-1955#7"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "information-technology-2000#81",
+     "information-technology-2000#81A"
+    ],
+    [
+     "information-technology-2000#81A"
+    ],
+    [
+     "negotiable-instruments-1881#138",
+     "negotiable-instruments-1881#139",
+     "negotiable-instruments-1881#140",
+     "negotiable-instruments-1881#141"
+    ],
+    [
+     "negotiable-instruments-1881#94",
+     "negotiable-instruments-1881#95"
+    ],
+    [
+     "negotiable-instruments-1881#142A"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "contract-1872#227",
+     "contract-1872#228"
+    ],
+    [
+     "real-estate-2016#43"
+    ],
+    [
+     "contract-1872#47",
+     "contract-1872#48"
+    ],
+    [
+     "contract-1872#10",
+     "contract-1872#11"
+    ],
+    [
+     "sale-of-goods-1930#62",
+     "sale-of-goods-1930#63",
+     "sale-of-goods-1930#64"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.1,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#1",
+     "sexual-harassment-workplace-2013#2"
+    ],
+    [
+     "sexual-harassment-workplace-2013#2",
+     "sexual-harassment-workplace-2013#3"
+    ],
+    [
+     "sexual-harassment-workplace-2013#25"
+    ],
+    [
+     "sexual-harassment-workplace-2013#19",
+     "sexual-harassment-workplace-2013#20"
+    ],
+    [
+     "sexual-harassment-workplace-2013#9"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.2,
+   "evidence@5": 1.0
+  }
+ ],
+ "fixed + dense": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "negotiable-instruments-1881#130",
+     "negotiable-instruments-1881#131"
+    ],
+    [
+     "negotiable-instruments-1881#6"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#5",
+     "negotiable-instruments-1881#6"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.25,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "payment-of-wages-1936#2"
+    ],
+    [
+     "payment-of-wages-1936#15"
+    ],
+    [
+     "gratuity-1972#7"
+    ],
+    [
+     "gratuity-1972#9"
+    ],
+    [
+     "maternity-benefit-1961#17"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#1",
+     "right-to-information-2005#2"
+    ],
+    [
+     "right-to-information-2005#18"
+    ],
+    [
+     "right-to-information-2005#24"
+    ],
+    [
+     "right-to-information-2005#8",
+     "right-to-information-2005#9"
+    ],
+    [
+     "right-to-information-2005#24"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.16666666666666666,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "limitation-1963#1",
+     "limitation-1963#2"
+    ],
+    [
+     "minimum-wages-1948#3"
+    ],
+    [
+     "equal-remuneration-1976#10"
+    ],
+    [
+     "gratuity-1972#4A",
+     "gratuity-1972#5"
+    ],
+    [
+     "competition-2002#64"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-2019#1",
+     "consumer-protection-2019#2"
+    ],
+    [
+     "consumer-protection-1986#1",
+     "consumer-protection-1986#2"
+    ],
+    [
+     "consumer-protection-1986#29",
+     "consumer-protection-1986#29A"
+    ],
+    [
+     "consumer-protection-2019#106",
+     "consumer-protection-2019#107"
+    ],
+    [
+     "consumer-protection-1986#12",
+     "consumer-protection-1986#13"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.16666666666666666,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#29",
+     "hindu-marriage-1955#30"
+    ],
+    [
+     "special-marriage-1954#1",
+     "special-marriage-1954#2"
+    ],
+    [
+     "hindu-marriage-1955#1",
+     "hindu-marriage-1955#2"
+    ],
+    [
+     "special-marriage-1954#21",
+     "special-marriage-1954#21A",
+     "special-marriage-1954#22"
+    ],
+    [
+     "special-marriage-1954#20",
+     "special-marriage-1954#21"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.1,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#142"
+    ],
+    [
+     "negotiable-instruments-1881#138",
+     "negotiable-instruments-1881#139",
+     "negotiable-instruments-1881#140",
+     "negotiable-instruments-1881#141"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "negotiable-instruments-1881#83",
+     "negotiable-instruments-1881#84"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "food-safety-2006#71",
+     "food-safety-2006#72"
+    ],
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "information-technology-2000#62",
+     "information-technology-2000#63"
+    ],
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "consumer-protection-1986#19A"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#19",
+     "sexual-harassment-workplace-2013#20"
+    ],
+    [
+     "sexual-harassment-workplace-2013#25"
+    ],
+    [
+     "gratuity-1972#2A",
+     "gratuity-1972#3"
+    ],
+    [
+     "consumer-protection-1986#2"
+    ],
+    [
+     "consumer-protection-1986#16",
+     "consumer-protection-1986#17"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  }
+ ],
+ "fixed + dense + rewrite": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#142"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#94",
+     "negotiable-instruments-1881#95"
+    ],
+    [
+     "negotiable-instruments-1881#118"
+    ],
+    [
+     "negotiable-instruments-1881#57",
+     "negotiable-instruments-1881#58"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "minimum-wages-1948#22E",
+     "minimum-wages-1948#22F"
+    ],
+    [
+     "payment-of-wages-1936#3",
+     "payment-of-wages-1936#4"
+    ],
+    [
+     "payment-of-wages-1936#1"
+    ],
+    [
+     "payment-of-wages-1936#1"
+    ],
+    [
+     "minimum-wages-1948#12",
+     "minimum-wages-1948#13"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.14285714285714285,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#1",
+     "right-to-information-2005#2"
+    ],
+    [
+     "competition-2002#45"
+    ],
+    [
+     "information-technology-2000#43A",
+     "information-technology-2000#44"
+    ],
+    [
+     "information-technology-2000#72",
+     "information-technology-2000#72A"
+    ],
+    [
+     "competition-2002#43A",
+     "competition-2002#44"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.125,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "limitation-1963#1",
+     "limitation-1963#2"
+    ],
+    [
+     "contract-1872#28"
+    ],
+    [
+     "consumer-protection-2019#69"
+    ],
+    [
+     "minimum-wages-1948#3"
+    ],
+    [
+     "competition-2002#20"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-2019#69"
+    ],
+    [
+     "limitation-1963#15",
+     "limitation-1963#16"
+    ],
+    [
+     "limitation-1963#2",
+     "limitation-1963#3"
+    ],
+    [
+     "consumer-protection-2019#1",
+     "consumer-protection-2019#2"
+    ],
+    [
+     "limitation-1963#29",
+     "limitation-1963#30"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#1",
+     "hindu-marriage-1955#2"
+    ],
+    [
+     "special-marriage-1954#1",
+     "special-marriage-1954#2"
+    ],
+    [
+     "hindu-marriage-1955#29",
+     "hindu-marriage-1955#30"
+    ],
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "special-marriage-1954#50",
+     "special-marriage-1954#51"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.25,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#142"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#23"
+    ],
+    [
+     "negotiable-instruments-1881#142A"
+    ],
+    [
+     "negotiable-instruments-1881#142A"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#18"
+    ],
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "right-to-information-2005#18",
+     "right-to-information-2005#19"
+    ],
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "food-safety-2006#71",
+     "food-safety-2006#72"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#1",
+     "sexual-harassment-workplace-2013#2"
+    ],
+    [
+     "sexual-harassment-workplace-2013#9"
+    ],
+    [
+     "sexual-harassment-workplace-2013#19",
+     "sexual-harassment-workplace-2013#20"
+    ],
+    [
+     "sexual-harassment-workplace-2013#3",
+     "sexual-harassment-workplace-2013#4"
+    ],
+    [
+     "sexual-harassment-workplace-2013#16",
+     "sexual-harassment-workplace-2013#17"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 1.0
+  }
+ ],
+ "fixed + hybrid": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "negotiable-instruments-1881#130",
+     "negotiable-instruments-1881#131"
+    ],
+    [
+     "negotiable-instruments-1881#6"
+    ],
+    [
+     "negotiable-instruments-1881#5",
+     "negotiable-instruments-1881#6"
+    ],
+    [
+     "negotiable-instruments-1881#83",
+     "negotiable-instruments-1881#84"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.1,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "gratuity-1972#2A"
+    ],
+    [
+     "competition-2002#53Q",
+     "competition-2002#53R",
+     "competition-2002#53S"
+    ],
+    [
+     "contract-1872#133"
+    ],
+    [
+     "food-safety-2006#65"
+    ],
+    [
+     "negotiable-instruments-1881#4"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.125,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#1",
+     "right-to-information-2005#2"
+    ],
+    [
+     "right-to-information-2005#20",
+     "right-to-information-2005#21",
+     "right-to-information-2005#22"
+    ],
+    [
+     "right-to-information-2005#18"
+    ],
+    [
+     "right-to-information-2005#24"
+    ],
+    [
+     "right-to-information-2005#7"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.2,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "limitation-1963#1",
+     "limitation-1963#2"
+    ],
+    [
+     "food-safety-2006#71",
+     "food-safety-2006#72"
+    ],
+    [
+     "food-safety-2006#71"
+    ],
+    [
+     "gratuity-1972#4A",
+     "gratuity-1972#5"
+    ],
+    [
+     "contract-1872#28"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-2019#106",
+     "consumer-protection-2019#107"
+    ],
+    [
+     "consumer-protection-2019#1",
+     "consumer-protection-2019#2"
+    ],
+    [
+     "consumer-protection-1986#1",
+     "consumer-protection-1986#2"
+    ],
+    [
+     "consumer-protection-1986#29",
+     "consumer-protection-1986#29A"
+    ],
+    [
+     "real-estate-2016#71"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.16666666666666666,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#29",
+     "hindu-marriage-1955#30"
+    ],
+    [
+     "special-marriage-1954#21",
+     "special-marriage-1954#21A",
+     "special-marriage-1954#22"
+    ],
+    [
+     "special-marriage-1954#15"
+    ],
+    [
+     "hindu-marriage-1955#28A",
+     "hindu-marriage-1955#29"
+    ],
+    [
+     "special-marriage-1954#41",
+     "special-marriage-1954#42",
+     "special-marriage-1954#43"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "negotiable-instruments-1881#138",
+     "negotiable-instruments-1881#139",
+     "negotiable-instruments-1881#140",
+     "negotiable-instruments-1881#141"
+    ],
+    [
+     "negotiable-instruments-1881#94",
+     "negotiable-instruments-1881#95"
+    ],
+    [
+     "negotiable-instruments-1881#83",
+     "negotiable-instruments-1881#84"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "food-safety-2006#71",
+     "food-safety-2006#72"
+    ],
+    [
+     "food-safety-2006#76",
+     "food-safety-2006#77",
+     "food-safety-2006#78"
+    ],
+    [
+     "consumer-protection-2019#51"
+    ],
+    [
+     "limitation-1963#12",
+     "limitation-1963#13"
+    ],
+    [
+     "consumer-protection-1986#19A"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.16666666666666666,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "consumer-protection-1986#11"
+    ],
+    [
+     "consumer-protection-1986#2"
+    ],
+    [
+     "consumer-protection-2019#34"
+    ],
+    [
+     "consumer-protection-1986#17"
+    ],
+    [
+     "competition-2002#11"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  }
+ ],
+ "fixed + hybrid + rewrite": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#142"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#138",
+     "negotiable-instruments-1881#139",
+     "negotiable-instruments-1881#140",
+     "negotiable-instruments-1881#141"
+    ],
+    [
+     "negotiable-instruments-1881#1",
+     "negotiable-instruments-1881#2",
+     "negotiable-instruments-1881#3"
+    ],
+    [
+     "negotiable-instruments-1881#46",
+     "negotiable-instruments-1881#47"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "minimum-wages-1948#22E",
+     "minimum-wages-1948#22F"
+    ],
+    [
+     "minimum-wages-1948#12",
+     "minimum-wages-1948#13"
+    ],
+    [
+     "payment-of-wages-1936#1"
+    ],
+    [
+     "payment-of-wages-1936#3",
+     "payment-of-wages-1936#4"
+    ],
+    [
+     "payment-of-wages-1936#15"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.2,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#1",
+     "right-to-information-2005#2"
+    ],
+    [
+     "right-to-information-2005#20",
+     "right-to-information-2005#21",
+     "right-to-information-2005#22"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "competition-2002#43A",
+     "competition-2002#44"
+    ],
+    [
+     "right-to-information-2005#20"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "limitation-1963#1",
+     "limitation-1963#2"
+    ],
+    [
+     "food-safety-2006#71"
+    ],
+    [
+     "contract-1872#28"
+    ],
+    [
+     "food-safety-2006#71",
+     "food-safety-2006#72"
+    ],
+    [
+     "gratuity-1972#4A",
+     "gratuity-1972#5"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-1986#1",
+     "consumer-protection-1986#2"
+    ],
+    [
+     "consumer-protection-2019#106",
+     "consumer-protection-2019#107"
+    ],
+    [
+     "real-estate-2016#71"
+    ],
+    [
+     "consumer-protection-2019#1",
+     "consumer-protection-2019#2"
+    ],
+    [
+     "consumer-protection-2019#69"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.2,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#29",
+     "hindu-marriage-1955#30"
+    ],
+    [
+     "hindu-marriage-1955#1",
+     "hindu-marriage-1955#2"
+    ],
+    [
+     "special-marriage-1954#21",
+     "special-marriage-1954#21A",
+     "special-marriage-1954#22"
+    ],
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "hindu-marriage-1955#28A",
+     "hindu-marriage-1955#29"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.25,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#142"
+    ],
+    [
+     "information-technology-2000#81A"
+    ],
+    [
+     "information-technology-2000#81",
+     "information-technology-2000#81A"
+    ],
+    [
+     "negotiable-instruments-1881#142A"
+    ],
+    [
+     "negotiable-instruments-1881#138",
+     "negotiable-instruments-1881#139",
+     "negotiable-instruments-1881#140",
+     "negotiable-instruments-1881#141"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.2,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#18",
+     "right-to-information-2005#19"
+    ],
+    [
+     "food-safety-2006#71",
+     "food-safety-2006#72"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "food-safety-2006#76",
+     "food-safety-2006#77",
+     "food-safety-2006#78"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#1",
+     "sexual-harassment-workplace-2013#2"
+    ],
+    [
+     "sexual-harassment-workplace-2013#9"
+    ],
+    [
+     "sexual-harassment-workplace-2013#19",
+     "sexual-harassment-workplace-2013#20"
+    ],
+    [
+     "sexual-harassment-workplace-2013#23",
+     "sexual-harassment-workplace-2013#24"
+    ],
+    [
+     "sexual-harassment-workplace-2013#25"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 1.0
+  }
+ ],
+ "section + bm25": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#4"
+    ],
+    [
+     "negotiable-instruments-1881#6"
+    ],
+    [
+     "negotiable-instruments-1881#135"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "contract-1872#228"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#4"
+    ],
+    [
+     "contract-1872#29"
+    ],
+    [
+     "negotiable-instruments-1881#50"
+    ],
+    [
+     "special-marriage-1954#12"
+    ],
+    [
+     "sexual-harassment-workplace-2013#13"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "domestic-violence-2005#4"
+    ],
+    [
+     "right-to-information-2005#10"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "negotiable-instruments-1881#105"
+    ],
+    [
+     "right-to-information-2005#7"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "information-technology-2000#60"
+    ],
+    [
+     "limitation-1963#29"
+    ],
+    [
+     "limitation-1963#1"
+    ],
+    [
+     "limitation-1963#3"
+    ],
+    [
+     "limitation-1963#30"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-1986#24A"
+    ],
+    [
+     "consumer-protection-2019#69"
+    ],
+    [
+     "consumer-protection-2019#36"
+    ],
+    [
+     "consumer-protection-2019#56"
+    ],
+    [
+     "consumer-protection-1986#12"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#14"
+    ],
+    [
+     "special-marriage-1954#29"
+    ],
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "hindu-marriage-1955#13"
+    ],
+    [
+     "special-marriage-1954#21A"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#94"
+    ],
+    [
+     "negotiable-instruments-1881#135"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "contract-1872#46"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "contract-1872#227"
+    ],
+    [
+     "contract-1872#228"
+    ],
+    [
+     "contract-1872#23"
+    ],
+    [
+     "contract-1872#38"
+    ],
+    [
+     "contract-1872#46"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#14"
+    ],
+    [
+     "consumer-protection-1986#17"
+    ],
+    [
+     "consumer-protection-2019#47"
+    ],
+    [
+     "consumer-protection-2019#34"
+    ],
+    [
+     "consumer-protection-1986#11"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  }
+ ],
+ "section + bm25 + rewrite": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#140"
+    ],
+    [
+     "negotiable-instruments-1881#19"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#142"
+    ],
+    [
+     "information-technology-2000#81A"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "minimum-wages-1948#12"
+    ],
+    [
+     "gratuity-1972#4"
+    ],
+    [
+     "minimum-wages-1948#16"
+    ],
+    [
+     "gratuity-1972#4"
+    ],
+    [
+     "payment-of-wages-1936#15"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.2,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#20"
+    ],
+    [
+     "right-to-information-2005#20"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "right-to-information-2005#26"
+    ],
+    [
+     "right-to-information-2005#10"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "information-technology-2000#60"
+    ],
+    [
+     "limitation-1963#29"
+    ],
+    [
+     "limitation-1963#1"
+    ],
+    [
+     "limitation-1963#3"
+    ],
+    [
+     "limitation-1963#30"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-1986#24A"
+    ],
+    [
+     "consumer-protection-2019#69"
+    ],
+    [
+     "real-estate-2016#71"
+    ],
+    [
+     "consumer-protection-1986#12"
+    ],
+    [
+     "consumer-protection-1986#26"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#29"
+    ],
+    [
+     "hindu-marriage-1955#14"
+    ],
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "special-marriage-1954#29"
+    ],
+    [
+     "hindu-marriage-1955#13"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#94"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#140"
+    ],
+    [
+     "negotiable-instruments-1881#143A"
+    ],
+    [
+     "negotiable-instruments-1881#142"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "contract-1872#23"
+    ],
+    [
+     "limitation-1963#13"
+    ],
+    [
+     "contract-1872#228"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#9"
+    ],
+    [
+     "sexual-harassment-workplace-2013#9"
+    ],
+    [
+     "sexual-harassment-workplace-2013#19"
+    ],
+    [
+     "sexual-harassment-workplace-2013#20"
+    ],
+    [
+     "sexual-harassment-workplace-2013#1"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  }
+ ],
+ "section + dense": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#6"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "negotiable-instruments-1881#125"
+    ],
+    [
+     "negotiable-instruments-1881#147"
+    ],
+    [
+     "negotiable-instruments-1881#64"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.16666666666666666,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "gratuity-1972#2A"
+    ],
+    [
+     "gratuity-1972#2A"
+    ],
+    [
+     "gratuity-1972#2A"
+    ],
+    [
+     "gratuity-1972#11"
+    ],
+    [
+     "gratuity-1972#9"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.16666666666666666,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#24"
+    ],
+    [
+     "right-to-information-2005#8"
+    ],
+    [
+     "right-to-information-2005#24"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "right-to-information-2005#18"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.25,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "limitation-1963#1"
+    ],
+    [
+     "limitation-1963#5"
+    ],
+    [
+     "limitation-1963#32"
+    ],
+    [
+     "information-technology-2000#60"
+    ],
+    [
+     "limitation-1963#8"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-1986#1"
+    ],
+    [
+     "consumer-protection-2019#69"
+    ],
+    [
+     "consumer-protection-1986#24A"
+    ],
+    [
+     "consumer-protection-2019#1"
+    ],
+    [
+     "consumer-protection-1986#2"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#29"
+    ],
+    [
+     "special-marriage-1954#21A"
+    ],
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "hindu-marriage-1955#13"
+    ],
+    [
+     "special-marriage-1954#21"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "consumer-protection-1986#27"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "food-safety-2006#71"
+    ],
+    [
+     "negotiable-instruments-1881#147"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "information-technology-2000#62"
+    ],
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "information-technology-2000#57"
+    ],
+    [
+     "competition-2002#53T"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#11"
+    ],
+    [
+     "sexual-harassment-workplace-2013#6"
+    ],
+    [
+     "sexual-harassment-workplace-2013#11"
+    ],
+    [
+     "sexual-harassment-workplace-2013#19"
+    ],
+    [
+     "trade-marks-1999#89"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  }
+ ],
+ "section + dense + rewrite": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#140"
+    ],
+    [
+     "negotiable-instruments-1881#92"
+    ],
+    [
+     "negotiable-instruments-1881#117"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "payment-of-wages-1936#5"
+    ],
+    [
+     "payment-of-wages-1936#1"
+    ],
+    [
+     "payment-of-wages-1936#15"
+    ],
+    [
+     "payment-of-wages-1936#15"
+    ],
+    [
+     "payment-of-wages-1936#15"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#24"
+    ],
+    [
+     "right-to-information-2005#1"
+    ],
+    [
+     "right-to-information-2005#24"
+    ],
+    [
+     "right-to-information-2005#2"
+    ],
+    [
+     "right-to-information-2005#8"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.16666666666666666,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "limitation-1963#1"
+    ],
+    [
+     "limitation-1963#32"
+    ],
+    [
+     "information-technology-2000#60"
+    ],
+    [
+     "limitation-1963#28"
+    ],
+    [
+     "limitation-1963#5"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.2,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-2019#69"
+    ],
+    [
+     "consumer-protection-1986#24A"
+    ],
+    [
+     "consumer-protection-1986#1"
+    ],
+    [
+     "consumer-protection-2019#107"
+    ],
+    [
+     "consumer-protection-1986#13"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#29"
+    ],
+    [
+     "hindu-marriage-1955#1"
+    ],
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "hindu-marriage-1955#13"
+    ],
+    [
+     "special-marriage-1954#1"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#142"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#142A"
+    ],
+    [
+     "negotiable-instruments-1881#140"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "right-to-information-2005#18"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "right-to-information-2005#19"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#1"
+    ],
+    [
+     "sexual-harassment-workplace-2013#19"
+    ],
+    [
+     "sexual-harassment-workplace-2013#13"
+    ],
+    [
+     "sexual-harassment-workplace-2013#9"
+    ],
+    [
+     "sexual-harassment-workplace-2013#23"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.25,
+   "evidence@5": 1.0
+  }
+ ],
+ "section + hybrid": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#6"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "negotiable-instruments-1881#131"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "negotiable-instruments-1881#130"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "gratuity-1972#2A"
+    ],
+    [
+     "negotiable-instruments-1881#4"
+    ],
+    [
+     "gratuity-1972#2A"
+    ],
+    [
+     "contract-1872#29"
+    ],
+    [
+     "negotiable-instruments-1881#50"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#24"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "right-to-information-2005#18"
+    ],
+    [
+     "right-to-information-2005#24"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "limitation-1963#1"
+    ],
+    [
+     "information-technology-2000#60"
+    ],
+    [
+     "limitation-1963#8"
+    ],
+    [
+     "limitation-1963#29"
+    ],
+    [
+     "limitation-1963#32"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.16666666666666666,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-1986#24A"
+    ],
+    [
+     "consumer-protection-2019#69"
+    ],
+    [
+     "consumer-protection-2019#36"
+    ],
+    [
+     "consumer-protection-2019#107"
+    ],
+    [
+     "consumer-protection-2019#56"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "hindu-marriage-1955#29"
+    ],
+    [
+     "special-marriage-1954#21A"
+    ],
+    [
+     "hindu-marriage-1955#29"
+    ],
+    [
+     "hindu-marriage-1955#13A"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "consumer-protection-1986#28A"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "consumer-protection-2019#65"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "information-technology-2000#62"
+    ],
+    [
+     "real-estate-2016#58"
+    ],
+    [
+     "limitation-1963#12"
+    ],
+    [
+     "competition-2002#53T"
+    ],
+    [
+     "limitation-1963#13"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.16666666666666666,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "consumer-protection-2019#34"
+    ],
+    [
+     "consumer-protection-1986#11"
+    ],
+    [
+     "consumer-protection-2019#101"
+    ],
+    [
+     "sexual-harassment-workplace-2013#19"
+    ],
+    [
+     "sexual-harassment-workplace-2013#9"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.2,
+   "evidence@5": 1.0
+  }
+ ],
+ "section + hybrid + rewrite": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#140"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#135"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#19"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "payment-of-wages-1936#15"
+    ],
+    [
+     "payment-of-wages-1936#1"
+    ],
+    [
+     "payment-of-wages-1936#15"
+    ],
+    [
+     "payment-of-wages-1936#15"
+    ],
+    [
+     "payment-of-wages-1936#5"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#24"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "right-to-information-2005#20"
+    ],
+    [
+     "right-to-information-2005#18"
+    ],
+    [
+     "right-to-information-2005#24"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "information-technology-2000#60"
+    ],
+    [
+     "limitation-1963#1"
+    ],
+    [
+     "limitation-1963#8"
+    ],
+    [
+     "limitation-1963#29"
+    ],
+    [
+     "limitation-1963#32"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.1,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-1986#24A"
+    ],
+    [
+     "consumer-protection-2019#69"
+    ],
+    [
+     "consumer-protection-2019#107"
+    ],
+    [
+     "consumer-protection-2019#56"
+    ],
+    [
+     "consumer-protection-1986#13"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#29"
+    ],
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "hindu-marriage-1955#1"
+    ],
+    [
+     "hindu-marriage-1955#13"
+    ],
+    [
+     "special-marriage-1954#21A"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#142"
+    ],
+    [
+     "negotiable-instruments-1881#140"
+    ],
+    [
+     "negotiable-instruments-1881#143A"
+    ],
+    [
+     "negotiable-instruments-1881#142A"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "information-technology-2000#62"
+    ],
+    [
+     "right-to-information-2005#19"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#9"
+    ],
+    [
+     "sexual-harassment-workplace-2013#19"
+    ],
+    [
+     "sexual-harassment-workplace-2013#1"
+    ],
+    [
+     "sexual-harassment-workplace-2013#9"
+    ],
+    [
+     "sexual-harassment-workplace-2013#19"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  }
+ ],
+ "section + bm25 -> whole sections": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#4"
+    ],
+    [
+     "negotiable-instruments-1881#6"
+    ],
+    [
+     "negotiable-instruments-1881#135"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "contract-1872#228"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#4"
+    ],
+    [
+     "contract-1872#29"
+    ],
+    [
+     "negotiable-instruments-1881#50"
+    ],
+    [
+     "special-marriage-1954#12"
+    ],
+    [
+     "sexual-harassment-workplace-2013#13"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "domestic-violence-2005#4"
+    ],
+    [
+     "right-to-information-2005#10"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "negotiable-instruments-1881#105"
+    ],
+    [
+     "right-to-information-2005#24"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "information-technology-2000#60"
+    ],
+    [
+     "limitation-1963#29"
+    ],
+    [
+     "limitation-1963#1"
+    ],
+    [
+     "limitation-1963#3"
+    ],
+    [
+     "limitation-1963#30"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-1986#24A"
+    ],
+    [
+     "consumer-protection-2019#69"
+    ],
+    [
+     "consumer-protection-2019#36"
+    ],
+    [
+     "consumer-protection-2019#56"
+    ],
+    [
+     "consumer-protection-1986#12"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#14"
+    ],
+    [
+     "special-marriage-1954#29"
+    ],
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "hindu-marriage-1955#13"
+    ],
+    [
+     "special-marriage-1954#21A"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#94"
+    ],
+    [
+     "negotiable-instruments-1881#135"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "contract-1872#46"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "contract-1872#227"
+    ],
+    [
+     "contract-1872#228"
+    ],
+    [
+     "contract-1872#23"
+    ],
+    [
+     "contract-1872#38"
+    ],
+    [
+     "contract-1872#46"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#14"
+    ],
+    [
+     "consumer-protection-1986#17"
+    ],
+    [
+     "consumer-protection-2019#47"
+    ],
+    [
+     "consumer-protection-2019#34"
+    ],
+    [
+     "consumer-protection-1986#11"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  }
+ ],
+ "section + bm25 + rewrite -> whole sections": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#140"
+    ],
+    [
+     "negotiable-instruments-1881#19"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#142"
+    ],
+    [
+     "information-technology-2000#81A"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "minimum-wages-1948#12"
+    ],
+    [
+     "gratuity-1972#4"
+    ],
+    [
+     "minimum-wages-1948#16"
+    ],
+    [
+     "payment-of-wages-1936#15"
+    ],
+    [
+     "minimum-wages-1948#22F"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.25,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#20"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "right-to-information-2005#26"
+    ],
+    [
+     "right-to-information-2005#10"
+    ],
+    [
+     "right-to-information-2005#25"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "information-technology-2000#60"
+    ],
+    [
+     "limitation-1963#29"
+    ],
+    [
+     "limitation-1963#1"
+    ],
+    [
+     "limitation-1963#3"
+    ],
+    [
+     "limitation-1963#30"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-1986#24A"
+    ],
+    [
+     "consumer-protection-2019#69"
+    ],
+    [
+     "real-estate-2016#71"
+    ],
+    [
+     "consumer-protection-1986#12"
+    ],
+    [
+     "consumer-protection-1986#26"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#29"
+    ],
+    [
+     "hindu-marriage-1955#14"
+    ],
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "special-marriage-1954#29"
+    ],
+    [
+     "hindu-marriage-1955#13"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#94"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#140"
+    ],
+    [
+     "negotiable-instruments-1881#143A"
+    ],
+    [
+     "negotiable-instruments-1881#142"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "contract-1872#23"
+    ],
+    [
+     "limitation-1963#13"
+    ],
+    [
+     "contract-1872#228"
+    ],
+    [
+     "contract-1872#48"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#9"
+    ],
+    [
+     "sexual-harassment-workplace-2013#19"
+    ],
+    [
+     "sexual-harassment-workplace-2013#20"
+    ],
+    [
+     "sexual-harassment-workplace-2013#1"
+    ],
+    [
+     "sexual-harassment-workplace-2013#25"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  }
+ ],
+ "section + dense -> whole sections": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#6"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "negotiable-instruments-1881#125"
+    ],
+    [
+     "negotiable-instruments-1881#147"
+    ],
+    [
+     "negotiable-instruments-1881#64"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.16666666666666666,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "gratuity-1972#2A"
+    ],
+    [
+     "gratuity-1972#11"
+    ],
+    [
+     "gratuity-1972#9"
+    ],
+    [
+     "payment-of-wages-1936#15"
+    ],
+    [
+     "real-estate-2016#18"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.25,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#24"
+    ],
+    [
+     "right-to-information-2005#8"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "right-to-information-2005#18"
+    ],
+    [
+     "right-to-information-2005#1"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "limitation-1963#1"
+    ],
+    [
+     "limitation-1963#5"
+    ],
+    [
+     "limitation-1963#32"
+    ],
+    [
+     "information-technology-2000#60"
+    ],
+    [
+     "limitation-1963#8"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-1986#1"
+    ],
+    [
+     "consumer-protection-2019#69"
+    ],
+    [
+     "consumer-protection-1986#24A"
+    ],
+    [
+     "consumer-protection-2019#1"
+    ],
+    [
+     "consumer-protection-1986#2"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#29"
+    ],
+    [
+     "special-marriage-1954#21A"
+    ],
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "hindu-marriage-1955#13"
+    ],
+    [
+     "special-marriage-1954#21"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "consumer-protection-1986#27"
+    ],
+    [
+     "food-safety-2006#71"
+    ],
+    [
+     "negotiable-instruments-1881#147"
+    ],
+    [
+     "payment-of-wages-1936#15"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "information-technology-2000#62"
+    ],
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "information-technology-2000#57"
+    ],
+    [
+     "competition-2002#53T"
+    ],
+    [
+     "limitation-1963#12"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#11"
+    ],
+    [
+     "sexual-harassment-workplace-2013#6"
+    ],
+    [
+     "sexual-harassment-workplace-2013#19"
+    ],
+    [
+     "trade-marks-1999#89"
+    ],
+    [
+     "information-technology-2000#51"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  }
+ ],
+ "section + dense + rewrite -> whole sections": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#140"
+    ],
+    [
+     "negotiable-instruments-1881#92"
+    ],
+    [
+     "negotiable-instruments-1881#117"
+    ],
+    [
+     "negotiable-instruments-1881#98"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "payment-of-wages-1936#5"
+    ],
+    [
+     "payment-of-wages-1936#1"
+    ],
+    [
+     "payment-of-wages-1936#15"
+    ],
+    [
+     "payment-of-wages-1936#25A"
+    ],
+    [
+     "payment-of-wages-1936#2"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#24"
+    ],
+    [
+     "right-to-information-2005#1"
+    ],
+    [
+     "right-to-information-2005#2"
+    ],
+    [
+     "right-to-information-2005#8"
+    ],
+    [
+     "right-to-information-2005#7"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.2,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "limitation-1963#1"
+    ],
+    [
+     "limitation-1963#32"
+    ],
+    [
+     "information-technology-2000#60"
+    ],
+    [
+     "limitation-1963#28"
+    ],
+    [
+     "limitation-1963#5"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.2,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-2019#69"
+    ],
+    [
+     "consumer-protection-1986#24A"
+    ],
+    [
+     "consumer-protection-1986#1"
+    ],
+    [
+     "consumer-protection-2019#107"
+    ],
+    [
+     "consumer-protection-1986#13"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#29"
+    ],
+    [
+     "hindu-marriage-1955#1"
+    ],
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "hindu-marriage-1955#13"
+    ],
+    [
+     "special-marriage-1954#1"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.3333333333333333,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#142"
+    ],
+    [
+     "negotiable-instruments-1881#142A"
+    ],
+    [
+     "negotiable-instruments-1881#140"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "right-to-information-2005#18"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "right-to-information-2005#24"
+    ],
+    [
+     "information-technology-2000#62"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#1"
+    ],
+    [
+     "sexual-harassment-workplace-2013#19"
+    ],
+    [
+     "sexual-harassment-workplace-2013#13"
+    ],
+    [
+     "sexual-harassment-workplace-2013#9"
+    ],
+    [
+     "sexual-harassment-workplace-2013#23"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.25,
+   "evidence@5": 1.0
+  }
+ ],
+ "section + hybrid -> whole sections": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#6"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "negotiable-instruments-1881#131"
+    ],
+    [
+     "negotiable-instruments-1881#130"
+    ],
+    [
+     "negotiable-instruments-1881#89"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "gratuity-1972#2A"
+    ],
+    [
+     "negotiable-instruments-1881#4"
+    ],
+    [
+     "contract-1872#29"
+    ],
+    [
+     "negotiable-instruments-1881#50"
+    ],
+    [
+     "special-marriage-1954#12"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.1,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#24"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "right-to-information-2005#18"
+    ],
+    [
+     "right-to-information-2005#20"
+    ],
+    [
+     "right-to-information-2005#19"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "limitation-1963#1"
+    ],
+    [
+     "information-technology-2000#60"
+    ],
+    [
+     "limitation-1963#8"
+    ],
+    [
+     "limitation-1963#29"
+    ],
+    [
+     "limitation-1963#32"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.16666666666666666,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-1986#24A"
+    ],
+    [
+     "consumer-protection-2019#69"
+    ],
+    [
+     "consumer-protection-2019#36"
+    ],
+    [
+     "consumer-protection-2019#107"
+    ],
+    [
+     "consumer-protection-2019#56"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "hindu-marriage-1955#29"
+    ],
+    [
+     "special-marriage-1954#21A"
+    ],
+    [
+     "hindu-marriage-1955#13A"
+    ],
+    [
+     "hindu-marriage-1955#17"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "consumer-protection-1986#28A"
+    ],
+    [
+     "negotiable-instruments-1881#84"
+    ],
+    [
+     "consumer-protection-2019#65"
+    ],
+    [
+     "negotiable-instruments-1881#143A"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "information-technology-2000#62"
+    ],
+    [
+     "real-estate-2016#58"
+    ],
+    [
+     "limitation-1963#12"
+    ],
+    [
+     "competition-2002#53T"
+    ],
+    [
+     "limitation-1963#13"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.16666666666666666,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "consumer-protection-2019#34"
+    ],
+    [
+     "consumer-protection-1986#11"
+    ],
+    [
+     "consumer-protection-2019#101"
+    ],
+    [
+     "sexual-harassment-workplace-2013#19"
+    ],
+    [
+     "sexual-harassment-workplace-2013#9"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.2,
+   "evidence@5": 1.0
+  }
+ ],
+ "section + hybrid + rewrite -> whole sections": [
+  {
+   "id": "N02",
+   "type": "paraphrase",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#142"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#140"
+    ],
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#135"
+    ],
+    [
+     "negotiable-instruments-1881#19"
+    ],
+    [
+     "negotiable-instruments-1881#142"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N03",
+   "type": "paraphrase",
+   "gold": [
+    "payment-of-wages-1936#15"
+   ],
+   "top5": [
+    [
+     "payment-of-wages-1936#15"
+    ],
+    [
+     "payment-of-wages-1936#1"
+    ],
+    [
+     "payment-of-wages-1936#5"
+    ],
+    [
+     "payment-of-wages-1936#17"
+    ],
+    [
+     "payment-of-wages-1936#25A"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N05",
+   "type": "direct",
+   "gold": [
+    "right-to-information-2005#7"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#24"
+    ],
+    [
+     "right-to-information-2005#7"
+    ],
+    [
+     "right-to-information-2005#20"
+    ],
+    [
+     "right-to-information-2005#18"
+    ],
+    [
+     "right-to-information-2005#26"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N06",
+   "type": "direct",
+   "gold": [
+    "limitation-1963#5"
+   ],
+   "top5": [
+    [
+     "information-technology-2000#60"
+    ],
+    [
+     "limitation-1963#1"
+    ],
+    [
+     "limitation-1963#8"
+    ],
+    [
+     "limitation-1963#29"
+    ],
+    [
+     "limitation-1963#32"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@5": 0.0,
+   "mrr@10": 0.1,
+   "evidence@5": 0.0
+  },
+  {
+   "id": "N07",
+   "type": "confusable",
+   "gold": [
+    "consumer-protection-1986#24A",
+    "consumer-protection-2019#69"
+   ],
+   "top5": [
+    [
+     "consumer-protection-1986#24A"
+    ],
+    [
+     "consumer-protection-2019#69"
+    ],
+    [
+     "consumer-protection-2019#107"
+    ],
+    [
+     "consumer-protection-2019#56"
+    ],
+    [
+     "consumer-protection-1986#13"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N08",
+   "type": "confusable",
+   "gold": [
+    "hindu-marriage-1955#13",
+    "special-marriage-1954#27"
+   ],
+   "top5": [
+    [
+     "hindu-marriage-1955#29"
+    ],
+    [
+     "special-marriage-1954#27"
+    ],
+    [
+     "hindu-marriage-1955#1"
+    ],
+    [
+     "hindu-marriage-1955#13"
+    ],
+    [
+     "special-marriage-1954#21A"
+    ]
+   ],
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 0.5,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N09",
+   "type": "multi",
+   "gold": [
+    "negotiable-instruments-1881#138",
+    "negotiable-instruments-1881#138"
+   ],
+   "top5": [
+    [
+     "negotiable-instruments-1881#138"
+    ],
+    [
+     "negotiable-instruments-1881#142"
+    ],
+    [
+     "negotiable-instruments-1881#140"
+    ],
+    [
+     "negotiable-instruments-1881#143A"
+    ],
+    [
+     "negotiable-instruments-1881#142A"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N10",
+   "type": "multi",
+   "gold": [
+    "right-to-information-2005#19",
+    "right-to-information-2005#19"
+   ],
+   "top5": [
+    [
+     "right-to-information-2005#19"
+    ],
+    [
+     "information-technology-2000#62"
+    ],
+    [
+     "right-to-information-2005#11"
+    ],
+    [
+     "right-to-information-2005#20"
+    ],
+    [
+     "right-to-information-2005#26"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  },
+  {
+   "id": "N12",
+   "type": "hindi_hinglish",
+   "gold": [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   "top5": [
+    [
+     "sexual-harassment-workplace-2013#9"
+    ],
+    [
+     "sexual-harassment-workplace-2013#19"
+    ],
+    [
+     "sexual-harassment-workplace-2013#1"
+    ],
+    [
+     "sexual-harassment-workplace-2013#24"
+    ],
+    [
+     "sexual-harassment-workplace-2013#28"
+    ]
+   ],
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@5": 1.0,
+   "mrr@10": 1.0,
+   "evidence@5": 1.0
+  }
+ ]
+}

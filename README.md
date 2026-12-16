@@ -10,7 +10,20 @@ struck down in part, or replaced.
 
 What failed and why, in one page: **[WRITEUP.md](WRITEUP.md)**
 
-### Retrieval hit-rate
+### Fresh questions
+
+13 questions added after the fixes, and committed before the system was run on them: 9 answerable, 4 not.
+Scores are lower than on the development questions below, and are the fairer estimate.
+
+| Metric | Baseline | With rewriting |
+|---|---|---|
+| Exact evidence in the top 5 sections | 7/9 (78%) | 8/9 (89%) |
+| Correct against the reference | 3/9 (33%) | 6/9 (67%) |
+| Faithfulness: claims supported by the sources | 18/19 (95%) | 33/38 (87%) |
+| Faithfulness: answers with every claim supported | 6/7 (86%) | 6/10 (60%) |
+| Unanswerable questions correctly refused | 4/4 | 3/4 |
+
+### Development questions: retrieval hit-rate
 
 44 answerable questions. *hit@k*: the correct section *of the correct Act* is in the top k.
 *evidence@5*: the top 5 contain the exact supporting quotes, which is stricter. *rewrite*: the question is
@@ -31,7 +44,7 @@ full sections they came from.
 
 All 18 setups, and a breakdown by question type: [results/retrieval.md](results/retrieval.md)
 
-### Answer quality
+### Development questions: answer quality
 
 All 52 questions, dense retrieval, top 5 whole sections. "Before" is the version before the three fixes
 described in the write-up.
@@ -64,7 +77,7 @@ Free, no API key (the first run downloads a small embedding model):
 
 ```
 pytest
-python -m eval.run_retrieval
+python -m eval.run_retrieval           # add --set heldout for the fresh questions
 python -m eval.run_answers --rescore     # rebuild the answer tables from the saved answers
 python -m raglab.answer --retrieve-only "Can I appeal a Lok Adalat award?"
 ```
@@ -76,6 +89,7 @@ python -m raglab.answer "Can I appeal a Lok Adalat award?"
 python -m eval.check_judge             # is the faithfulness judge itself reliable?
 python -m eval.run_answers             # faithfulness, correctness, refusals
 python -m eval.run_answers --rewrite   # same, with query rewriting (best results)
+python -m eval.run_answers --set heldout --rewrite   # fresh questions
 ```
 
 ## How it works
@@ -96,14 +110,18 @@ python -m eval.run_answers --rewrite   # same, with query rewriting (best result
 
 ## The questions
 
-52 questions in `eval/questions.jsonl`: 12 direct, 14 in everyday language, 8 where another Act or
+**Development set:** 52 questions in `eval/questions.jsonl`: 12 direct, 14 in everyday language, 8 where another Act or
 section has a near-identical rule, 6 needing two sections, 4 in Hindi or Hinglish, and 8 that the
-corpus cannot answer. They were written before any retrieval result was seen. Every answerable
-question has a quote that a test checks word for word against the cited section.
+corpus cannot answer. They were written before any retrieval result was seen, but the
+fixes were designed after seeing failures on them.
+
+**Fresh set:** 13 questions in `eval/heldout.jsonl`, supplied by the project author after the fixes.
+
+Every answerable question has a quote that a test checks word for word against the cited section.
 
 ## AI tools used
 
-- **Claude Code (Claude Opus 5.5)** wrote the code, the tests, the evaluation questions and
+- **Claude Code (Claude Opus 5.5)** wrote the code, the tests, the 52 development questions, all
   reference answers, and the first drafts of this README and the write-up. It also did the manual
   review of the answers that the write-up describes.
 - **gpt-4o-mini** rewrites questions, writes the answers and judges them when the evaluation runs.
