@@ -1,4 +1,4 @@
-## Retrieval (44 answerable questions)
+## Retrieval, main questions (44 answerable questions)
 
 | Chunking + method | hit@1 | hit@3 | hit@5 | evidence@5 | mrr@10 |
 |---|---|---|---|---|---|

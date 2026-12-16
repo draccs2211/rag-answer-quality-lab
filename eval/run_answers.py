@@ -3,16 +3,18 @@
     python -m eval.run_answers --limit 3      (cheap smoke test, results not saved)
     python -m eval.run_answers                (all questions)
     python -m eval.run_answers --rewrite      (all questions, with query rewriting)
+    python -m eval.run_answers --set heldout  (the held-out questions; works with --rewrite)
     python -m eval.run_answers --rescore      (free: rebuild the report from saved answers)
 """
 import argparse
 import json
 from concurrent.futures import ThreadPoolExecutor
+from itertools import product
 
 from eval.judge import judge_correctness, judge_faithfulness
-from eval.run_retrieval import evidence_found, load_questions
+from eval.run_retrieval import evidence_found, load_questions, results_name
 from raglab.answer import format_sources, generate, has_devanagari
-from raglab.config import ANSWER_MODEL, CHUNKING, JUDGE_MODEL, METHOD, RESULTS_DIR, TOP_K
+from raglab.config import ANSWER_MODEL, CHUNKING, JUDGE_MODEL, METHOD, QUESTION_FILES, RESULTS_DIR, TOP_K
 from raglab.retrieval import Retriever
 from raglab.rewrite import rewrite
 
@@ -92,22 +94,23 @@ def report(rows: list[dict], setup: str = "") -> str:
     return "\n".join(lines) + "\n"
 
 
-def finish(rows: list[dict], rewritten: bool, save: bool):
+def finish(rows: list[dict], rewritten: bool, save: bool, question_set: str = "main"):
     for row in rows:
         row["outcome"] = outcome(row)
-    table = report(rows, f"{CHUNKING} + {METHOD}" + (" + rewrite" if rewritten else ""))
+    table = report(rows, f"{CHUNKING} + {METHOD}" + (" + rewrite" if rewritten else "") + f", {question_set} questions")
     print(table)
     if save:
         RESULTS_DIR.mkdir(exist_ok=True)
-        name = "answers_rewrite" if rewritten else "answers"
+        name = results_name("answers_rewrite" if rewritten else "answers", question_set)
         (RESULTS_DIR / f"{name}.md").write_text(table, encoding="utf-8")
         (RESULTS_DIR / f"{name}.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def rescore():
-    questions = {q["id"]: q for q in load_questions()}
     retriever = Retriever(CHUNKING)
-    for name, rewritten in (("answers", False), ("answers_rewrite", True)):
+    for question_set, rewritten in product(QUESTION_FILES, (False, True)):
+        questions = {q["id"]: q for q in load_questions(question_set)}
+        name = results_name("answers_rewrite" if rewritten else "answers", question_set)
         path = RESULTS_DIR / f"{name}.json"
         if not path.exists():
             continue
@@ -119,7 +122,7 @@ def rescore():
                 raise SystemExit(f"{name} {row['id']}: retrieval has changed since this run, so re-run the eval.")
             row.pop("retrieval_hit", None)
             row["evidence_found"] = evidence_found(questions[row["id"]]["evidence"], chunks)
-        finish(rows, rewritten, save=True)
+        finish(rows, rewritten, save=True, question_set=question_set)
 
 
 def main():
@@ -127,17 +130,18 @@ def main():
     parser.add_argument("--limit", type=int, help="only run the first N questions, without saving")
     parser.add_argument("--rewrite", action="store_true", help="rewrite questions before searching")
     parser.add_argument("--rescore", action="store_true", help="rebuild reports from saved answers, no API calls")
+    parser.add_argument("--set", choices=QUESTION_FILES, default="main", dest="question_set")
     args = parser.parse_args()
     if args.rescore:
         rescore()
         return
-    questions = load_questions()[: args.limit]
+    questions = load_questions(args.question_set)[: args.limit]
     retriever = Retriever(CHUNKING)
     queries = [rewrite(q["question"]) if args.rewrite else q["question"] for q in questions]
     retrieved = [retriever.search_sections(query, METHOD, TOP_K) for query in queries]
     with ThreadPoolExecutor(4) as pool:
         rows = list(pool.map(evaluate, questions, retrieved))
-    finish(rows, args.rewrite, save=args.limit is None)
+    finish(rows, args.rewrite, save=args.limit is None, question_set=args.question_set)
 
 
 if __name__ == "__main__":

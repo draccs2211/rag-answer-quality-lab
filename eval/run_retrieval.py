@@ -4,12 +4,14 @@ Configs with query rewriting are added when every question has a cached rewrite
 (created by `python -m eval.run_answers --rewrite`).
 
     python -m eval.run_retrieval
+    python -m eval.run_retrieval --set heldout
 """
+import argparse
 import json
 from itertools import product
 
 from raglab.chunking import Chunk
-from raglab.config import QUESTIONS_FILE, RESULTS_DIR
+from raglab.config import QUESTION_FILES, RESULTS_DIR
 from raglab.retrieval import Retriever
 from raglab.rewrite import cache_key, load_cache
 
@@ -17,8 +19,8 @@ METHODS = ("bm25", "dense", "hybrid")
 DEPTH = 10
 
 
-def load_questions() -> list[dict]:
-    return [json.loads(line) for line in QUESTIONS_FILE.read_text(encoding="utf-8").splitlines()]
+def load_questions(name: str = "main") -> list[dict]:
+    return [json.loads(line) for line in QUESTION_FILES[name].read_text(encoding="utf-8").splitlines()]
 
 
 def evidence_found(quotes: list[str], chunks: list[Chunk]) -> list[bool]:
@@ -46,8 +48,15 @@ def mean(rows: list[dict], metric: str) -> float:
     return sum(row[metric] for row in rows) / len(rows)
 
 
+def results_name(base: str, question_set: str) -> str:
+    return base if question_set == "main" else f"{question_set}_{base}"
+
+
 def main():
-    questions = [q for q in load_questions() if q["gold"]]
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--set", choices=QUESTION_FILES, default="main", dest="question_set")
+    question_set = parser.parse_args().question_set
+    questions = [q for q in load_questions(question_set) if q["gold"]]
     cache = load_cache()
     rewrites = {q["id"]: cache.get(cache_key(q["question"])) for q in questions}
     variants = [False, True] if all(rewrites.values()) else [False]
@@ -73,7 +82,7 @@ def main():
 
     metrics = ["hit@1", "hit@3", "hit@5", "evidence@5", "mrr@10"]
     types = list(dict.fromkeys(q["type"] for q in questions))
-    lines = [f"## Retrieval ({len(questions)} answerable questions)", ""]
+    lines = [f"## Retrieval, {question_set} questions ({len(questions)} answerable questions)", ""]
     lines += ["| Chunking + method | " + " | ".join(metrics) + " |", "|---" * (len(metrics) + 1) + "|"]
     for name, rows in runs.items():
         lines.append(f"| {name} | " + " | ".join(f"{mean(rows, m):.2f}" for m in metrics) + " |")
@@ -87,8 +96,9 @@ def main():
     RESULTS_DIR.mkdir(exist_ok=True)
     lines += ["", "hit@k: a chunk of a gold section is in the top k. evidence@5: the top 5 contain every gold quote."]
     table = "\n".join(lines) + "\n"
-    (RESULTS_DIR / "retrieval.md").write_text(table, encoding="utf-8")
-    (RESULTS_DIR / "retrieval.json").write_text(json.dumps(runs, ensure_ascii=False, indent=1), encoding="utf-8")
+    name = results_name("retrieval", question_set)
+    (RESULTS_DIR / f"{name}.md").write_text(table, encoding="utf-8")
+    (RESULTS_DIR / f"{name}.json").write_text(json.dumps(runs, ensure_ascii=False, indent=1), encoding="utf-8")
     print(table)
     for name, rows in runs.items():
         print(f"{name}: missed at 5 -> {[r['id'] for r in rows if not r['hit@5']]}")

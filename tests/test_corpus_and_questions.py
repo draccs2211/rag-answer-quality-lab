@@ -5,11 +5,11 @@ import pytest
 
 from raglab.build_corpus import find_sections
 from raglab.chunking import CHUNKERS, load_acts
-from raglab.config import QUESTIONS_FILE
+from raglab.config import QUESTION_FILES
 
 ACTS = load_acts()
 SECTIONS = {f"{act['doc_id']}#{s['section']}": s["text"] for act in ACTS for s in act["sections"]}
-QUESTIONS = [json.loads(line) for line in QUESTIONS_FILE.read_text(encoding="utf-8").splitlines()]
+QUESTIONS = [json.loads(line) for path in QUESTION_FILES.values() for line in path.read_text(encoding="utf-8").splitlines()]
 
 
 def test_corpus_has_at_least_20_documents():
