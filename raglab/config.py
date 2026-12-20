@@ -12,8 +12,11 @@ QUESTION_FILES = {
 
 EMBED_MODEL = "BAAI/bge-small-en-v1.5"
 ANSWER_MODEL = "gpt-4o-mini"
-JUDGE_MODEL = "gpt-4o-mini"
+GATE_MODEL = "gpt-4.1-mini"  # caught a misapplied Act that gpt-4o-mini let through
+JUDGE_MODEL = "gpt-4.1-mini"  # not the answering model, so it does not mark its own work
+BUDGET_USD = 0.38  # hard limit on total OpenAI spending, enforced in raglab/llm.py
 TOP_K = 5
+PLAN_TOP_K = 6  # sections given to the model in version 2 (raglab/pipeline.py)
 # Dense beat hybrid in eval/run_retrieval.py; see results/retrieval.md.
 CHUNKING = "section"
 METHOD = "dense"

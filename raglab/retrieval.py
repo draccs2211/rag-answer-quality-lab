@@ -2,6 +2,7 @@
 import hashlib
 import re
 from functools import lru_cache
+from itertools import zip_longest
 
 import numpy as np
 from fastembed import TextEmbedding
@@ -47,13 +48,17 @@ class Retriever:
         np.save(path, vectors)
         return vectors
 
-    def _rank_bm25(self, query: str) -> list[int]:
-        scores = self.bm25.get_scores(tokenize(query))
+    def _in_act(self, act: str | None) -> np.ndarray:
+        return np.array([act is None or chunk.doc_id == act for chunk in self.chunks])
+
+    def _rank_bm25(self, query: str, act: str | None = None) -> list[int]:
+        scores = self.bm25.get_scores(tokenize(query)) * self._in_act(act)
         return [int(i) for i in np.argsort(-scores, kind="stable")[:CANDIDATES] if scores[i] > 0]
 
-    def _rank_dense(self, query: str) -> list[int]:
+    def _rank_dense(self, query: str, act: str | None = None) -> list[int]:
         vector = next(iter(embedder().embed([QUERY_PREFIX + query])))
-        return [int(i) for i in np.argsort(-(self.vectors @ vector), kind="stable")[:CANDIDATES]]
+        scores = np.where(self._in_act(act), self.vectors @ vector, -np.inf)
+        return [int(i) for i in np.argsort(-scores, kind="stable")[:CANDIDATES] if np.isfinite(scores[i])]
 
     def search(self, query: str, method: str = "hybrid", k: int = 5) -> list[Chunk]:
         if method == "bm25":
@@ -79,3 +84,26 @@ class Retriever:
             (chunk.doc_id, number) for chunk in self.search(query, method, CANDIDATES) for number in chunk.sections
         )
         return [self.sections[key] for key in list(found)[:k]]
+
+    def _rank_sections(self, rankings: list[list[int]]) -> list[tuple[str, str]]:
+        """Fuse chunk rankings section by section, so a long section cannot win by having many chunks."""
+        scores: dict[tuple[str, str], float] = {}
+        for ranking in rankings:
+            sections = dict.fromkeys((self.chunks[i].doc_id, n) for i in ranking for n in self.chunks[i].sections)
+            for rank, key in enumerate(sections, start=1):
+                scores[key] = scores.get(key, 0.0) + 1 / (RRF_K + rank)
+        return sorted(scores, key=scores.get, reverse=True)
+
+    def search_many(self, question: str, queries: list[tuple[str, str | None]], k: int) -> list[Chunk]:
+        """Let each (query, act) contribute its best sections in turn, then the question as written, first
+        inside each named Act and then in the whole library, in case the Act was the wrong one.
+
+        Searching inside the named Act keeps the Act's name out of the query, where it would pull in
+        sections that repeat the name. Fusing all queries into one ranking would favour sections that
+        are mediocre for every query over the one that answers a single part of the question.
+        """
+        rankings = [self._rank_sections([self._rank_dense(q, act), self._rank_bm25(q, act)]) for q, act in queries]
+        named = dict.fromkeys(act for _, act in queries if act)
+        rankings += [self._rank_sections([self._rank_dense(question, act)]) for act in [*named, None]]
+        merged = dict.fromkeys(key for turn in zip_longest(*rankings) for key in turn if key)
+        return [self.sections[key] for key in list(merged)[:k]]

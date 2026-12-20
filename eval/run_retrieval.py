@@ -1,7 +1,7 @@
-"""Retrieval eval: 2 chunking strategies x 3 retrieval methods. Free, no API key needed.
+"""Retrieval eval: 2 chunking strategies x 3 retrieval methods, and version 2. Free, no API key needed.
 
-Configs with query rewriting are added when every question has a cached rewrite
-(created by `python -m eval.run_answers --rewrite`).
+Setups with query rewriting (version 1) or planned searches (version 2) are added when every question has
+a cached rewrite or plan, which `python -m eval.run_answers` creates.
 
     python -m eval.run_retrieval
     python -m eval.run_retrieval --set heldout
@@ -10,6 +10,7 @@ import argparse
 import json
 from itertools import product
 
+from raglab import pipeline
 from raglab.chunking import Chunk
 from raglab.config import QUESTION_FILES, RESULTS_DIR
 from raglab.retrieval import Retriever
@@ -61,6 +62,20 @@ def main():
     rewrites = {q["id"]: cache.get(cache_key(q["question"])) for q in questions}
     variants = [False, True] if all(rewrites.values()) else [False]
     runs = {}
+
+    def evaluate(search) -> list[dict]:
+        """search: question dict -> ranked chunks"""
+        rows = []
+        for q in questions:
+            chunks = search(q)
+            rows.append({
+                "id": q["id"], "type": q["type"], "gold": q["gold"],
+                "top5": [sorted(chunk.refs) for chunk in chunks[:5]],
+                **score(set(q["gold"]), [chunk.refs for chunk in chunks]),
+                "evidence@5": float(all(evidence_found(q["evidence"], chunks[:5]))),
+            })
+        return rows
+
     for strategy in ("fixed", "section"):
         retriever = Retriever(strategy)
         # "whole sections" is what the answering model reads; it needs section chunks to search.
@@ -68,17 +83,15 @@ def main():
         if strategy == "section":
             searches[" -> whole sections"] = retriever.search_sections
         for (suffix, search), method, rewritten in product(searches.items(), METHODS, variants):
-            rows = []
-            for q in questions:
-                query = rewrites[q["id"]] if rewritten else q["question"]
-                chunks = search(query, method, DEPTH)
-                rows.append({
-                    "id": q["id"], "type": q["type"], "gold": q["gold"],
-                    "top5": [sorted(chunk.refs) for chunk in chunks[:5]],
-                    **score(set(q["gold"]), [chunk.refs for chunk in chunks]),
-                    "evidence@5": float(all(evidence_found(q["evidence"], chunks[:5]))),
-                })
-            runs[f"{strategy} + {method}" + (" + rewrite" if rewritten else "") + suffix] = rows
+            runs[f"{strategy} + {method}" + (" + rewrite" if rewritten else "") + suffix] = evaluate(
+                lambda q: search(rewrites[q["id"]] if rewritten else q["question"], method, DEPTH)
+            )
+    plans = {q["id"]: pipeline.plan(q["question"], cached_only=True) for q in questions}
+    if all(plans.values()):
+        # The loop above ends on the section retriever, which version 2 uses too.
+        runs["version 2: planned searches -> whole sections"] = evaluate(
+            lambda q: pipeline.retrieve(retriever, q["question"], plans[q["id"]], DEPTH)
+        )
 
     metrics = ["hit@1", "hit@3", "hit@5", "evidence@5", "mrr@10"]
     types = list(dict.fromkeys(q["type"] for q in questions))

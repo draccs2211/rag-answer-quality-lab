@@ -8,8 +8,8 @@ import json
 
 from pydantic import BaseModel
 
-from raglab.answer import ask_structured
 from raglab.config import ANSWER_MODEL, ROOT
+from raglab.llm import ask_structured
 
 CACHE_FILE = ROOT / "data" / "rewrites.json"
 PROMPT = """Rewrite the user's question as one English search query for a database of Indian Acts.

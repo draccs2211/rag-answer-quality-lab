@@ -1,10 +1,11 @@
 """Answer-quality eval: faithfulness, correctness and refusals. Uses the OpenAI API.
 
-    python -m eval.run_answers --limit 3      (cheap smoke test, results not saved)
-    python -m eval.run_answers                (all questions)
-    python -m eval.run_answers --rewrite      (all questions, with query rewriting)
-    python -m eval.run_answers --set heldout  (the held-out questions; works with --rewrite)
-    python -m eval.run_answers --rescore      (free: rebuild the report from saved answers)
+    python -m eval.run_answers                        (version 2, development questions)
+    python -m eval.run_answers --set heldout          (other question sets)
+    python -m eval.run_answers --mode rewrite         (version 1: baseline or rewrite)
+    python -m eval.run_answers --limit 3              (cheap smoke test, results not saved)
+    python -m eval.run_answers --rejudge              (judge the correctness of saved answers again, after changing the judge)
+    python -m eval.run_answers --rescore              (free: rebuild the reports from saved answers)
 """
 import argparse
 import json
@@ -13,31 +14,60 @@ from itertools import product
 
 from eval.judge import judge_correctness, judge_faithfulness
 from eval.run_retrieval import evidence_found, load_questions, results_name
+from raglab import pipeline
 from raglab.answer import format_sources, generate, has_devanagari
-from raglab.config import ANSWER_MODEL, CHUNKING, JUDGE_MODEL, METHOD, QUESTION_FILES, RESULTS_DIR, TOP_K
+from raglab.config import (
+    ANSWER_MODEL, CHUNKING, JUDGE_MODEL, METHOD, PLAN_TOP_K, QUESTION_FILES, RESULTS_DIR, TOP_K,
+)
 from raglab.retrieval import Retriever
 from raglab.rewrite import rewrite
 
 
-def evaluate(question: dict, chunks: list) -> dict:
-    result = generate(question["question"], chunks)
-    gold = set(question["gold"])
-    row = {
-        "id": question["id"], "type": question["type"], "question": question["question"],
+MODES = {"baseline": "answers", "rewrite": "answers_rewrite", "plan": "answers_plan"}
+SETUPS = {
+    "baseline": f"version 1, {CHUNKING} + {METHOD}, top {TOP_K}",
+    "rewrite": f"version 1, {CHUNKING} + {METHOD} + rewrite, top {TOP_K}",
+    "plan": f"version 2, planned, top {PLAN_TOP_K}",
+}
+
+
+def retrieve(mode: str, retriever: Retriever, question: str) -> list:
+    if mode == "plan":
+        return pipeline.retrieve(retriever, question, pipeline.plan(question))
+    query = rewrite(question) if mode == "rewrite" else question
+    return retriever.search_sections(query, METHOD, TOP_K)
+
+
+def answer(mode: str, question: dict, chunks: list) -> dict:
+    text = question["question"]
+    if mode == "plan":
+        result = pipeline.answer(text, pipeline.plan(text), chunks)
+        used = pipeline.cited(result, chunks)
+    else:
+        result = generate(text, chunks)
+        used = [chunks[i - 1] for i in result.citations if 1 <= i <= len(chunks)]
+    return {
+        "id": question["id"], "type": question["type"], "question": text,
         "reference": question["reference"], "gold": question["gold"],
         "retrieved": [sorted(chunk.refs) for chunk in chunks],
         "evidence_found": evidence_found(question["evidence"], chunks),
         **result.model_dump(),
+        "cites_gold": any(chunk.refs & set(question["gold"]) for chunk in used),
     }
-    if result.answerable:
-        claims = judge_faithfulness(result.answer, format_sources(chunks))
-        row["claims"] = [claim.model_dump() for claim in claims]
-        cited = [chunks[i - 1].refs for i in result.citations if 1 <= i <= len(chunks)]
-        row["cites_gold"] = any(refs & gold for refs in cited)
-        if gold:
-            row["correctness"] = judge_correctness(
-                question["question"], question["reference"], result.answer
-            ).model_dump()
+
+
+def judge(mode: str, row: dict, chunks: list) -> dict:
+    row["claims_judge"] = JUDGE_MODEL
+    if row["answerable"]:
+        sources = pipeline.format_sources(chunks) if mode == "plan" else format_sources(chunks)
+        row["claims"] = [c.model_dump() for c in judge_faithfulness(row["question"], row["answer"], sources)]
+    return judge_correct(row)
+
+
+def judge_correct(row: dict) -> dict:
+    row["correctness_judge"] = JUDGE_MODEL
+    if row["answerable"] and row["gold"]:
+        row["correctness"] = judge_correctness(row["question"], row["reference"], row["answer"]).model_dump()
     return row
 
 
@@ -64,6 +94,11 @@ def ratio(part: int, whole: int) -> str:
     return f"{part}/{whole} ({part / whole:.0%})" if whole else "n/a"
 
 
+def judged_by(rows: list[dict], key: str) -> str:
+    """Saved answers can be older than the current judge, so the report names the one that was used."""
+    return ", ".join(sorted({row.get(key, "gpt-4o-mini (version 1 prompt)") for row in rows}))
+
+
 def report(rows: list[dict], setup: str = "") -> str:
     answerable = [r for r in rows if r["gold"]]
     unanswerable = [r for r in rows if not r["gold"]]
@@ -73,7 +108,8 @@ def report(rows: list[dict], setup: str = "") -> str:
     correct = [r for r in answerable if r["outcome"] == "correct"]
     lines = [
         f"## Answers: {setup}", "",
-        f"Answers by {ANSWER_MODEL}, judged by {JUDGE_MODEL}, top {TOP_K} whole sections.", "",
+        f"Answers by {ANSWER_MODEL}. Faithfulness judged by {judged_by(rows, 'claims_judge')}, "
+        f"correctness by {judged_by(rows, 'correctness_judge')}.", "",
         "| Metric | Result |", "|---|---|",
         f"| Faithfulness: claims supported by the sources | {ratio(sum(c['supported'] for c in claims), len(claims))} |",
         f"| Faithfulness: answers with every claim supported | {ratio(len(faithful), len(answered))} |",
@@ -94,54 +130,60 @@ def report(rows: list[dict], setup: str = "") -> str:
     return "\n".join(lines) + "\n"
 
 
-def finish(rows: list[dict], rewritten: bool, save: bool, question_set: str = "main"):
+def finish(rows: list[dict], mode: str, question_set: str, save: bool):
     for row in rows:
         row["outcome"] = outcome(row)
-    table = report(rows, f"{CHUNKING} + {METHOD}" + (" + rewrite" if rewritten else "") + f", {question_set} questions")
+    table = report(rows, f"{SETUPS[mode]}, {question_set} questions")
     print(table)
     if save:
         RESULTS_DIR.mkdir(exist_ok=True)
-        name = results_name("answers_rewrite" if rewritten else "answers", question_set)
+        name = results_name(MODES[mode], question_set)
         (RESULTS_DIR / f"{name}.md").write_text(table, encoding="utf-8")
         (RESULTS_DIR / f"{name}.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def rescore():
+def revisit(rejudge: bool):
+    """Rebuild every saved report, judging correctness again if asked to, so that versions can be compared."""
     retriever = Retriever(CHUNKING)
-    for question_set, rewritten in product(QUESTION_FILES, (False, True)):
+    for question_set, mode in product(QUESTION_FILES, MODES):
         questions = {q["id"]: q for q in load_questions(question_set)}
-        name = results_name("answers_rewrite" if rewritten else "answers", question_set)
-        path = RESULTS_DIR / f"{name}.json"
+        path = RESULTS_DIR / f"{results_name(MODES[mode], question_set)}.json"
         if not path.exists():
             continue
         rows = json.loads(path.read_text(encoding="utf-8"))
-        for row in rows:
-            query = rewrite(row["question"]) if rewritten else row["question"]
-            chunks = retriever.search_sections(query, METHOD, TOP_K)
+        retrieved = [retrieve(mode, retriever, row["question"]) for row in rows]
+        for row, chunks in zip(rows, retrieved):
             if [sorted(chunk.refs) for chunk in chunks] != row["retrieved"]:
-                raise SystemExit(f"{name} {row['id']}: retrieval has changed since this run, so re-run the eval.")
-            row.pop("retrieval_hit", None)
+                raise SystemExit(f"{path.name} {row['id']}: retrieval has changed since this run, so re-run the eval.")
             row["evidence_found"] = evidence_found(questions[row["id"]]["evidence"], chunks)
-        finish(rows, rewritten, save=True, question_set=question_set)
+            row["reference"] = questions[row["id"]]["reference"]
+        if rejudge:
+            with ThreadPoolExecutor(4) as pool:
+                rows = list(pool.map(judge_correct, rows))
+        finish(rows, mode, question_set, save=True)
 
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--limit", type=int, help="only run the first N questions, without saving")
-    parser.add_argument("--rewrite", action="store_true", help="rewrite questions before searching")
-    parser.add_argument("--rescore", action="store_true", help="rebuild reports from saved answers, no API calls")
+    parser.add_argument("--mode", choices=MODES, default="plan")
     parser.add_argument("--set", choices=QUESTION_FILES, default="main", dest="question_set")
+    parser.add_argument("--limit", type=int, help="only run the first N questions, without saving")
+    parser.add_argument("--rejudge", action="store_true")
+    parser.add_argument("--rescore", action="store_true")
     args = parser.parse_args()
-    if args.rescore:
-        rescore()
+    if args.rescore or args.rejudge:
+        revisit(args.rejudge)
         return
     questions = load_questions(args.question_set)[: args.limit]
     retriever = Retriever(CHUNKING)
-    queries = [rewrite(q["question"]) if args.rewrite else q["question"] for q in questions]
-    retrieved = [retriever.search_sections(query, METHOD, TOP_K) for query in queries]
+    retrieved = [retrieve(args.mode, retriever, q["question"]) for q in questions]
+
+    def run(question: dict, chunks: list) -> dict:
+        return judge(args.mode, answer(args.mode, question, chunks), chunks)
+
     with ThreadPoolExecutor(4) as pool:
-        rows = list(pool.map(evaluate, questions, retrieved))
-    finish(rows, args.rewrite, save=args.limit is None, question_set=args.question_set)
+        rows = list(pool.map(run, questions, retrieved))
+    finish(rows, args.mode, args.question_set, save=args.limit is None)
 
 
 if __name__ == "__main__":
