@@ -20,6 +20,7 @@
 | section + dense + rewrite -> whole sections | 0.44 | 0.67 | 1.00 | 0.89 | 0.59 |
 | section + hybrid -> whole sections | 0.33 | 0.44 | 0.56 | 0.44 | 0.46 |
 | section + hybrid + rewrite -> whole sections | 0.56 | 0.89 | 0.89 | 0.89 | 0.73 |
+| version 2: planned searches -> whole sections | 0.56 | 0.78 | 1.00 | 0.89 | 0.70 |
 
 ### hit@5 by question type
 
@@ -43,5 +44,6 @@
 | section + dense + rewrite -> whole sections | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
 | section + hybrid -> whole sections | 0.00 | 0.50 | 1.00 | 0.50 | 1.00 |
 | section + hybrid + rewrite -> whole sections | 1.00 | 0.50 | 1.00 | 1.00 | 1.00 |
+| version 2: planned searches -> whole sections | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
 
 hit@k: a chunk of a gold section is in the top k. evidence@5: the top 5 contain every gold quote.

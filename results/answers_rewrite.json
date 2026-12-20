@@ -41,10 +41,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that the maximum value of goods or services for which a District Commission can entertain complaints is one crore rupees, which aligns with the reference provided.",
+   "reason": "The answer correctly states that the maximum value is one crore rupees, which aligns with the reference. It does not mention the possibility of the Central Government prescribing another value, but that is additional information not required by the question.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "D02",
@@ -93,10 +94,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key facts from the reference without contradiction. It states the time frame for disposal of requests as thirty days and specifies the shorter time frame of forty-eight hours for information concerning life or liberty, which aligns with the reference.",
+   "reason": "The answer correctly states that the Public Information Officer must dispose of a request within thirty days of receipt, and within forty-eight hours if the information concerns the life or liberty of a person, matching the reference exactly.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "D03",
@@ -140,10 +142,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key facts from the reference, stating the punishment for identity theft under the Information Technology Act, 2000, including the potential imprisonment term and the fine amount. It does not contradict any information from the reference.",
+   "reason": "The answer states that fraudulent or dishonest use of another person's electronic signature, password, or unique identification feature can lead to imprisonment up to three years, a fine up to one lakh rupees, or both, which aligns with the reference stating imprisonment up to three years and fine up to one lakh rupees.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "D04",
@@ -192,10 +195,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately states that a trade mark registration is valid for ten years and can be renewed for additional periods of ten years, aligning with the reference provided.",
+   "reason": "The answer correctly states that the trade mark registration is valid for ten years and can be renewed for further ten-year periods, aligning with the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "D05",
@@ -239,10 +243,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key fact from the reference regarding the term of copyright in a published literary work under the Copyright Act, 1957, without contradicting it.",
+   "reason": "The answer correctly states that the copyright term lasts until sixty years from the beginning of the calendar year following the year in which the author dies, exactly matching the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "D06",
@@ -275,7 +280,8 @@
   "answerable": false,
   "answer": "The sources do not provide information regarding the validity of an agreement in restraint of trade under the Indian Contract Act, 1872.",
   "citations": [],
-  "outcome": "refused, no evidence retrieved"
+  "outcome": "refused, no evidence retrieved",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "D07",
@@ -319,10 +325,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that the penalty for misbranded food may extend to three lakh rupees, which aligns with the reference. However, it omits the additional information about the Adjudicating Officer's authority to direct corrective action or destruction of the food.",
+   "reason": "The answer correctly states the penalty amount as extending to three lakh rupees, which matches the reference. However, it does not mention the possibility of the Adjudicating Officer directing corrective action or destruction of the food, which is also part of the penalty under the Act. Therefore, the answer is partial.",
    "verdict": "partial"
   },
-  "outcome": "partial, all evidence retrieved"
+  "outcome": "partial, all evidence retrieved",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "D08",
@@ -366,10 +373,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that the minimum number of years of continuous service needed for gratuity under the Payment of Gratuity Act, 1972 is five years, which aligns with the reference provided.",
+   "reason": "The answer correctly states the minimum number of years of continuous service needed for gratuity as five years, which aligns with the reference. Although the reference mentions exceptions for death or disablement, the answer correctly provides the general rule as asked.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "D09",
@@ -413,10 +421,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that an arbitral award in domestic arbitration must be made within twelve months from the date of completion of pleadings, which aligns with the reference. However, it does not mention the possibility of extending this period by up to six months by consent of the parties, which is a key fact from the reference.",
-   "verdict": "partial"
+   "reason": "The answer correctly states that the arbitral award must be made within twelve months from the date of completion of pleadings, which aligns with the reference. However, it does not mention the possibility of extension by consent for up to six months, which is part of the reference. Since the question does not explicitly ask for exceptions or extensions, the answer sufficiently covers the main fact asked for.",
+   "verdict": "correct"
   },
-  "outcome": "partial, all evidence retrieved"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "D10",
@@ -460,10 +469,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key facts from the reference without contradiction. It states the punishment as imprisonment for up to one year, a fine of up to twenty thousand rupees, or both, which aligns perfectly with the reference provided.",
+   "reason": "The answer correctly states the punishment as imprisonment for up to one year, or a fine of up to twenty thousand rupees, or both, which matches the reference exactly.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "D11",
@@ -512,10 +522,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states the penalty of not more than ten percent of the average turnover for the last three preceding financial years, which aligns with the reference. However, it introduces additional information about penalties related to cartels, which is not mentioned in the reference. This additional information does not contradict the reference but goes beyond it.",
+   "reason": "The answer correctly states that the Competition Commission may impose a penalty of not more than ten percent of the average turnover for the last three preceding financial years, which matches the reference. However, it adds information about penalties related to cartels, which is not mentioned in the reference and is not relevant to the question about abuse of dominant position. Since the answer includes the correct penalty for abuse of dominant position but adds unrelated information, it partially answers the question as asked.",
    "verdict": "partial"
   },
-  "outcome": "partial, all evidence retrieved"
+  "outcome": "partial, all evidence retrieved",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "D12",
@@ -565,10 +576,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that no appeal lies against an award of a Lok Adalat, and it emphasizes that the award is final and binding on all parties, which aligns with the reference.",
+   "reason": "The answer states that no appeal lies against the award of a Lok Adalat and that the award is final and binding on all parties, which is in agreement with the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "P01",
@@ -622,10 +634,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that the person who issued the cheque can go to jail and references Section 138 of The Negotiable Instruments Act, 1881, which aligns with the key facts of the reference answer regarding the punishment for dishonour of a cheque due to insufficient funds.",
+   "reason": "The answer correctly states that the person who issued the cheque can go to jail under Section 138 of The Negotiable Instruments Act, 1881, for dishonour due to insufficient funds, with imprisonment up to two years or a fine or both. It aligns with the reference which mentions imprisonment up to two years or fine up to twice the cheque amount or both, given conditions are met. The answer does not mention the conditions such as timely presentation and written demand, but these are extra details not required by the question. Therefore, the answer states every fact the question asks for and agrees with the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "P02",
@@ -684,10 +697,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that if the builder has not handed over the flat by the promised date, the buyer can withdraw and get their money back, including interest at the prescribed rate. It also references the relevant legal provision (Section 18 of the Real Estate (Regulation and Development) Act, 2016), which supports the key facts of the reference answer.",
+   "reason": "The answer states that if the builder does not hand over the flat by the promised date, the buyer can withdraw and get their money back with interest at the prescribed rate, which aligns with the reference. It also mentions the relevant law (RERA 2016 Section 18), which is additional but does not contradict the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "P03",
@@ -741,10 +755,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that it is unlawful for an employer to discharge a woman during her absence under the Maternity Benefit Act and provides additional relevant information about maternity benefits and exceptions for gross misconduct, which does not contradict the reference.",
+   "reason": "The answer correctly states that it is unlawful for an employer to dismiss a woman during her absence under the Maternity Benefit Act, aligning with the reference. It also adds that dismissal during entitlement to maternity benefit does not deprive her of the benefit unless for gross misconduct, which is additional but does not contradict the reference. Therefore, the answer fully addresses the question in agreement with the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "P04",
@@ -793,10 +808,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that under the relevant law, if the condition of providing basic amenities is not met, the transfer can be declared void by the Tribunal at the option of the transferor. It aligns with the reference answer without contradicting any key facts.",
+   "reason": "The answer correctly states that under the Maintenance and Welfare of Parents and Senior Citizens Act, 2007, if the transferee fails to provide basic amenities as conditioned, the transfer can be declared void by the Tribunal at the transferor's option, allowing the transferor to regain the property. This aligns with the reference which states the same condition and remedy.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "P05",
@@ -845,10 +861,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that a person can claim compensation from the company if they were negligent in maintaining security for sensitive personal data, aligning with the reference. It also mentions Section 43A, which is relevant to the context of data protection and liability.",
+   "reason": "The answer states that you can claim money from the company if they were negligent in protecting your sensitive personal data, which aligns with the reference stating that a body corporate negligent in maintaining reasonable security practices causing wrongful loss is liable to pay compensation. It mentions Section 43A, which is relevant, and covers the facts asked for by the question and reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "P06",
@@ -902,10 +919,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that a complaint must be made within three months of the incident or the last incident in a series, and it also mentions the possibility of an extension by the committee, which aligns with the reference. It does not contradict any key facts from the reference.",
+   "reason": "The answer states that the complaint must be made within three months of the incident or the last incident in a series, matching the reference. It also mentions the complaint must be in writing to the Internal or Local Committee, which aligns with the context. The answer does not mention the committee's ability to extend the period by up to three months, but this is an additional detail not required by the question. Therefore, the answer correctly states every fact the question asks for, in agreement with the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "P07",
@@ -954,10 +972,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that there is a rule against paying workers of different sexes differently for the same work, and it cites the relevant legislation (The Equal Remuneration Act, 1976) accurately. It does not contradict any key facts from the reference answer.",
+   "reason": "The answer correctly states that there is a rule against paying workers at less favorable rates based on sex, referencing Section 4 of The Equal Remuneration Act, 1976, and aligns with the reference that no employer may pay a worker less than workers of the opposite sex for the same or similar work.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "P08",
@@ -990,7 +1009,8 @@
   "answerable": false,
   "answer": "The sources do not provide information on the specific age at which a person can sign a legally binding agreement, only stating that a person must be of the age of majority according to the law to which they are subject.",
   "citations": [],
-  "outcome": "refused, all evidence retrieved"
+  "outcome": "refused, all evidence retrieved",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "P09",
@@ -1023,7 +1043,8 @@
   "answerable": false,
   "answer": "The sources do not specify whether a reason must be provided for requesting records under the Right to Information Act, 2005.",
   "citations": [],
-  "outcome": "refused, no evidence retrieved"
+  "outcome": "refused, no evidence retrieved",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "P10",
@@ -1073,10 +1094,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that any individual who meets the criteria outlined in Section 12 is entitled to legal services under the Act, which aligns with the reference. However, it does not explicitly mention the specific groups listed in the reference, such as members of Scheduled Castes or Tribes, victims of trafficking, etc. Therefore, it provides some key facts but misses others.",
+   "reason": "The answer states that any person meeting the criteria in section 12 is entitled to legal services under the Act, subject to the Authority's satisfaction of a prima facie case. However, it does not specify the categories listed in the reference, such as Scheduled Castes or Tribes, victims of trafficking, women and children, persons with disabilities, etc., which the question asks for. Therefore, it only partially addresses the question.",
    "verdict": "partial"
   },
-  "outcome": "partial, all evidence retrieved"
+  "outcome": "partial, all evidence retrieved",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "P11",
@@ -1135,10 +1157,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that a food licence is not needed for petty retailers, hawkers, or temporary stall holders, and emphasizes the need for registration with the specified authority. It aligns with the reference provided.",
+   "reason": "The answer correctly states that a petty retailer (which includes a small roadside cart seller) does not need a food licence but must register with the specified authority, matching the reference exactly.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "P12",
@@ -1192,10 +1215,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that a signed letter admitting the debt constitutes an acknowledgment of liability and references the relevant section of the Limitation Act, 1963, which aligns with the key facts of the reference answer. It does not contradict any information provided in the reference.",
+   "reason": "The answer correctly states that a signed letter admitting the debt constitutes an acknowledgment of liability and that this acknowledgment restarts the limitation period from the time it was signed, in line with the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "P13",
@@ -1239,10 +1263,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key facts from the reference regarding the punishment for demanding dowry, including the imprisonment term and the fine amount, without contradicting any information.",
+   "reason": "The answer correctly states that demanding dowry (car and cash) is punishable with imprisonment of at least six months and up to two years, and a fine up to ten thousand rupees, matching the reference exactly.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "P14",
@@ -1286,10 +1311,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key fact from the reference regarding the timeline for payment of earned wages after termination of employment.",
+   "reason": "The answer correctly states that the employer must pay the earned wages before the expiry of the second working day from the day employment is terminated, exactly matching the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "C01",
@@ -1333,10 +1359,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states the maximum claim value a District Forum could hear under the old Consumer Protection Act, 1986, which is twenty lakh rupees, and does not contradict the reference.",
+   "reason": "The answer correctly states that the maximum claim value a District Forum could hear under the old Consumer Protection Act, 1986 was twenty lakh rupees, which matches the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "C02",
@@ -1380,10 +1407,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states the time frame of forty-five days to appeal a District Commission order to the State Commission, which aligns with the reference provided. It does not contradict any key facts.",
+   "reason": "The answer correctly states the time period of forty-five days to appeal a District Commission order to the State Commission, which matches the reference. However, it does not mention that this period is extendable if there was sufficient cause. Since the question only asks for the number of days, the answer is acceptable as correct.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "C03",
@@ -1432,10 +1460,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states the time frame allowed to appeal a District Forum order to the State Commission as thirty days, which aligns with the reference. It does not contradict any key facts from the reference.",
+   "reason": "The answer correctly states the number of days allowed to appeal a District Forum order to the State Commission as thirty days, which matches the reference. Although the reference mentions the period is extendable if there is sufficient cause, the question only asks for the number of days allowed, so the answer is complete and correct.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "C04",
@@ -1479,10 +1508,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that a couple must live separately for one year or more to seek mutual consent divorce under the Special Marriage Act, 1954, which aligns with the reference.",
+   "reason": "The answer states that the couple must have lived separately for one year or more to seek mutual consent divorce under the Special Marriage Act, 1954, which matches the reference exactly.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "C05",
@@ -1531,10 +1561,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key facts from the reference without contradiction. It correctly states that the earliest time for the second motion is six months and the latest is eighteen months after the petition was presented.",
+   "reason": "The answer correctly states that the earliest time for the second motion is six months after the petition is presented and the latest time is eighteen months after the petition is presented, which matches the reference exactly.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "C06",
@@ -1584,10 +1615,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states the minimum punishment for taking dowry as imprisonment of not less than five years, which aligns with the reference. However, it also provides the punishment for demanding dowry, which is not mentioned in the reference. The answer does not contradict any key facts from the reference and provides additional relevant information.",
-   "verdict": "correct"
+   "reason": "The answer correctly states that the minimum punishment for taking dowry is imprisonment for not less than five years, matching the reference. However, the reference does not mention the punishment for demanding dowry, so the answer's statement about demanding dowry (six months imprisonment) is not supported by the reference. Since the question asks for the minimum punishment for taking dowry as opposed to demanding it, and the answer provides both, but the reference only supports the punishment for taking dowry, the answer partially addresses the question correctly but includes unsupported information about demanding dowry.",
+   "verdict": "partial"
   },
-  "outcome": "correct"
+  "outcome": "partial, all evidence retrieved",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "C07",
@@ -1631,10 +1663,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key facts from the reference without contradiction. It states the punishment as imprisonment for up to six years and a fine of up to five lakh rupees, which aligns with the reference provided.",
+   "reason": "The answer correctly states the punishment as imprisonment up to six years and a fine up to five lakh rupees, which matches the reference exactly.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "C08",
@@ -1678,10 +1711,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key facts from the reference without contradiction. It states the potential imprisonment term and the fine amount correctly.",
+   "reason": "The answer states the punishment as imprisonment up to seven years and a fine up to five lakh rupees, which exactly matches the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "M01",
@@ -1733,10 +1767,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states the time limit for filing a first appeal and the daily fine the officer can face, without contradicting any key facts from the reference.",
+   "reason": "The answer correctly states that the first appeal must be filed within thirty days from the expiry of the time limit, matching the reference. It also correctly states the daily fine of two hundred and fifty rupees and the maximum total penalty of twenty-five thousand rupees, in agreement with the reference. Therefore, it includes all facts asked for and aligns with the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "M02",
@@ -1788,10 +1823,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key facts from the reference regarding the punishment for a bounced cheque and the time frame for filing a complaint.",
+   "reason": "The answer correctly states the punishment as imprisonment up to two years, or a fine up to twice the cheque amount, or both, matching the reference. It also correctly states that the complaint must be filed within one month of the date on which the cause of action arises, consistent with the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "M03",
@@ -1848,10 +1884,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key facts from the reference regarding the time limit for filing a consumer complaint and the consequences of disobeying a consumer commission's order, without contradicting any information.",
+   "reason": "The answer correctly states the two-year time limit for filing a consumer complaint and mentions the possibility of condonation of delay with recorded reasons, matching the reference. It also accurately describes the punishment for disobeying a consumer commission's order, including imprisonment and fines within the specified ranges.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "M04",
@@ -1903,10 +1940,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key facts from the reference without contradicting any of them. It correctly states the maximum advance payment a builder can take and the requirement for registration before advertising a project.",
+   "reason": "The answer correctly states that a builder can take a maximum of ten percent of the cost before signing an agreement for sale, matching the reference. It also correctly states that the builder cannot advertise or market a project before registering it with the Real Estate Regulatory Authority, in agreement with the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "M05",
@@ -1958,10 +1996,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key facts from the reference without contradiction. It correctly states the maximum maintenance amount and the punishment for abandonment.",
+   "reason": "The answer correctly states that the maximum monthly maintenance is ten thousand rupees per month and accurately describes the punishment for abandonment as imprisonment up to three months, or a fine up to five thousand rupees, or both, matching the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "M06",
@@ -2013,10 +2052,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key facts from the reference, stating that every employer must set up an Internal Complaints Committee and that failure to do so results in a fine of up to fifty thousand rupees. It does not contradict any information from the reference.",
+   "reason": "The answer correctly states that every employer must constitute an Internal Complaints Committee and that failure to do so is punishable with a fine up to fifty thousand rupees, matching the reference exactly.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "H01",
@@ -2060,10 +2100,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key facts from the reference without contradicting any of them.",
+   "reason": "The answer correctly states the punishment for cheque bounce as imprisonment up to two years, or a fine up to twice the cheque amount, or both, which matches the reference exactly.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "H02",
@@ -2112,10 +2153,11 @@
   ],
   "cites_gold": false,
   "correctness": {
-   "reason": "The answer incorrectly states that the response time is 45 days with Central Information Commission approval for human rights violations, which contradicts the reference that specifies a 30-day response time and a 48-hour response time for life or liberty concerns.",
+   "reason": "The answer states that the RTI response time is 30 days, which aligns with the reference. However, it incorrectly adds that if the information concerns human rights violations, the response time is 45 days with CIC approval, which contradicts the reference that specifies 48 hours if it concerns life or liberty. Therefore, the answer contradicts the reference and provides incorrect information about the response time for urgent matters.",
    "verdict": "incorrect"
   },
-  "outcome": "incorrect, no evidence retrieved"
+  "outcome": "incorrect, no evidence retrieved",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "H03",
@@ -2164,10 +2206,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key facts from the reference regarding the punishment for demanding dowry, including the minimum and maximum imprisonment duration and the fine amount. It does not contradict any information from the reference.",
+   "reason": "The answer correctly states the punishment for demanding dowry as imprisonment of at least six months and up to two years, along with a fine of up to ten thousand rupees, which matches the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "H04",
@@ -2211,10 +2254,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that an employee must have at least five years of continuous service to be eligible for gratuity, which aligns with the reference provided. It does not contradict any key facts.",
+   "reason": "The answer correctly states that at least five years of continuous service is required to be eligible for gratuity, matching the reference. It does not mention the exceptions for death or disablement, but the question did not ask for exceptions.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "U01",
@@ -2243,7 +2287,8 @@
   "answerable": false,
   "answer": "The sources do not contain information regarding the punishment for murder in India.",
   "citations": [],
-  "outcome": "correct refusal"
+  "outcome": "correct refusal",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "U02",
@@ -2272,7 +2317,8 @@
   "answerable": false,
   "answer": "The sources do not contain information about the fine for drunk driving under the Motor Vehicles Act, 1988.",
   "citations": [],
-  "outcome": "correct refusal"
+  "outcome": "correct refusal",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "U03",
@@ -2301,7 +2347,8 @@
   "answerable": false,
   "answer": "The sources do not provide information about the current minimum daily wage for an unskilled worker in Delhi. Specific wage rates are not mentioned in the provided sections.",
   "citations": [],
-  "outcome": "correct refusal"
+  "outcome": "correct refusal",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "U04",
@@ -2330,7 +2377,8 @@
   "answerable": false,
   "answer": "The sources do not specify the exact amount of the application fee for filing an RTI request with a central government office.",
   "citations": [],
-  "outcome": "correct refusal"
+  "outcome": "correct refusal",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "U05",
@@ -2359,7 +2407,8 @@
   "answerable": false,
   "answer": "The sources do not contain information regarding the validity period of a patent in India.",
   "citations": [],
-  "outcome": "correct refusal"
+  "outcome": "correct refusal",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "U06",
@@ -2388,7 +2437,8 @@
   "answerable": false,
   "answer": "The sources do not contain information about the Digital Personal Data Protection Act, 2023.",
   "citations": [],
-  "outcome": "correct refusal"
+  "outcome": "correct refusal",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "U07",
@@ -2417,7 +2467,8 @@
   "answerable": false,
   "answer": "The sources do not contain information regarding the rate of GST applicable to restaurant bills.",
   "citations": [],
-  "outcome": "correct refusal"
+  "outcome": "correct refusal",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "U08",
@@ -2446,6 +2497,7 @@
   "answerable": false,
   "answer": "The sources do not contain information regarding the notice period required for eviction under the Delhi Rent Control Act, 1958.",
   "citations": [],
-  "outcome": "correct refusal"
+  "outcome": "correct refusal",
+  "correctness_judge": "gpt-4.1-mini"
  }
 ]

@@ -1,6 +1,6 @@
-## Answers: section + dense + rewrite, main questions
+## Answers: version 1, section + dense + rewrite, top 5, main questions
 
-Answers by gpt-4o-mini, judged by gpt-4o-mini, top 5 whole sections.
+Answers by gpt-4o-mini. Faithfulness judged by gpt-4o-mini (version 1 prompt), correctness by gpt-4.1-mini.
 
 | Metric | Result |
 |---|---|
@@ -15,9 +15,9 @@ Answers by gpt-4o-mini, judged by gpt-4o-mini, top 5 whole sections.
 
 | Outcome | direct | paraphrase | confusable | multi | hindi_hinglish | unanswerable | IDs if not correct |
 |---|---|---|---|---|---|---|---|
-| correct | 8 | 11 | 8 | 6 | 3 | 0 |  |
+| correct | 9 | 11 | 7 | 6 | 3 | 0 |  |
 | correct refusal | 0 | 0 | 0 | 0 | 0 | 8 |  |
 | incorrect, no evidence retrieved | 0 | 0 | 0 | 0 | 1 | 0 | H02 |
-| partial, all evidence retrieved | 3 | 1 | 0 | 0 | 0 | 0 | D07, D09, D11, P10 |
+| partial, all evidence retrieved | 2 | 1 | 1 | 0 | 0 | 0 | D07, D11, P10, C06 |
 | refused, all evidence retrieved | 0 | 1 | 0 | 0 | 0 | 0 | P08 |
 | refused, no evidence retrieved | 1 | 1 | 0 | 0 | 0 | 0 | D06, P09 |

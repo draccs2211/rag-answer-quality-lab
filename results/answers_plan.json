@@ -1,0 +1,4216 @@
+[
+ {
+  "id": "D01",
+  "type": "direct",
+  "question": "What is the maximum value of goods or services for which a District Commission can entertain complaints under the Consumer Protection Act, 2019?",
+  "reference": "The District Commission can entertain complaints where the value paid as consideration does not exceed one crore rupees, unless the Central Government prescribes another value.",
+  "gold": [
+   "consumer-protection-2019#34"
+  ],
+  "retrieved": [
+   [
+    "consumer-protection-2019#47"
+   ],
+   [
+    "consumer-protection-2019#34"
+   ],
+   [
+    "consumer-protection-2019#58"
+   ],
+   [
+    "consumer-protection-2019#18"
+   ],
+   [
+    "consumer-protection-1986#17"
+   ],
+   [
+    "consumer-protection-2019#39"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "B",
+    "act_covers": "Jurisdiction of District Commission for consumer complaints",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "The maximum value of goods or services for which a District Commission can entertain complaints under the Consumer Protection Act, 2019 is one crore rupees, as stated in Section 34(1).",
+  "citations": [
+   "B"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The maximum value of goods or services for which a District Commission can entertain complaints under the Consumer Protection Act, 2019 is one crore rupees.",
+    "evidence": "The Consumer Protection Act, 2019 - Section 34. Jurisdiction of District Commission.\n(1) Subject to the other provisions of this Act, the District Commission shall have jurisdiction to entertain complaints where the value of the goods or services paid as consideration does not exceed one crore rupees:",
+    "reason": "Section 34(1) explicitly states the District Commission's jurisdiction limit as complaints where the value does not exceed one crore rupees.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the maximum value is one crore rupees, matching the reference. It also cites the relevant section, which aligns with the reference's information. The answer does not contradict or omit the key fact asked for.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "D02",
+  "type": "direct",
+  "question": "Within how many days must a Public Information Officer dispose of a request under the Right to Information Act, 2005?",
+  "reference": "Within thirty days of receipt of the request; within forty-eight hours if the information concerns the life or liberty of a person.",
+  "gold": [
+   "right-to-information-2005#7"
+  ],
+  "retrieved": [
+   [
+    "right-to-information-2005#7"
+   ],
+   [
+    "right-to-information-2005#19"
+   ],
+   [
+    "right-to-information-2005#11"
+   ],
+   [
+    "right-to-information-2005#5"
+   ],
+   [
+    "right-to-information-2005#6"
+   ],
+   [
+    "right-to-information-2005#26"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Disposal of requests for information under the Right to Information Act",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Appeals related to decisions made under the Right to Information Act",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Disclosure of third party information under the Right to Information Act",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Designation of Public Information Officers under the Right to Information Act",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Requests for obtaining information under the Right to Information Act",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Educational programs related to the Right to Information Act",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "A Public Information Officer must dispose of a request under the Right to Information Act, 2005 within thirty days of receipt of the request, or within forty-eight hours if it concerns the life or liberty of a person.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "A Public Information Officer must dispose of a request under the Right to Information Act, 2005 within thirty days of receipt of the request.",
+    "evidence": "Section 7(1): \"...on receipt of a request under section 6 shall, as expeditiously as possible, and in any case within thirty days of the receipt of the request, either provide the information ... or reject the request...\"",
+    "reason": "The source explicitly states the thirty days period for disposal of a request.",
+    "supported": true
+   },
+   {
+    "claim": "If the information sought concerns the life or liberty of a person, it shall be provided within forty-eight hours of the receipt of the request.",
+    "evidence": "Section 7(1) proviso: \"Provided that where the information sought for concerns the life or liberty of a person, the same shall be provided within forty-eight hours of the receipt of the request.\"",
+    "reason": "The source explicitly states the 48 hours period for such cases.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that a Public Information Officer must dispose of a request within thirty days of receipt, and within forty-eight hours if the information concerns the life or liberty of a person, matching the reference exactly.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "D03",
+  "type": "direct",
+  "question": "What is the punishment for identity theft under the Information Technology Act, 2000?",
+  "reference": "Imprisonment for a term which may extend to three years, and a fine which may extend to one lakh rupees.",
+  "gold": [
+   "information-technology-2000#66C"
+  ],
+  "retrieved": [
+   [
+    "information-technology-2000#66B"
+   ],
+   [
+    "information-technology-2000#66C"
+   ],
+   [
+    "information-technology-2000#66D"
+   ],
+   [
+    "information-technology-2000#72"
+   ],
+   [
+    "information-technology-2000#65"
+   ],
+   [
+    "information-technology-2000#71"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "B",
+    "act_covers": "Punishment for identity theft",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "The punishment for identity theft under the Information Technology Act, 2000, as stated in Section 66C, is imprisonment for a term which may extend to three years and a fine which may extend to rupees one lakh.",
+  "citations": [
+   "B"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The punishment for identity theft under the Information Technology Act, 2000, as stated in Section 66C, is imprisonment for a term which may extend to three years and a fine which may extend to rupees one lakh.",
+    "evidence": "The Information Technology Act, 2000 - Section 66C. Punishment for identity theft.\nWhoever, fraudulently or dishonestly make use of the electronic signature, password or any other unique identification feature of any other person, shall be punished with imprisonment of either description for a term which may extend to three years and shall also be liable to fine which may extend to rupees one lakh.",
+    "reason": "The answer accurately quotes the punishment and section number from Source B.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states the punishment for identity theft under the Information Technology Act, 2000, matching the reference exactly in terms of imprisonment duration and fine amount.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "D04",
+  "type": "direct",
+  "question": "For how long is a trade mark registration valid under the Trade Marks Act, 1999, and can it be renewed?",
+  "reference": "Registration is for ten years and may be renewed from time to time, each renewal being for a further ten years.",
+  "gold": [
+   "trade-marks-1999#25"
+  ],
+  "retrieved": [
+   [
+    "trade-marks-1999#25"
+   ],
+   [
+    "trade-marks-1999#36G"
+   ],
+   [
+    "trade-marks-1999#28"
+   ],
+   [
+    "trade-marks-1999#23"
+   ],
+   [
+    "trade-marks-1999#16"
+   ],
+   [
+    "trade-marks-1999#36E"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Duration and renewal of trade mark registration",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Duration and renewal of international trade mark registration",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Rights conferred by registration of trade marks",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Registration process of trade marks",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Registration of associated trade marks",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "International registrations where India has been designated",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Under the Trade Marks Act, 1999, the registration of a trade mark is valid for a period of ten years from the date of expiration of the original registration or the last renewal. It can be renewed for further periods of ten years, subject to the payment of the prescribed fee and compliance with the prescribed conditions. The renewal application must be made within the prescribed period before the expiration of the last registration.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The registration of a trade mark is valid for a period of ten years.",
+    "evidence": "The registration of a trade mark, after the commencement of this Act, shall be for a period of ten years",
+    "reason": "Section 25(1) explicitly states the registration period as ten years.",
+    "supported": true
+   },
+   {
+    "claim": "The registration can be renewed for further periods of ten years.",
+    "evidence": "renew the registration of the trade mark for a period of ten years from the date of expiration of the original registration or of the last renewal of registration",
+    "reason": "Section 25(2) states renewal is for ten years from expiration of last registration.",
+    "supported": true
+   },
+   {
+    "claim": "Renewal is subject to payment of the prescribed fee and compliance with prescribed conditions.",
+    "evidence": "on application made by the registered proprietor of a trade mark in the prescribed manner and within the prescribed period and subject to payment of the prescribed fee",
+    "reason": "Section 25(2) requires application in prescribed manner, period and payment of fee for renewal.",
+    "supported": true
+   },
+   {
+    "claim": "The renewal application must be made within the prescribed period before the expiration of the last registration.",
+    "evidence": "At the prescribed time before the expiration of the last registration of a trade mark the Registrar shall send notice in the prescribed manner ... conditions as to payment of fees and otherwise upon which a renewal of registration may be obtained",
+    "reason": "Section 25(3) indicates renewal conditions and timing are prescribed and notified before expiration.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the registration is valid for ten years and can be renewed for further ten-year periods, aligning with the reference. It also adds details about renewal conditions and timing, which do not contradict the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "D05",
+  "type": "direct",
+  "question": "What is the term of copyright in a published literary work under the Copyright Act, 1957?",
+  "reference": "It lasts until sixty years from the beginning of the calendar year following the year in which the author dies.",
+  "gold": [
+   "copyright-1957#22"
+  ],
+  "retrieved": [
+   [
+    "copyright-1957#22"
+   ],
+   [
+    "copyright-1957#14"
+   ],
+   [
+    "copyright-1957#24"
+   ],
+   [
+    "copyright-1957#23"
+   ],
+   [
+    "copyright-1957#28A"
+   ],
+   [
+    "copyright-1957#3"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Term of copyright in published literary works",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Meaning of copyright",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Term of copyright in posthumous works",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Term of copyright in anonymous and pseudonymous works",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Term of copyright in works of public undertakings",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Meaning of publication",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "The term of copyright in a published literary work under the Copyright Act, 1957 is until sixty years from the beginning of the calendar year next following the year in which the author dies, as stated in Section 22.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The term of copyright in a published literary work under the Copyright Act, 1957 is until sixty years from the beginning of the calendar year next following the year in which the author dies.",
+    "evidence": "The Copyright Act, 1957 - Section 22. Term of copyright in published literary, dramatic, musical and artistic works.\nExcept as otherwise hereinafter provided, copyright shall subsist in any literary, dramatic, musical or artistic work published within the lifetime of the author until [sixty years] from the beginning of the calendar year next following the year in which the author dies.",
+    "reason": "Section 22 explicitly states the term of copyright for published literary works as sixty years from the beginning of the calendar year next following the year of the author's death.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the term of copyright lasts until sixty years from the beginning of the calendar year following the year in which the author dies, matching the reference exactly.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "D06",
+  "type": "direct",
+  "question": "Is an agreement in restraint of trade valid under the Indian Contract Act, 1872?",
+  "reference": "No. An agreement restraining anyone from exercising a lawful profession, trade or business is void to that extent, except that a seller of goodwill may agree not to carry on a similar business within reasonable local limits.",
+  "gold": [
+   "contract-1872#27"
+  ],
+  "retrieved": [
+   [
+    "contract-1872#27"
+   ],
+   [
+    "contract-1872#76"
+   ],
+   [
+    "contract-1872#26"
+   ],
+   [
+    "contract-1872#79"
+   ],
+   [
+    "contract-1872#29"
+   ],
+   [
+    "contract-1872#1"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Agreements related to trade and business",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Not applicable (repealed)",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Agreements related to marriage",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Not applicable (repealed)",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Agreements related to uncertainty",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "General provisions of the Indian Contract Act",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "An agreement in restraint of trade is generally void under the Indian Contract Act, 1872, as stated in Section 27. However, there is an exception for agreements made when selling the good-will of a business, allowing the seller to refrain from carrying on a similar business within specified reasonable local limits, as long as the buyer continues the business.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "An agreement in restraint of trade is generally void under the Indian Contract Act, 1872, as stated in Section 27.",
+    "evidence": "Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void.",
+    "reason": "Section 27 explicitly states that agreements restraining lawful trade are void.",
+    "supported": true
+   },
+   {
+    "claim": "There is an exception for agreements made when selling the good-will of a business, allowing the seller to refrain from carrying on a similar business within specified reasonable local limits, as long as the buyer continues the business.",
+    "evidence": "Exception 1.—Saving of agreement not to carry on business of which good-will is sold.—One who sells the good-will of a business may agree with the buyer to refrain from carrying on a similar business, within specified local limits, so long as the buyer, or any person deriving title to the good-will from him, carries on a like business therein, provided that such limits appear to the Court reasonable, regard being had to the nature of the business.",
+    "reason": "Section 27 provides this specific exception with conditions on local limits and continuation of business by buyer.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that agreements in restraint of trade are generally void under the Indian Contract Act, 1872, and mentions the exception related to the sale of goodwill with reasonable local limits, aligning with the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "D07",
+  "type": "direct",
+  "question": "What is the penalty for misbranded food under the Food Safety and Standards Act, 2006?",
+  "reference": "A penalty which may extend to three lakh rupees; the Adjudicating Officer may also direct corrective action or destruction of the food.",
+  "gold": [
+   "food-safety-2006#52"
+  ],
+  "retrieved": [
+   [
+    "food-safety-2006#52"
+   ],
+   [
+    "food-safety-2006#54"
+   ],
+   [
+    "food-safety-2006#51"
+   ],
+   [
+    "food-safety-2006#53"
+   ],
+   [
+    "food-safety-2006#50"
+   ],
+   [
+    "food-safety-2006#56"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Penalty for misbranded food",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "The penalty for misbranded food under the Food Safety and Standards Act, 2006 is a penalty which may extend to three lakh rupees, as stated in Section 52.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The penalty for misbranded food under the Food Safety and Standards Act, 2006 is a penalty which may extend to three lakh rupees, as stated in Section 52.",
+    "evidence": "The Food Safety And Standards Act, 2006 - Section 52. Penalty for misbranded food.\n(1)Any person who whether by himself or by any other person on his behalf manufactures for sale or stores or sells or distributes or imports any article of food for human consumption which is misbranded, shall be liable to a penalty which may extend to three lakh rupees.",
+    "reason": "The source explicitly states the penalty amount and section number for misbranded food.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states the penalty amount of up to three lakh rupees for misbranded food under the Food Safety and Standards Act, 2006, matching the reference. However, it does not mention the additional possible directions by the Adjudicating Officer for corrective action or destruction of the food, which is part of the reference. Therefore, it partially covers the facts asked for.",
+   "verdict": "partial"
+  },
+  "outcome": "partial, all evidence retrieved"
+ },
+ {
+  "id": "D08",
+  "type": "direct",
+  "question": "What is the minimum number of years of continuous service needed for gratuity under the Payment of Gratuity Act, 1972?",
+  "reference": "Not less than five years of continuous service, except that five years is not necessary where employment ends because of death or disablement.",
+  "gold": [
+   "gratuity-1972#4"
+  ],
+  "retrieved": [
+   [
+    "gratuity-1972#2A"
+   ],
+   [
+    "gratuity-1972#2"
+   ],
+   [
+    "gratuity-1972#4"
+   ],
+   [
+    "gratuity-1972#4A"
+   ],
+   [
+    "gratuity-1972#7"
+   ],
+   [
+    "gratuity-1972#5"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "C",
+    "act_covers": "Payment of gratuity upon termination of employment after continuous service",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "The minimum number of years of continuous service needed for gratuity under the Payment of Gratuity Act, 1972 is five years, as stated in Section 4(1). This applies to termination of employment due to superannuation, retirement, resignation, death, or disablement due to accident or disease.",
+  "citations": [
+   "C"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The minimum number of years of continuous service needed for gratuity under the Payment of Gratuity Act, 1972 is five years.",
+    "evidence": "Section 4. Payment of gratuity. (1) Gratuity shall be payable to an employee on the termination of his employment after he has rendered continuous service for not less than five years,—",
+    "reason": "Section 4(1) explicitly states gratuity is payable after continuous service of not less than five years.",
+    "supported": true
+   },
+   {
+    "claim": "This applies to termination of employment due to superannuation, retirement, resignation, death, or disablement due to accident or disease.",
+    "evidence": "Section 4. Payment of gratuity. (1) Gratuity shall be payable to an employee on the termination of his employment after he has rendered continuous service for not less than five years,— (a) on his superannuation, or (b) on his retirement or resignation, or (c) on his death or disablement due to accident or disease:",
+    "reason": "Section 4(1) lists these specific grounds for termination where gratuity is payable after five years of continuous service.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the minimum number of years of continuous service needed for gratuity is five years, aligning with the reference. It also mentions that this applies to termination due to superannuation, retirement, resignation, death, or disablement, which is consistent with the reference's exception that five years is not necessary in case of death or disablement.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "D09",
+  "type": "direct",
+  "question": "Within what time must an arbitral award be made in a domestic arbitration under section 29A of the Arbitration and Conciliation Act, 1996?",
+  "reference": "Within twelve months from the date of completion of pleadings; the parties may by consent extend this by up to six months.",
+  "gold": [
+   "arbitration-1996#29A"
+  ],
+  "retrieved": [
+   [
+    "arbitration-1996#29A"
+   ],
+   [
+    "arbitration-1996#33"
+   ],
+   [
+    "arbitration-1996#2"
+   ],
+   [
+    "arbitration-1996#31"
+   ],
+   [
+    "arbitration-1996#35"
+   ],
+   [
+    "arbitration-1996#29B"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Time limits for arbitral awards in domestic arbitration",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Correction and interpretation of arbitral awards",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Definitions related to arbitration",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Form and contents of arbitral awards",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Finality of arbitral awards",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Fast track procedure for arbitration",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "In a domestic arbitration under Section 29A of the Arbitration and Conciliation Act, 1996, the arbitral award must be made within a period of twelve months from the date of completion of pleadings. This period may be extended by the parties for a further period not exceeding six months, with the consent of the parties.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "In a domestic arbitration under Section 29A of the Arbitration and Conciliation Act, 1996, the arbitral award must be made within a period of twelve months from the date of completion of pleadings.",
+    "evidence": "Section 29A. Time limit for arbitral award.\n(1) The award in matters other than international commercial arbitration shall be made by the arbitral tribunal within a period of twelve months from the date of completion of pleadings under sub-section (4) of section 23:",
+    "reason": "The source explicitly states the twelve months period for awards other than international commercial arbitration, i.e., domestic arbitration.",
+    "supported": true
+   },
+   {
+    "claim": "This period may be extended by the parties for a further period not exceeding six months, with the consent of the parties.",
+    "evidence": "(3) The parties may, by consent, extend the period specified in sub-section (1) for making award for a further period not exceeding six months.",
+    "reason": "The source states that the parties may extend the twelve months period by consent for up to six months.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the arbitral award must be made within twelve months from the date of completion of pleadings and that the parties may extend this period by up to six months by consent, exactly matching the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "D10",
+  "type": "direct",
+  "question": "What is the punishment for breach of a protection order under the Protection of Women from Domestic Violence Act, 2005?",
+  "reference": "Imprisonment for up to one year, or a fine of up to twenty thousand rupees, or both.",
+  "gold": [
+   "domestic-violence-2005#31"
+  ],
+  "retrieved": [
+   [
+    "domestic-violence-2005#33"
+   ],
+   [
+    "domestic-violence-2005#31"
+   ],
+   [
+    "domestic-violence-2005#1"
+   ],
+   [
+    "domestic-violence-2005#12"
+   ],
+   [
+    "domestic-violence-2005#25"
+   ],
+   [
+    "domestic-violence-2005#19"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "B",
+    "act_covers": "Breach of protection orders under domestic violence law",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "A breach of a protection order under the Protection of Women From Domestic Violence Act, 2005, is punishable with imprisonment of either description for a term which may extend to one year, or with fine which may extend to twenty thousand rupees, or with both, as stated in Section 31(1).",
+  "citations": [
+   "B"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "A breach of a protection order under the Protection of Women From Domestic Violence Act, 2005, is punishable with imprisonment of either description for a term which may extend to one year, or with fine which may extend to twenty thousand rupees, or with both.",
+    "evidence": "The Protection Of Women From Domestic Violence Act, 2005 - Section 31. Penalty for breach of protection order by respondent.\n(1) A breach of protection order, or of an interim protection order, by the respondent shall be an offence under this Act and shall be punishable with imprisonment of either description for a term which may extend to one year, or with fine which may extend to twenty thousand rupees, or with both.",
+    "reason": "The claim exactly matches the text of Section 31(1) of the Act.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states the punishment for breach of a protection order under the Protection of Women from Domestic Violence Act, 2005, matching the reference: imprisonment up to one year, or a fine up to twenty thousand rupees, or both.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "D11",
+  "type": "direct",
+  "question": "What penalty can the Competition Commission impose on an enterprise for abuse of dominant position under the Competition Act, 2002?",
+  "reference": "A penalty of not more than ten per cent of the average turnover for the last three preceding financial years.",
+  "gold": [
+   "competition-2002#27"
+  ],
+  "retrieved": [
+   [
+    "competition-2002#4"
+   ],
+   [
+    "competition-2002#27"
+   ],
+   [
+    "competition-2002#43A"
+   ],
+   [
+    "competition-2002#28"
+   ],
+   [
+    "competition-2002#19"
+   ],
+   [
+    "competition-2002#39"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "B",
+    "act_covers": "Orders by the Commission regarding abuse of dominant position",
+    "applies": true
+   },
+   {
+    "source": "C",
+    "act_covers": "Penalty for non-furnishing of information on combinations",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Division of enterprise enjoying dominant position",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Inquiry into agreements and dominant position of enterprise",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Execution of orders imposing monetary penalty",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "The Competition Commission may impose a penalty of not more than ten per cent. of the average of the turnover for the last three preceding financial years on each enterprise involved in the abuse of dominant position, as per Section 27 of the Competition Act, 2002.",
+  "citations": [
+   "B"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The Competition Commission may impose a penalty of not more than ten per cent. of the average of the turnover for the last three preceding financial years on each enterprise involved in the abuse of dominant position.",
+    "evidence": "(b) impose such penalty, as it may deem fit which shall be not more than ten per cent. of the average of the turnover for the last three preceding financial years, upon each of such person or enterprises which are parties to such agreements or abuse:",
+    "reason": "Section 27(b) explicitly states the penalty limit and basis for abuse of dominant position.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the Competition Commission may impose a penalty of not more than ten percent of the average turnover for the last three preceding financial years on each enterprise involved in abuse of dominant position, which aligns with the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "D12",
+  "type": "direct",
+  "question": "Does an appeal lie against an award of a Lok Adalat under the Legal Services Authorities Act, 1987?",
+  "reference": "No. The award is final and binding on all parties and no appeal lies to any court against it.",
+  "gold": [
+   "legal-services-1987#21"
+  ],
+  "retrieved": [
+   [
+    "legal-services-1987#21"
+   ],
+   [
+    "legal-services-1987#22E"
+   ],
+   [
+    "legal-services-1987#20"
+   ],
+   [
+    "legal-services-1987#22"
+   ],
+   [
+    "legal-services-1987#19"
+   ],
+   [
+    "legal-services-1987#22C"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Awards made by Lok Adalat",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Awards made by Permanent Lok Adalat",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Cognizance of cases by Lok Adalats",
+    "applies": true
+   },
+   {
+    "source": "D",
+    "act_covers": "Powers of Lok Adalat or Permanent Lok Adalat",
+    "applies": true
+   },
+   {
+    "source": "E",
+    "act_covers": "Organisation of Lok Adalats",
+    "applies": true
+   },
+   {
+    "source": "F",
+    "act_covers": "Cognizance of cases by Permanent Lok Adalat",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "No appeal lies against an award of a Lok Adalat under the Legal Services Authorities Act, 1987, as stated in Section 21(2), which specifies that every award made by a Lok Adalat shall be final and binding on all parties to the dispute, and no appeal shall lie to any court against the award.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "No appeal lies against an award of a Lok Adalat under the Legal Services Authorities Act, 1987.",
+    "evidence": "Section 21(2): Every award made by a Lok Adalat shall be final and binding on all the parties to the dispute, and no appeal shall lie to any court against the award.",
+    "reason": "The source explicitly states that no appeal shall lie to any court against the award of a Lok Adalat.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that no appeal lies against an award of a Lok Adalat under the Legal Services Authorities Act, 1987, and that the award is final and binding on all parties, matching the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "P01",
+  "type": "paraphrase",
+  "question": "Someone gave me a cheque and the bank sent it back because there was no money in the account. Can that person go to jail?",
+  "reference": "Yes. Dishonour of a cheque for insufficient funds is an offence punishable with imprisonment of up to two years, or a fine of up to twice the cheque amount, or both, if conditions such as timely presentation and a written demand are met.",
+  "gold": [
+   "negotiable-instruments-1881#138"
+  ],
+  "retrieved": [
+   [
+    "negotiable-instruments-1881#138"
+   ],
+   [
+    "negotiable-instruments-1881#99"
+   ],
+   [
+    "negotiable-instruments-1881#84"
+   ],
+   [
+    "negotiable-instruments-1881#131"
+   ],
+   [
+    "negotiable-instruments-1881#139"
+   ],
+   [
+    "negotiable-instruments-1881#30"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Dishonour of cheque due to insufficient funds",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Noting of dishonoured instruments",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Presentation of cheque and discharge of drawer",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Non-liability of banker receiving payment of cheque",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Presumption in favour of holder of cheque",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Liability of drawer in case of dishonour",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Yes, the person who issued the cheque can be punished with imprisonment for a term which may be extended to two years, or with a fine which may extend to twice the amount of the cheque, or with both, as per Section 138 of the Negotiable Instruments Act, 1881. However, this is contingent upon certain conditions being met, such as the cheque being presented within six months and the drawer failing to make payment within fifteen days of receiving notice of dishonour.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The person who issued the cheque can be punished with imprisonment for a term which may be extended to two years, or with a fine which may extend to twice the amount of the cheque, or with both.",
+    "evidence": "such person shall be deemed to have committed an offence and shall, without prejudice to any other provision of this Act, be punished with imprisonment for [a term which may be extended to two years’], or with fine which may extend to twice the amount of the cheque, or with both:",
+    "reason": "The source explicitly states the punishment terms and fines as given in the answer.",
+    "supported": true
+   },
+   {
+    "claim": "This punishment is as per Section 138 of the Negotiable Instruments Act, 1881.",
+    "evidence": "The Negotiable Instruments Act, 1881 - Section 138. Dishonour of cheque for insufficiency, etc., of funds in the account.",
+    "reason": "The punishment and conditions are stated under Section 138 of the Act.",
+    "supported": true
+   },
+   {
+    "claim": "The cheque must be presented within six months from the date on which it is drawn or within the period of its validity, whichever is earlier.",
+    "evidence": "the cheque has been presented to the bank within a period of six months from the date on which it is drawn or within the period of its validity, whichever is earlier;",
+    "reason": "The source specifies this condition for applicability of Section 138.",
+    "supported": true
+   },
+   {
+    "claim": "The drawer must fail to make payment within fifteen days of receiving notice of dishonour.",
+    "evidence": "the drawer of such cheque fails to make the payment of the said amount of money to the payee or, as the case may be, to the holder in due course of the cheque, within fifteen days of the receipt of the said notice.",
+    "reason": "The source clearly states this condition for punishment under Section 138.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the person who issued the cheque can be punished with imprisonment up to two years or a fine up to twice the cheque amount or both, aligning with the reference. It also mentions the necessary conditions such as timely presentation and written demand (notice), consistent with the reference. Therefore, it states every fact the question asks for in agreement with the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "P02",
+  "type": "paraphrase",
+  "question": "The builder has not handed over my flat by the promised date. Can I walk away and get my money back?",
+  "reference": "Yes. If the promoter fails to give possession by the date in the agreement, an allottee who wishes to withdraw is entitled to the amount paid with interest at the prescribed rate and compensation.",
+  "gold": [
+   "real-estate-2016#18"
+  ],
+  "retrieved": [
+   [
+    "real-estate-2016#18"
+   ],
+   [
+    "real-estate-2016#19"
+   ],
+   [
+    "real-estate-2016#13"
+   ],
+   [
+    "real-estate-2016#4"
+   ],
+   [
+    "real-estate-2016#68"
+   ],
+   [
+    "real-estate-2016#65"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Real estate transactions and possession of apartments, plots, or buildings.",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Rights and duties of allottees in real estate transactions.",
+    "applies": true
+   },
+   {
+    "source": "C",
+    "act_covers": "Regulations on advance payments in real estate transactions.",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Application for registration of real estate projects.",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Penalties for non-compliance by allottees with tribunal orders.",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Penalties for non-compliance by real estate agents with authority orders.",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Yes, under Section 18 of the Real Estate (Regulation and Development) Act, 2016, if the promoter fails to complete or is unable to give possession of the apartment by the promised date, you can demand a return of the amount paid along with interest. You may withdraw from the project and claim your money back without prejudice to any other remedies available. The interest rate for the delay will be prescribed, and you are entitled to compensation as provided under this Act.",
+  "citations": [
+   "A",
+   "B"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Under Section 18 of the Real Estate (Regulation and Development) Act, 2016, if the promoter fails to complete or is unable to give possession of the apartment by the promised date, you can demand a return of the amount paid along with interest.",
+    "evidence": "Section 18. Return of amount and compensation.\n(1) If the promoter fails to complete or is unable to give possession of an apartment, plot or building,—\n(a) in accordance with the terms of the agreement for sale or, as the case may be, duly completed by the date specified therein; ... he shall be liable on demand to the allottees, in case the allottee wishes to withdraw from the project, without prejudice to any other remedy available, to return the amount received by him in respect of that apartment, plot, building, as the case may be, with interest at such rate as may be prescribed in this behalf including compensation in the manner as provided under this Act",
+    "reason": "The source explicitly states the promoter's liability to return the amount with interest if possession is not given by the specified date.",
+    "supported": true
+   },
+   {
+    "claim": "You may withdraw from the project and claim your money back without prejudice to any other remedies available.",
+    "evidence": "Section 18. Return of amount and compensation.\n(1) ... he shall be liable on demand to the allottees, in case the allottee wishes to withdraw from the project, without prejudice to any other remedy available, to return the amount received by him ...",
+    "reason": "The source states the allottee can withdraw and get the amount back without prejudice to other remedies.",
+    "supported": true
+   },
+   {
+    "claim": "The interest rate for the delay will be prescribed.",
+    "evidence": "Section 18. Return of amount and compensation.\n(1) ... with interest at such rate as may be prescribed in this behalf including compensation in the manner as provided under this Act",
+    "reason": "The source mentions interest at a prescribed rate.",
+    "supported": true
+   },
+   {
+    "claim": "You are entitled to compensation as provided under this Act.",
+    "evidence": "Section 18. Return of amount and compensation.\n(1) ... including compensation in the manner as provided under this Act",
+    "reason": "The source states compensation is provided under the Act.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer states that if the promoter fails to give possession by the promised date, the allottee can withdraw and claim the amount paid with interest and compensation, which aligns with the reference. It correctly mentions the entitlement to interest at the prescribed rate and compensation, matching the reference facts.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "P03",
+  "type": "paraphrase",
+  "question": "My company fired me while I was on leave for having a baby. Is that allowed?",
+  "reference": "No. It is unlawful for an employer to discharge or dismiss a woman during or on account of her absence under the Maternity Benefit Act.",
+  "gold": [
+   "maternity-benefit-1961#12"
+  ],
+  "retrieved": [
+   [
+    "maternity-benefit-1961#12"
+   ],
+   [
+    "maternity-benefit-1961#5"
+   ],
+   [
+    "maternity-benefit-1961#4"
+   ],
+   [
+    "maternity-benefit-1961#9"
+   ],
+   [
+    "maternity-benefit-1961#6"
+   ],
+   [
+    "maternity-benefit-1961#18"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Dismissal of a woman during her absence due to maternity leave.",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Payment of maternity benefit to women during maternity leave.",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Employment restrictions for women during and after pregnancy.",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Leave entitlement for miscarriage or medical termination of pregnancy.",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Notice requirements for claiming maternity benefit.",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Forfeiture of maternity benefits if a woman works during authorized absence.",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Under the Maternity Benefit Act, 1961 - Section 12, it is unlawful for an employer to discharge or dismiss a woman during her absence from work due to maternity leave. Therefore, your dismissal while on maternity leave is not allowed unless it was for prescribed gross misconduct. You may appeal against the dismissal within sixty days of being informed of it.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Under the Maternity Benefit Act, 1961 - Section 12, it is unlawful for an employer to discharge or dismiss a woman during her absence from work due to maternity leave.",
+    "evidence": "(1) When a woman absents herself from work in accordance with the provisions of this Act, it shall be unlawful for her employer to discharge or dismiss her during or on account of such absence",
+    "reason": "Section 12(1) explicitly states it is unlawful to dismiss a woman during her absence due to maternity leave.",
+    "supported": true
+   },
+   {
+    "claim": "Therefore, your dismissal while on maternity leave is not allowed unless it was for prescribed gross misconduct.",
+    "evidence": "(2) (a) The discharge or dismissal of a woman at any time during her pregnancy, if the woman but for such discharge or dismissal would have been entitled to maternity benefit or medical bonus referred to in section 8, shall not have the effect of depriving her of the maternity benefit or medical bonus: Provided that where the dismissal is for any prescribed gross misconduct, the employer may, by order in writing communicated to the woman, deprive her of the maternity benefit or medical bonus or both.",
+    "reason": "Section 12(2)(a) allows dismissal only for prescribed gross misconduct during pregnancy or maternity benefit entitlement period.",
+    "supported": true
+   },
+   {
+    "claim": "You may appeal against the dismissal within sixty days of being informed of it.",
+    "evidence": "[(b) Any woman deprived of maternity benefit or medical bonus, or both, or discharged or dismissed during or on account of her absence from work in accordance with the provisions of this Act, may, within sixty days from the date on which order of such deprivation or discharge or dismissal is communicated to her, appeal to such authority as may be prescribed, and the decision of that authority on such appeal, whether the woman should or should not be deprived of maternity benefit or medical bonus, or both, or discharged or dismissed shall be final.]",
+    "reason": "Section 12(2)(b) provides a 60-day appeal period after communication of dismissal or deprivation order.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that it is unlawful for an employer to dismiss a woman during her maternity leave under the Maternity Benefit Act, aligning with the reference. It also adds that dismissal is not allowed unless for prescribed gross misconduct and mentions the right to appeal within sixty days, which are additional details but do not contradict the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "P04",
+  "type": "paraphrase",
+  "question": "I signed over my house to my son on the condition that he would look after me, and now he refuses. Can I get the house back?",
+  "reference": "Yes. If the transfer was subject to the condition that the transferee provide basic amenities and physical needs and he refuses, it is deemed made by fraud, coercion or undue influence and can be declared void by the Tribunal at the transferor's option.",
+  "gold": [
+   "senior-citizens-2007#23"
+  ],
+  "retrieved": [
+   [
+    "senior-citizens-2007#23"
+   ],
+   [
+    "sale-of-goods-1930#43"
+   ],
+   [
+    "sale-of-goods-1930#13"
+   ],
+   [
+    "real-estate-2016#18"
+   ],
+   [
+    "sale-of-goods-1930#25"
+   ],
+   [
+    "real-estate-2016#68"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Transfer of property and maintenance rights of senior citizens",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Sale of goods and buyer's rights",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Sale of goods and conditions in contracts",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Real estate transactions and obligations of promoters",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Sale of goods and seller's rights",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Penalties for non-compliance with tribunal orders",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Under the Maintenance And Welfare Of Parents And Senior Citizens Act, 2007 - Section 23, if a senior citizen transfers property to a transferee (in this case, your son) on the condition that the transferee provides basic amenities and the transferee fails to do so, the transfer can be declared void by the Tribunal at the option of the transferor (you). Therefore, you may have the option to get the house back if you can prove that your son has failed to provide the agreed support. You would need to approach the Tribunal to declare the transfer void due to this failure.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Under the Maintenance And Welfare Of Parents And Senior Citizens Act, 2007 - Section 23, if a senior citizen transfers property to a transferee (in this case, your son) on the condition that the transferee provides basic amenities and the transferee fails to do so, the transfer can be declared void by the Tribunal at the option of the transferor (you).",
+    "evidence": "The Maintenance And Welfare Of Parents And Senior Citizens Act, 2007 - Section 23. Transfer of property to be void in certain circumstances.\n(1) Where any senior citizen who, after the commencement of this Act, has transferred by way of gift or otherwise, his property, subject to the condition that the transferee shall provide the basic amenities and basic physical needs to the transferor and such transferee refuses or fails to provide such amenities and physical needs, the said transfer of property shall be deemed to have been made by fraud or coercion or under undue influence and shall at the option of the transferor be declared void by the Tribunal.",
+    "reason": "The source explicitly states that such a transfer can be declared void by the Tribunal at the option of the transferor if the transferee fails to provide basic amenities.",
+    "supported": true
+   },
+   {
+    "claim": "You may have the option to get the house back if you can prove that your son has failed to provide the agreed support.",
+    "evidence": "The Maintenance And Welfare Of Parents And Senior Citizens Act, 2007 - Section 23. Transfer of property to be void in certain circumstances.\n(1) ... and such transferee refuses or fails to provide such amenities and physical needs, the said transfer of property shall be deemed to have been made by fraud or coercion or under undue influence and shall at the option of the transferor be declared void by the Tribunal.",
+    "reason": "The source implies that failure to provide agreed support allows the transferor to declare the transfer void, effectively getting the property back.",
+    "supported": true
+   },
+   {
+    "claim": "You would need to approach the Tribunal to declare the transfer void due to this failure.",
+    "evidence": "The Maintenance And Welfare Of Parents And Senior Citizens Act, 2007 - Section 23. Transfer of property to be void in certain circumstances.\n(1) ... and shall at the option of the transferor be declared void by the Tribunal.",
+    "reason": "The source specifies that the Tribunal is the authority to declare the transfer void.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that under the Maintenance And Welfare Of Parents And Senior Citizens Act, 2007, Section 23, if the transferee fails to provide basic amenities as agreed, the transfer can be declared void by the Tribunal at the transferor's option. This aligns with the reference which says the transfer is deemed made by fraud, coercion or undue influence and can be declared void by the Tribunal if the transferee refuses to provide basic amenities. The answer covers all facts asked for and agrees with the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "P05",
+  "type": "paraphrase",
+  "question": "A website leaked my sensitive personal details because its security was careless. Can I claim money from the company?",
+  "reference": "Yes. A body corporate that is negligent in maintaining reasonable security practices for sensitive personal data and so causes wrongful loss is liable to pay compensation to the person affected.",
+  "gold": [
+   "information-technology-2000#43A"
+  ],
+  "retrieved": [
+   [
+    "information-technology-2000#43A"
+   ],
+   [
+    "contract-1872#73"
+   ],
+   [
+    "information-technology-2000#79"
+   ],
+   [
+    "consumer-protection-2019#2"
+   ],
+   [
+    "information-technology-2000#72A"
+   ],
+   [
+    "information-technology-2000#6A"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Compensation for failure to protect sensitive personal data",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Compensation for breach of contract",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Liability of intermediaries for third party information",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Consumer protection and rights",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Punishment for disclosure of information in breach of lawful contract",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Delivery of services by service providers",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Yes, you can claim compensation from the company under the Information Technology Act, 2000 - Section 43A. If the company was negligent in implementing reasonable security practices and this negligence caused wrongful loss to you, they are liable to pay damages by way of compensation for the affected sensitive personal data.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "You can claim compensation from the company under the Information Technology Act, 2000 - Section 43A.",
+    "evidence": "The Information Technology Act, 2000 - Section 43A. Compensation for failure to protect data.\nWhere a body corporate, possessing, dealing or handling any sensitive personal data or information in a computer resource which it owns, controls or operates, is negligent in implementing and maintaining reasonable security practices and procedures and thereby causes wrongful loss or wrongful gain to any person, such body corporate shall be liable to pay damages by way of compensation to the person so affected.",
+    "reason": "Section 43A states that a body corporate negligent in reasonable security practices causing wrongful loss is liable to pay compensation.",
+    "supported": true
+   },
+   {
+    "claim": "If the company was negligent in implementing reasonable security practices and this negligence caused wrongful loss to you, they are liable to pay damages by way of compensation for the affected sensitive personal data.",
+    "evidence": "Where a body corporate, possessing, dealing or handling any sensitive personal data or information in a computer resource which it owns, controls or operates, is negligent in implementing and maintaining reasonable security practices and procedures and thereby causes wrongful loss or wrongful gain to any person, such body corporate shall be liable to pay damages by way of compensation to the person so affected.",
+    "reason": "The claim matches the conditions and liability described in Section 43A exactly.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that you can claim compensation from the company if it was negligent in maintaining reasonable security practices, causing wrongful loss, which aligns with the reference. It also correctly cites Section 43A of the Information Technology Act, 2000, which is consistent with the reference's implication about liability for negligence in security practices.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "P06",
+  "type": "paraphrase",
+  "question": "How soon after being harassed at the office do I need to complain?",
+  "reference": "Within three months of the incident, or of the last incident in a series; the committee may extend this by up to three more months for recorded reasons.",
+  "gold": [
+   "sexual-harassment-workplace-2013#9"
+  ],
+  "retrieved": [
+   [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   [
+    "sexual-harassment-workplace-2013#13"
+   ],
+   [
+    "sexual-harassment-workplace-2013#11"
+   ],
+   [
+    "sexual-harassment-workplace-2013#14"
+   ],
+   [
+    "sexual-harassment-workplace-2013#4"
+   ],
+   [
+    "sexual-harassment-workplace-2013#10"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Complaints of sexual harassment at the workplace",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "An aggrieved woman must make a complaint of sexual harassment at the workplace within a period of three months from the date of the incident. If there are a series of incidents, the complaint must be made within three months from the date of the last incident. The Internal Committee or Local Committee may extend this time limit by up to three months if there are valid reasons preventing the woman from filing the complaint within the initial period.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "An aggrieved woman must make a complaint of sexual harassment at the workplace within a period of three months from the date of the incident.",
+    "evidence": "Section 9. Complaint of sexual harassment. (1) Any aggrieved woman may make, in writing, a complaint of sexual harassment at workplace to the Internal Committee if so constituted, or the Local Committee, in case it is not so constituted, within a period of three months from the date of incident",
+    "reason": "The source explicitly states the three months period from the date of incident for making a complaint.",
+    "supported": true
+   },
+   {
+    "claim": "If there are a series of incidents, the complaint must be made within three months from the date of the last incident.",
+    "evidence": "Section 9. Complaint of sexual harassment. (1) ... and in case of a series of incidents, within a period of three months from the date of last incident",
+    "reason": "The source explicitly states the three months period from the date of last incident for a series of incidents.",
+    "supported": true
+   },
+   {
+    "claim": "The Internal Committee or Local Committee may extend this time limit by up to three months if there are valid reasons preventing the woman from filing the complaint within the initial period.",
+    "evidence": "Provided further that the Internal Committee or, as the case may be, the Local Committee may, for the reasons to be recorded in writing, extend the time limit not exceeding three months , if it is satisfied that the circumstances were such which prevented the woman from filing a complaint within the said period.",
+    "reason": "The source explicitly allows extension of time limit not exceeding three months for valid reasons.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer states that the complaint must be made within three months from the date of the incident or the last incident in a series, matching the reference. It also correctly mentions that the committee may extend this period by up to three months for valid reasons, which aligns with the reference's allowance for extension with recorded reasons.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "P07",
+  "type": "paraphrase",
+  "question": "My boss pays the men on my team more than me for doing the same job. Is there a rule against this?",
+  "reference": "Yes. No employer may pay a worker at rates less favourable than those paid to workers of the opposite sex for the same work or work of a similar nature.",
+  "gold": [
+   "equal-remuneration-1976#4"
+  ],
+  "retrieved": [
+   [
+    "equal-remuneration-1976#4"
+   ],
+   [
+    "equal-remuneration-1976#2"
+   ],
+   [
+    "equal-remuneration-1976#11"
+   ],
+   [
+    "equal-remuneration-1976#5"
+   ],
+   [
+    "minimum-wages-1948#23"
+   ],
+   [
+    "equal-remuneration-1976#10"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Equal remuneration for men and women workers for the same work or work of a similar nature.",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Definitions related to equal remuneration.",
+    "applies": true
+   },
+   {
+    "source": "C",
+    "act_covers": "Offences by companies under the Equal Remuneration Act.",
+    "applies": true
+   },
+   {
+    "source": "D",
+    "act_covers": "No discrimination in recruitment based on gender.",
+    "applies": true
+   },
+   {
+    "source": "E",
+    "act_covers": "Minimum wages and employer liability.",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Penalties for violations of the Equal Remuneration Act.",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Yes, under the Equal Remuneration Act, 1976 - Section 4, your employer is required to pay equal remuneration to men and women workers for the same work or work of a similar nature. If you are performing the same job as your male colleagues, they should not be paid more than you. If there is a violation, penalties may apply as outlined in Section 10 of the same Act.",
+  "citations": [
+   "A",
+   "F"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Under the Equal Remuneration Act, 1976 - Section 4, your employer is required to pay equal remuneration to men and women workers for the same work or work of a similar nature.",
+    "evidence": "Section 4. Duty of employer to pay equal remuneration to men and women workers for same work or work of a similar nature.\n(1) No employer shall pay to any worker, employed by him in an establishment or employment, remuneration, whether payable in cash or in kind, at rates less favourable than those at which remuneration is paid by him to the workers of the opposite sex in such establishment or employment for performing the same work or work of a similar nature.",
+    "reason": "Section 4(1) explicitly prohibits paying different remuneration to men and women for the same or similar work.",
+    "supported": true
+   },
+   {
+    "claim": "If you are performing the same job as your male colleagues, they should not be paid more than you.",
+    "evidence": "Section 4. Duty of employer to pay equal remuneration to men and women workers for same work or work of a similar nature.\n(1) No employer shall pay to any worker, employed by him in an establishment or employment, remuneration, whether payable in cash or in kind, at rates less favourable than those at which remuneration is paid by him to the workers of the opposite sex in such establishment or employment for performing the same work or work of a similar nature.",
+    "reason": "Section 4(1) states remuneration rates must not be less favourable to either sex for the same or similar work, implying equal pay.",
+    "supported": true
+   },
+   {
+    "claim": "If there is a violation, penalties may apply as outlined in Section 10 of the same Act.",
+    "evidence": "Section 10. Penalties.\n(2) If, after the commencement of this Act, any employer—\n(b) makes any payment of remuneration at unequal rates to men and women workers, for the same work or work of a similar nature, ... he shall be punishable [with fine which shall not be less than ten thousand rupees but which may extend to twenty thousand rupees or with imprisonment for a term which shall be not less than three months but which may extend to one year or with both for the first offence, and with imprisonment which may extend to two years for the second and subsequent offences].",
+    "reason": "Section 10(2)(b) prescribes penalties for paying unequal remuneration to men and women for the same or similar work.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that under the Equal Remuneration Act, 1976, employers must pay equal remuneration to men and women for the same work or work of a similar nature, which aligns with the reference. It also mentions the relevant sections and penalties, which are additional details but do not contradict the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "P08",
+  "type": "paraphrase",
+  "question": "Can a 16-year-old sign a legally binding agreement?",
+  "reference": "Generally no. A person is competent to contract only if of the age of majority according to the law to which they are subject, of sound mind and not otherwise disqualified.",
+  "gold": [
+   "contract-1872#11"
+  ],
+  "retrieved": [
+   [
+    "contract-1872#26"
+   ],
+   [
+    "contract-1872#230"
+   ],
+   [
+    "negotiable-instruments-1881#26"
+   ],
+   [
+    "contract-1872#19"
+   ],
+   [
+    "contract-1872#198"
+   ],
+   [
+    "special-marriage-1954#16"
+   ]
+  ],
+  "evidence_found": [
+   false
+  ],
+  "checks": [
+   {
+    "source": "C",
+    "act_covers": "Capacity to make promissory notes, bills of exchange, or cheques.",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Voidability of agreements without free consent.",
+    "applies": false
+   },
+   {
+    "source": "A",
+    "act_covers": "Agreements in restraint of marriage.",
+    "applies": false
+   },
+   {
+    "source": "B",
+    "act_covers": "Agent's ability to enforce contracts on behalf of a principal.",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Knowledge requisite for valid ratification.",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Procedure for registration of marriages.",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": false,
+  "answer": "These Acts do not cover the ability of a 16-year-old to sign a legally binding agreement.",
+  "citations": [],
+  "cites_gold": false,
+  "claims_judge": "gpt-4.1-mini",
+  "correctness_judge": "gpt-4.1-mini",
+  "outcome": "refused, no evidence retrieved"
+ },
+ {
+  "id": "P09",
+  "type": "paraphrase",
+  "question": "Do I have to tell the government office why I want the records I am asking for?",
+  "reference": "No. An applicant for information is not required to give any reason for the request or personal details beyond those needed for contact.",
+  "gold": [
+   "right-to-information-2005#6"
+  ],
+  "retrieved": [
+   [
+    "right-to-information-2005#8"
+   ],
+   [
+    "right-to-information-2005#6"
+   ],
+   [
+    "information-technology-2000#9"
+   ],
+   [
+    "right-to-information-2005#7"
+   ],
+   [
+    "right-to-information-2005#10"
+   ],
+   [
+    "right-to-information-2005#9"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "B",
+    "act_covers": "Request for obtaining information under the Right to Information Act",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "No, an applicant making a request for information under the Right to Information Act, 2005, is not required to give any reason for requesting the information or any other personal details except those that may be necessary for contacting him (Section 6(2)).",
+  "citations": [
+   "B"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "An applicant making a request for information under the Right to Information Act, 2005, is not required to give any reason for requesting the information or any other personal details except those that may be necessary for contacting him.",
+    "evidence": "The Right To Information Act, 2005 - Section 6. Request for obtaining information.\n(2) An applicant making request for information shall not be required to give any reason for requesting the information or any other personal details except those that may be necessary for contacting him.",
+    "reason": "Section 6(2) explicitly states that no reason or other personal details except contact details are required.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer states that an applicant is not required to give any reason for the request or personal details beyond those needed for contact, which aligns exactly with the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "P10",
+  "type": "paraphrase",
+  "question": "Who is entitled to a free government lawyer?",
+  "reference": "Among others, members of Scheduled Castes or Tribes, victims of trafficking or begar, women and children, persons with disabilities, victims of disasters or caste atrocity, industrial workmen, persons in custody, and persons below the prescribed income limit.",
+  "gold": [
+   "legal-services-1987#12"
+  ],
+  "retrieved": [
+   [
+    "legal-services-1987#13"
+   ],
+   [
+    "legal-services-1987#12"
+   ],
+   [
+    "legal-services-1987#19"
+   ],
+   [
+    "legal-services-1987#14"
+   ],
+   [
+    "right-to-information-2005#7"
+   ],
+   [
+    "legal-services-1987#16"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "B",
+    "act_covers": "Criteria for giving legal services",
+    "applies": true
+   },
+   {
+    "source": "A",
+    "act_covers": "Entitlement of legal services",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "A person is entitled to a free government lawyer under the Legal Services Authorities Act, 1987 if they meet any of the criteria specified in Section 12, such as being a member of a Scheduled Caste or Scheduled Tribe, a victim of trafficking, a woman or child, a person with disability, or having an annual income below a certain threshold (less than rupees nine thousand for cases other than the Supreme Court, and less than rupees twelve thousand for cases before the Supreme Court). Additionally, the concerned Authority must be satisfied that the person has a prima facie case to prosecute or defend as per Section 13.",
+  "citations": [
+   "A",
+   "B"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "A person is entitled to a free government lawyer under the Legal Services Authorities Act, 1987 if they meet any of the criteria specified in Section 12.",
+    "evidence": "Section 13. Entitlement of legal services.\n(1) Persons who satisfy all or any of the criteria specified in section 12 shall be entitled to receive legal services",
+    "reason": "Section 13(1) states entitlement depends on satisfying criteria in Section 12.",
+    "supported": true
+   },
+   {
+    "claim": "Criteria include being a member of a Scheduled Caste or Scheduled Tribe, a victim of trafficking, a woman or child, a person with disability, or having an annual income below a certain threshold.",
+    "evidence": "Section 12. Criteria for giving legal services.\n(a) a member of a Scheduled Caste or Scheduled Tribe;\n(b) a victim of trafficking in human beings or begar as referred to in article 23 of the Constitution;\n(c) a woman or a child;\n[(d) a person with disability as defined in clause (i) of section2 of the Persons With Disabilities (Equal Opportunities, Protection of Rights and Full Participation) Act, 1995 (1 of 1996);]\n[(h) in receipt of annual income less than rupees nine thousand or such other higher amount as may be prescribed by the State Government, if the case is before a court other than the Supreme Court, and less than rupees twelve thousand or such other higher amount as may be prescribed by the Central Government, if the case is before the Supreme Court.]",
+    "reason": "Section 12 lists these categories explicitly as criteria for legal services.",
+    "supported": true
+   },
+   {
+    "claim": "The income thresholds are less than rupees nine thousand for cases other than the Supreme Court, and less than rupees twelve thousand for cases before the Supreme Court.",
+    "evidence": "[(h) in receipt of annual income less than rupees nine thousand or such other higher amount as may be prescribed by the State Government, if the case is before a court other than the Supreme Court, and less than rupees twelve thousand or such other higher amount as may be prescribed by the Central Government, if the case is before the Supreme Court.]",
+    "reason": "Section 12(h) specifies these income thresholds for eligibility.",
+    "supported": true
+   },
+   {
+    "claim": "The concerned Authority must be satisfied that the person has a prima facie case to prosecute or defend as per Section 13.",
+    "evidence": "Section 13. Entitlement of legal services.\n(1) Persons who satisfy all or any of the criteria specified in section 12 shall be entitled to receive legal services provided that the concerned Authority is satisfied that such person has aprima facie case to prosecute or to defend.",
+    "reason": "Section 13(1) requires the Authority's satisfaction of a prima facie case for entitlement.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that members of Scheduled Castes or Tribes, victims of trafficking, women and children, persons with disabilities, and persons below the prescribed income limit are entitled to a free government lawyer, matching the reference. It also adds the requirement that the Authority must be satisfied of a prima facie case, which is consistent with the Legal Services Authorities Act. However, it omits some categories mentioned in the reference such as victims of begar, victims of disasters or caste atrocity, industrial workmen, and persons in custody. Since it states some but not all facts asked for, the answer is partial.",
+   "verdict": "partial"
+  },
+  "outcome": "partial, all evidence retrieved"
+ },
+ {
+  "id": "P11",
+  "type": "paraphrase",
+  "question": "I sell snacks from a small roadside cart. Do I need a food licence?",
+  "reference": "No licence is needed for a hawker, itinerant vendor, temporary stall holder or petty retailer, but they must register with the specified authority.",
+  "gold": [
+   "food-safety-2006#31"
+  ],
+  "retrieved": [
+   [
+    "food-safety-2006#31"
+   ],
+   [
+    "food-safety-2006#26"
+   ],
+   [
+    "food-safety-2006#63"
+   ],
+   [
+    "food-safety-2006#33"
+   ],
+   [
+    "food-safety-2006#25"
+   ],
+   [
+    "food-safety-2006#27"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Licensing and registration of food business",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Responsibilities of the food business operator",
+    "applies": true
+   },
+   {
+    "source": "C",
+    "act_covers": "Punishment for carrying out a business without licence",
+    "applies": true
+   },
+   {
+    "source": "D",
+    "act_covers": "Prohibition orders",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "All imports of articles of food to be subject to this Act",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Liability of the manufacturers, packers, wholesalers, distributors and sellers",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "As a small roadside cart vendor, you are classified as a petty retailer under Section 31(2) of the Food Safety and Standards Act, 2006. You are required to register yourself with the appropriate authority, but you do not need a full food licence. However, you must ensure that the food you sell is safe and meets the standards set by the Act.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "As a small roadside cart vendor, you are classified as a petty retailer under Section 31(2) of the Food Safety and Standards Act, 2006.",
+    "evidence": "\"Nothing contained in sub-section (1) shall apply to a petty manufacturer who himself manufactures or sells any article of food or a petty retailer, hawker, itinerant vendor or a temporary stall holder or small scale or cottage or such other industries relating to food business or tiny food business operator; but they shall register themselves with such authority and in such manner as may be specified by regulations\" (Section 31(2))",
+    "reason": "Section 31(2) exempts petty retailers, hawkers, itinerant vendors (which includes small roadside cart vendors) from licensing but requires registration.",
+    "supported": true
+   },
+   {
+    "claim": "You are required to register yourself with the appropriate authority, but you do not need a full food licence.",
+    "evidence": "\"Nothing contained in sub-section (1) shall apply to a petty manufacturer ... or a petty retailer, hawker, itinerant vendor ... but they shall register themselves with such authority and in such manner as may be specified by regulations\" (Section 31(2)) and \"No person shall commence or carry on any food business except under a licence\" (Section 31(1))",
+    "reason": "Section 31(1) requires licence for food business, but Section 31(2) exempts petty retailers from licence and requires registration instead.",
+    "supported": true
+   },
+   {
+    "claim": "You must ensure that the food you sell is safe and meets the standards set by the Act.",
+    "evidence": "\"Every food business operator shall ensure that the articles of food satisfy the requirements of this Act and the rules and regulations made thereunder at all stages of production, processing, import, distribution and sale within the businesses under his control\" (Section 26(1))",
+    "reason": "Section 26(1) imposes responsibility on food business operators to ensure food safety and compliance with the Act.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that a small roadside cart vendor is classified as a petty retailer and does not need a full food licence but must register with the specified authority, which aligns with the reference. It also adds that the food must be safe and meet standards, which does not contradict the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "P12",
+  "type": "paraphrase",
+  "question": "The man who owes me money signed a letter admitting the debt. Does that give me more time to sue?",
+  "reference": "Yes. A signed written acknowledgment of liability made before the limitation period expires starts a fresh period of limitation from the time it was signed.",
+  "gold": [
+   "limitation-1963#18"
+  ],
+  "retrieved": [
+   [
+    "limitation-1963#18"
+   ],
+   [
+    "limitation-1963#13"
+   ],
+   [
+    "negotiable-instruments-1881#138"
+   ],
+   [
+    "limitation-1963#19"
+   ],
+   [
+    "negotiable-instruments-1881#147"
+   ],
+   [
+    "limitation-1963#20"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Acknowledgment of liability in respect of property or right",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Exclusion of time for pauper applications",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Dishonour of cheque for insufficiency of funds",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Effect of payment on account of debt or legacy",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Compoundable offences under the Negotiable Instruments Act",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Effect of acknowledgment or payment by another person",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Yes, the acknowledgment of the debt signed by the man who owes you money gives you a fresh period of limitation to sue. According to The Limitation Act, 1963 - Section 18, a fresh period of limitation shall be computed from the time when the acknowledgment was signed. The sources do not specify the exact duration of this fresh period, which typically depends on the nature of the debt and the applicable limitation period.",
+  "citations": [
+   "A",
+   "F"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The acknowledgment of the debt signed by the man who owes you money gives you a fresh period of limitation to sue.",
+    "evidence": "The Limitation Act, 1963 - Section 18. Effect of acknowledgment in writing.\n(1) Where, before the expiration of the prescribed period for a suit or application in respect of any property or right, an acknowledgment of liability in respect of such property or right has been made in writing signed by the party against whom such property or right is claimed ... a fresh period of limitation shall be computed from the time when the acknowledgment was so signed.",
+    "reason": "Section 18(1) explicitly states that a fresh period of limitation shall be computed from the time the acknowledgment was signed.",
+    "supported": true
+   },
+   {
+    "claim": "The sources do not specify the exact duration of this fresh period, which typically depends on the nature of the debt and the applicable limitation period.",
+    "evidence": "The Limitation Act, 1963 - Section 18 does not specify the exact duration of the fresh period; it only states that a fresh period shall be computed from the time of acknowledgment.",
+    "reason": "Section 18 does not mention the length of the fresh limitation period; it depends on the prescribed period for the suit or application, which varies by case.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that a signed acknowledgment of debt gives a fresh period of limitation to sue, in agreement with the reference. It also correctly mentions that the fresh period starts from the time the acknowledgment was signed. The additional detail about The Limitation Act, 1963 - Section 18, aligns with the reference's principle. The answer does not contradict or omit any facts asked for.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "P13",
+  "type": "paraphrase",
+  "question": "The groom's family is asking my parents for a car and cash before the wedding. What punishment can they face just for asking?",
+  "reference": "Demanding dowry is punishable with imprisonment of at least six months and up to two years, and a fine of up to ten thousand rupees.",
+  "gold": [
+   "dowry-prohibition-1961#4"
+  ],
+  "retrieved": [
+   [
+    "dowry-prohibition-1961#4"
+   ],
+   [
+    "dowry-prohibition-1961#6"
+   ],
+   [
+    "dowry-prohibition-1961#3"
+   ],
+   [
+    "dowry-prohibition-1961#4A"
+   ],
+   [
+    "special-marriage-1954#43"
+   ],
+   [
+    "special-marriage-1954#44"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Penalty for demanding dowry.",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Transfer of dowry received by someone other than the woman.",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Penalty for giving or taking dowry.",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Ban on advertisement related to marriage offers.",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Penalty on married person marrying again under this Act.",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Punishment of bigamy.",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "If the groom's family demands a car and cash as dowry, they can face imprisonment for a term which shall not be less than six months, but which may extend to two years, and may also be fined up to ten thousand rupees, as per Section 4 of The Dowry Prohibition Act, 1961.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "If the groom's family demands a car and cash as dowry, they can face imprisonment for a term which shall not be less than six months, but which may extend to two years, and may also be fined up to ten thousand rupees, as per Section 4 of The Dowry Prohibition Act, 1961.",
+    "evidence": "The Dowry Prohibition Act, 1961 - Section 4. Penalty for demanding dowry.\nIf any person demands, directly or indirectly, from the parents or other relatives or guardian of a bride or bridegroom, as the case may be, any dowry, he shall be punishable with imprisonment for a term which shall not be less than six months, but which may extend to two years and with fine which may extend to ten thousand rupees:",
+    "reason": "The source explicitly states the punishment for demanding dowry including imprisonment of 6 months to 2 years and fine up to 10,000 rupees under Section 4.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that demanding dowry, including a car and cash, is punishable by imprisonment of at least six months and up to two years, and a fine up to ten thousand rupees, matching the reference information.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "P14",
+  "type": "paraphrase",
+  "question": "My employer fired me. How quickly do they have to pay the salary I already earned?",
+  "reference": "Before the expiry of the second working day from the day on which employment is terminated.",
+  "gold": [
+   "payment-of-wages-1936#5"
+  ],
+  "retrieved": [
+   [
+    "payment-of-wages-1936#5"
+   ],
+   [
+    "gratuity-1972#4"
+   ],
+   [
+    "payment-of-wages-1936#25A"
+   ],
+   [
+    "payment-of-wages-1936#15"
+   ],
+   [
+    "maternity-benefit-1961#9"
+   ],
+   [
+    "payment-of-wages-1936#8"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Payment of wages after termination of employment",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Payment of gratuity upon termination of employment",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Payment of wages in case of death of employed person",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Claims for deductions from wages or delay in payment of wages",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Leave entitlements related to maternity",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Imposition of fines on employees",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "According to the Payment Of Wages Act, 1936 - Section 5(2), if your employment is terminated by your employer, your earned wages must be paid before the expiry of the second working day from the day on which your employment is terminated.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "If your employment is terminated by your employer, your earned wages must be paid before the expiry of the second working day from the day on which your employment is terminated.",
+    "evidence": "(2) Where the employment of any person is terminated by or on behalf of the employer, the wages, earned by him shall be paid before the expiry of the second working day from the day on which his employment is terminated:",
+    "reason": "The answer quotes Section 5(2) of the Payment Of Wages Act, 1936 exactly as stated in Source A.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the employer must pay the earned wages before the expiry of the second working day from the day on which employment is terminated, matching the reference exactly.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "C01",
+  "type": "confusable",
+  "question": "Under the old Consumer Protection Act, 1986, what was the maximum claim value a District Forum could hear?",
+  "reference": "Under the 1986 Act the value of goods or services and compensation claimed could not exceed twenty lakh rupees.",
+  "gold": [
+   "consumer-protection-1986#11"
+  ],
+  "retrieved": [
+   [
+    "consumer-protection-1986#11"
+   ],
+   [
+    "consumer-protection-1986#17"
+   ],
+   [
+    "consumer-protection-1986#14"
+   ],
+   [
+    "consumer-protection-1986#13"
+   ],
+   [
+    "consumer-protection-1986#21"
+   ],
+   [
+    "consumer-protection-1986#10"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Jurisdiction of the District Forum regarding consumer complaints",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Jurisdiction of the State Commission regarding consumer complaints",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Findings and orders of the District Forum",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Procedure on admission of complaints in District Forum",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Jurisdiction of the National Commission regarding consumer complaints",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Composition and appointment of members of the District Forum",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Under the Consumer Protection Act, 1986, the maximum claim value that a District Forum could hear was rupees twenty lakhs, as stated in Section 11.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Under the Consumer Protection Act, 1986, the maximum claim value that a District Forum could hear was rupees twenty lakhs.",
+    "evidence": "The Consumer Protection Act, 1986 - Section 11. Jurisdiction of the District Forum.\n(1) Subject to the other provisions of this Act, the District Forum shall have jurisdiction to entertain complaints where the value of the goods or services and the compensation, if any, claimed [does not exceed rupees twenty lakhs].",
+    "reason": "Section 11(1) explicitly states the District Forum's jurisdiction limit as complaints where the value does not exceed rupees twenty lakhs.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that under the Consumer Protection Act, 1986, the maximum claim value a District Forum could hear was twenty lakh rupees, which aligns with the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "C02",
+  "type": "confusable",
+  "question": "Under the Consumer Protection Act, 2019, how many days do I have to appeal a District Commission order to the State Commission?",
+  "reference": "Forty-five days from the date of the order, extendable if there was sufficient cause.",
+  "gold": [
+   "consumer-protection-2019#41"
+  ],
+  "retrieved": [
+   [
+    "consumer-protection-2019#41"
+   ],
+   [
+    "consumer-protection-2019#67"
+   ],
+   [
+    "consumer-protection-2019#24"
+   ],
+   [
+    "consumer-protection-1986#15"
+   ],
+   [
+    "consumer-protection-2019#51"
+   ],
+   [
+    "consumer-protection-2019#73"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Appeals against orders of the District Commission",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Appeals against orders of the National Commission",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Appeals against orders of the Central Authority",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Appeals against orders of the District Forum",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Appeals against orders of the State Commission",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Appeals against orders passed under section 72",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "You have forty-five days to appeal a District Commission order to the State Commission, as stated in the Consumer Protection Act, 2019 - Section 41.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "You have forty-five days to appeal a District Commission order to the State Commission.",
+    "evidence": "The Consumer Protection Act, 2019 - Section 41. Appeal against order of District Commission.\nAny person aggrieved by an order made by the District Commission may prefer an appeal against such order to the State Commission on the grounds of facts or law within a period of forty-five days from the date of the order, in such form and manner, as may be prescribed:",
+    "reason": "Section 41 of the Consumer Protection Act, 2019 explicitly states the appeal period as forty-five days for appealing a District Commission order to the State Commission.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the appeal period is forty-five days from the date of the order, matching the reference. It does not mention the possibility of extension for sufficient cause, but that is additional information not required by the question.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "C03",
+  "type": "confusable",
+  "question": "Under the Consumer Protection Act, 1986, how many days were allowed to appeal a District Forum order to the State Commission?",
+  "reference": "Thirty days from the date of the order, extendable if there was sufficient cause.",
+  "gold": [
+   "consumer-protection-1986#15"
+  ],
+  "retrieved": [
+   [
+    "consumer-protection-1986#15"
+   ],
+   [
+    "consumer-protection-1986#24A"
+   ],
+   [
+    "consumer-protection-1986#25"
+   ],
+   [
+    "consumer-protection-2019#41"
+   ],
+   [
+    "consumer-protection-1986#13"
+   ],
+   [
+    "consumer-protection-1986#10"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Appeals against orders of the District Forum",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Limitation period for complaints",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Enforcement of orders of the District Forum",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Appeals against orders of the District Commission",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Procedure on admission of complaints",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Composition of the District Forum",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Under the Consumer Protection Act, 1986, a person had thirty days to appeal a District Forum order to the State Commission, as stated in Section 15.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Under the Consumer Protection Act, 1986, a person had thirty days to appeal a District Forum order to the State Commission.",
+    "evidence": "The Consumer Protection Act, 1986 - Section 15. Appeal.\nAny person aggrieved by an order made by the District Forum may prefer an appeal against such order to the State Commission within a period of thirty days from the date of the order, in such form and manner as may be prescribed:",
+    "reason": "Section 15 of the Consumer Protection Act, 1986 explicitly states the appeal period as thirty days.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the appeal period is thirty days from the date of the order, matching the reference. It does not mention the possibility of extension, but that is extra information not required by the question.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "C04",
+  "type": "confusable",
+  "question": "How long must a couple have lived separately to seek mutual consent divorce under the Special Marriage Act, 1954?",
+  "reference": "One year or more.",
+  "gold": [
+   "special-marriage-1954#28"
+  ],
+  "retrieved": [
+   [
+    "special-marriage-1954#28"
+   ],
+   [
+    "special-marriage-1954#29"
+   ],
+   [
+    "special-marriage-1954#27"
+   ],
+   [
+    "hindu-marriage-1955#13B"
+   ],
+   [
+    "special-marriage-1954#25"
+   ],
+   [
+    "special-marriage-1954#40A"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Divorce by mutual consent",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Restrictions on divorce petitions during the first year of marriage",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Divorce on various grounds",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Divorce by mutual consent",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Voidable marriages",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Transfer of petitions in divorce cases",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Under the Special Marriage Act, 1954, a couple must have lived separately for a period of one year or more to seek a divorce by mutual consent, as stated in Section 28(1).",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Under the Special Marriage Act, 1954, a couple must have lived separately for a period of one year or more to seek a divorce by mutual consent.",
+    "evidence": "Section 28. Divorce by mutual consent.\n(1) Subject to the provisions of this Act and to the rules made thereunder, a petition for divorce may be presented to the district court by both the parties together on the ground that they have been living separately for a period of one year or more, that they have not been able to live together and that they have mutually agreed that the marriage should be dissolved.",
+    "reason": "Section 28(1) explicitly states the requirement of living separately for one year or more for mutual consent divorce under the Special Marriage Act, 1954.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the couple must have lived separately for one year or more to seek mutual consent divorce under the Special Marriage Act, 1954, matching the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "C05",
+  "type": "confusable",
+  "question": "Under the Hindu Marriage Act, 1955, what is the earliest and latest time for the second motion in a mutual consent divorce?",
+  "reference": "Not earlier than six months and not later than eighteen months after the petition was presented.",
+  "gold": [
+   "hindu-marriage-1955#13B"
+  ],
+  "retrieved": [
+   [
+    "hindu-marriage-1955#13B"
+   ],
+   [
+    "hindu-marriage-1955#14"
+   ],
+   [
+    "hindu-marriage-1955#13"
+   ],
+   [
+    "special-marriage-1954#28"
+   ],
+   [
+    "hindu-marriage-1955#1"
+   ],
+   [
+    "hindu-marriage-1955#23"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Divorce by mutual consent",
+    "applies": true
+   },
+   {
+    "source": "D",
+    "act_covers": "Divorce by mutual consent",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Under the Hindu Marriage Act, 1955, the earliest time for the second motion in a mutual consent divorce is six months after the date of the presentation of the petition, and the latest time is eighteen months after the said date, provided the petition is not withdrawn in the meantime (Section 13B).",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The earliest time for the second motion in a mutual consent divorce is six months after the date of the presentation of the petition.",
+    "evidence": "Section 13B(2): On the motion of both the parties made not earlier than six months after the date of the presentation of the petition referred to in sub-section (1)",
+    "reason": "The source explicitly states the earliest time as six months after petition presentation.",
+    "supported": true
+   },
+   {
+    "claim": "The latest time for the second motion in a mutual consent divorce is eighteen months after the said date, provided the petition is not withdrawn in the meantime.",
+    "evidence": "Section 13B(2): and not later than eighteen months after the said date, if the petition is not withdrawn in the meantime",
+    "reason": "The source explicitly states the latest time as eighteen months after petition presentation, conditional on the petition not being withdrawn.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the earliest time for the second motion is six months after the petition is presented and the latest time is eighteen months after the petition is presented, matching the reference exactly.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "C06",
+  "type": "confusable",
+  "question": "What is the minimum punishment for a person who takes dowry, as opposed to one who only demands it?",
+  "reference": "For giving or taking dowry, imprisonment of not less than five years and a fine of not less than fifteen thousand rupees or the value of the dowry, whichever is more.",
+  "gold": [
+   "dowry-prohibition-1961#3"
+  ],
+  "retrieved": [
+   [
+    "dowry-prohibition-1961#4"
+   ],
+   [
+    "dowry-prohibition-1961#3"
+   ],
+   [
+    "dowry-prohibition-1961#6"
+   ],
+   [
+    "dowry-prohibition-1961#4A"
+   ],
+   [
+    "dowry-prohibition-1961#5"
+   ],
+   [
+    "dowry-prohibition-1961#9"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "B",
+    "act_covers": "Penalty for giving or taking dowry.",
+    "applies": true
+   },
+   {
+    "source": "A",
+    "act_covers": "Penalty for demanding dowry.",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "The minimum punishment for a person who takes dowry is imprisonment for a term which shall not be less than five years and a fine which shall not be less than fifteen thousand rupees, as stated in the Dowry Prohibition Act, 1961 - Section 3. In contrast, the minimum punishment for a person who demands dowry is imprisonment for a term which shall not be less than six months and a fine which may extend to ten thousand rupees, as stated in the Dowry Prohibition Act, 1961 - Section 4.",
+  "citations": [
+   "B",
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The minimum punishment for a person who takes dowry is imprisonment for a term which shall not be less than five years and a fine which shall not be less than fifteen thousand rupees.",
+    "evidence": "Section 3. Penalty for giving or taking dowry.\n[(1)] If any person, after the commencement of this Act, gives or takes or abets the giving or taking of dowry, he shall be punishable [with imprisonment for a term which shall not be less than [five years, and with fine which shall not be less than fifteen thousand rupees or the amount of the value of such dowry, whichever is more]:",
+    "reason": "The source explicitly states the minimum imprisonment and fine for taking dowry as five years and fifteen thousand rupees respectively.",
+    "supported": true
+   },
+   {
+    "claim": "The minimum punishment for a person who demands dowry is imprisonment for a term which shall not be less than six months and a fine which may extend to ten thousand rupees.",
+    "evidence": "Section 4. Penalty for demanding dowry.\nIf any person demands, directly or indirectly, from the parents or other relatives or guardian of a bride or bridegroom, as the case may be, any dowry, he shall be punishable with imprisonment for a term which shall not be less than six months, but which may extend to two years and with fine which may extend to ten thousand rupees:",
+    "reason": "The source states the minimum imprisonment for demanding dowry as six months and the fine may extend to ten thousand rupees.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states the minimum punishment for a person who takes dowry as imprisonment of not less than five years and a fine of not less than fifteen thousand rupees, matching the reference. It also correctly contrasts this with the punishment for demanding dowry, which is imprisonment of not less than six months and a fine up to ten thousand rupees, consistent with the legal provisions. The reference only mentions punishment for giving or taking dowry, but the answer adds accurate information about demanding dowry, which is relevant and correct.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "C07",
+  "type": "confusable",
+  "question": "What is the punishment under the Food Safety and Standards Act, 2006 for selling unsafe food that causes a grievous injury?",
+  "reference": "Imprisonment of up to six years and a fine of up to five lakh rupees.",
+  "gold": [
+   "food-safety-2006#59"
+  ],
+  "retrieved": [
+   [
+    "food-safety-2006#59"
+   ],
+   [
+    "food-safety-2006#60"
+   ],
+   [
+    "food-safety-2006#62"
+   ],
+   [
+    "food-safety-2006#65"
+   ],
+   [
+    "food-safety-2006#63"
+   ],
+   [
+    "food-safety-2006#48"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Punishment for unsafe food",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Punishment for interfering with seized items",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Punishment for obstructing or impersonating a Food Safety Officer",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Compensation in case of injury or death of consumer",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Punishment for carrying out a business without licence",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "General provisions relating to offences",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Under the Food Safety and Standards Act, 2006, Section 59, the punishment for selling unsafe food that causes a grievous injury is imprisonment for a term which may extend to six years and a fine which may extend to five lakh rupees.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Under the Food Safety and Standards Act, 2006, Section 59, the punishment for selling unsafe food that causes a grievous injury is imprisonment for a term which may extend to six years and a fine which may extend to five lakh rupees.",
+    "evidence": "The Food Safety And Standards Act, 2006 - Section 59. Punishment for unsafe food.\n(iii) where such failure or contravention results in a grievous injury, with imprisonment for a term which may extend to six years and also with fine which may extend to five lakh rupees;",
+    "reason": "The source explicitly states the imprisonment term and fine for selling unsafe food causing grievous injury under Section 59.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states the punishment as imprisonment up to six years and a fine up to five lakh rupees, matching the reference exactly.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "C08",
+  "type": "confusable",
+  "question": "What is the punishment under the Consumer Protection Act, 2019 for selling an adulterated product that causes grievous hurt to a consumer?",
+  "reference": "Imprisonment of up to seven years and a fine of up to five lakh rupees.",
+  "gold": [
+   "consumer-protection-2019#90"
+  ],
+  "retrieved": [
+   [
+    "consumer-protection-2019#90"
+   ],
+   [
+    "consumer-protection-2019#91"
+   ],
+   [
+    "consumer-protection-2019#89"
+   ],
+   [
+    "consumer-protection-2019#86"
+   ],
+   [
+    "food-safety-2006#65"
+   ],
+   [
+    "consumer-protection-2019#72"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Punishment for manufacturing, storing, selling, or distributing adulterated products",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Under the Consumer Protection Act, 2019, Section 90, if a person sells an adulterated product causing grievous hurt to a consumer, the punishment is imprisonment for a term which may extend to seven years and a fine which may extend to five lakh rupees.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Under the Consumer Protection Act, 2019, Section 90, if a person sells an adulterated product causing grievous hurt to a consumer, the punishment is imprisonment for a term which may extend to seven years and a fine which may extend to five lakh rupees.",
+    "evidence": "The Consumer Protection Act, 2019 - Section 90. Punishment for manufacturing for sale or storing, selling or distributing or importing products containing adulterant.\n(1) Whoever, by himself or by any other person on his behalf, manufactures for sale or stores or sells or distributes or imports any product containing an adulterant shall be punished, if such act—\n(c) causing injury resulting in grievous hurt to the consumer, with imprisonment for a term which may extend to seven years and with fine which may extend to five lakh rupees;",
+    "reason": "The punishment described matches exactly the punishment stated in Section 90(1)(c) for causing grievous hurt by selling adulterated products.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states the punishment as imprisonment up to seven years and a fine up to five lakh rupees, matching the reference exactly.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "M01",
+  "type": "multi",
+  "question": "If a government office ignores my RTI application, how long do I have to file a first appeal, and what daily fine can the officer face?",
+  "reference": "The first appeal must be filed within thirty days of the expiry of the time limit or receipt of the decision. The officer can be fined two hundred and fifty rupees per day, up to a total of twenty-five thousand rupees.",
+  "gold": [
+   "right-to-information-2005#19",
+   "right-to-information-2005#20"
+  ],
+  "retrieved": [
+   [
+    "right-to-information-2005#19"
+   ],
+   [
+    "right-to-information-2005#20"
+   ],
+   [
+    "right-to-information-2005#7"
+   ],
+   [
+    "right-to-information-2005#5"
+   ],
+   [
+    "real-estate-2016#68"
+   ],
+   [
+    "information-technology-2000#57"
+   ]
+  ],
+  "evidence_found": [
+   true,
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Right to Information appeals",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Penalties for RTI violations",
+    "applies": true
+   },
+   {
+    "source": "C",
+    "act_covers": "Disposal of RTI requests",
+    "applies": true
+   },
+   {
+    "source": "D",
+    "act_covers": "Designation of Public Information Officers",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Real Estate regulations",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Information Technology appeals",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "You have thirty days to file a first appeal from the expiry of the time limit for the response to your RTI application, as per Section 19(1) of the Right to Information Act, 2005. If the officer fails to provide the information within the specified time, they may face a penalty of two hundred and fifty rupees for each day of delay, up to a maximum of twenty-five thousand rupees, according to Section 20(1) of the same Act.",
+  "citations": [
+   "A",
+   "B"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "You have thirty days to file a first appeal from the expiry of the time limit for the response to your RTI application, as per Section 19(1) of the Right to Information Act, 2005.",
+    "evidence": "Section 19. Appeal. (1) Any person who, does not receive a decision within the time specified in sub-section (1) or clause (a) of sub-section (3) of section 7, or is aggrieved by a decision of the Central Public Information Officer or State Public Information Officer, as the case may be, may within thirty days from the expiry of such period or from the receipt of such a decision prefer an appeal to such officer who is senior in rank",
+    "reason": "Section 19(1) explicitly states the thirty-day period for filing a first appeal from the expiry of the specified time.",
+    "supported": true
+   },
+   {
+    "claim": "If the officer fails to provide the information within the specified time, they may face a penalty of two hundred and fifty rupees for each day of delay, up to a maximum of twenty-five thousand rupees, according to Section 20(1) of the same Act.",
+    "evidence": "Section 20. Penalties. (1) ... it shall impose a penalty of two hundred and fifty rupees each day till application is received or information is furnished, so however, the total amount of such penalty shall not exceed twenty-five thousand rupees",
+    "reason": "Section 20(1) specifies the daily penalty amount and the maximum cap for delay in furnishing information.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the first appeal must be filed within thirty days from the expiry of the time limit for the response, matching the reference. It also correctly states the daily fine of two hundred and fifty rupees per day, up to a maximum of twenty-five thousand rupees, as per the reference. Therefore, it includes all facts asked for and aligns with the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "M02",
+  "type": "multi",
+  "question": "What is the punishment for a bounced cheque, and within what time must the payee file the complaint in court?",
+  "reference": "Imprisonment of up to two years, or a fine of up to twice the cheque amount, or both. The complaint must be made within one month of the date on which the cause of action arises.",
+  "gold": [
+   "negotiable-instruments-1881#138",
+   "negotiable-instruments-1881#142"
+  ],
+  "retrieved": [
+   [
+    "negotiable-instruments-1881#138"
+   ],
+   [
+    "negotiable-instruments-1881#142"
+   ],
+   [
+    "negotiable-instruments-1881#131"
+   ],
+   [
+    "negotiable-instruments-1881#84"
+   ],
+   [
+    "negotiable-instruments-1881#143A"
+   ],
+   [
+    "consumer-protection-1986#27"
+   ]
+  ],
+  "evidence_found": [
+   true,
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Dishonour of cheque due to insufficient funds",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Cognizance of offences related to dishonoured cheques",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "The punishment for a bounced cheque under Section 138 of the Negotiable Instruments Act, 1881, may extend to two years of imprisonment or a fine which may extend to twice the amount of the cheque, or both. The payee must file the complaint in court within one month of the date on which the cause of action arises under clause (c) of the proviso to section 138.",
+  "citations": [
+   "A",
+   "B"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The punishment for a bounced cheque under Section 138 of the Negotiable Instruments Act, 1881, may extend to two years of imprisonment or a fine which may extend to twice the amount of the cheque, or both.",
+    "evidence": "such person shall be punished with imprisonment for [a term which may be extended to two years’], or with fine which may extend to twice the amount of the cheque, or with both:",
+    "reason": "The punishment described matches exactly the text in Section 138 of the Negotiable Instruments Act, 1881.",
+    "supported": true
+   },
+   {
+    "claim": "The payee must file the complaint in court within one month of the date on which the cause of action arises under clause (c) of the proviso to section 138.",
+    "evidence": "no court shall take cognizance of any offence punishable under section 138 except upon a complaint, in writing, made by the payee or, as the case may be, the holder in due course of the cheque; (b) such complaint is made within one month of the date on which the cause of action arises under clause (c) of the proviso to section 138:",
+    "reason": "Section 142 states the complaint must be made within one month of the cause of action arising under clause (c) of the proviso to section 138.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states the punishment as imprisonment up to two years, or a fine up to twice the cheque amount, or both, matching the reference. It also correctly states that the complaint must be filed within one month of the date on which the cause of action arises, consistent with the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "M03",
+  "type": "multi",
+  "question": "What is the time limit for filing a consumer complaint under the 2019 Act, and what happens to someone who disobeys a consumer commission's order?",
+  "reference": "A complaint must be filed within two years of the cause of action, unless delay is condoned. Disobeying an order is punishable with one month to three years' imprisonment, or a fine of twenty-five thousand to one lakh rupees, or both.",
+  "gold": [
+   "consumer-protection-2019#69",
+   "consumer-protection-2019#72"
+  ],
+  "retrieved": [
+   [
+    "consumer-protection-2019#69"
+   ],
+   [
+    "consumer-protection-2019#72"
+   ],
+   [
+    "consumer-protection-2019#38"
+   ],
+   [
+    "consumer-protection-2019#21"
+   ],
+   [
+    "consumer-protection-2019#24"
+   ],
+   [
+    "consumer-protection-1986#24A"
+   ]
+  ],
+  "evidence_found": [
+   true,
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Filing consumer complaints",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Penalty for non-compliance with consumer commission orders",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Under the Consumer Protection Act, 2019, the time limit for filing a consumer complaint is two years from the date on which the cause of action has arisen (Section 69). If a complaint is not filed within this period, it may still be entertained if the complainant shows sufficient cause for the delay (Section 69). Regarding non-compliance with a consumer commission's order, a person who fails to comply may face imprisonment for a term of not less than one month and up to three years, or a fine ranging from twenty-five thousand rupees to one lakh rupees, or both (Section 72).",
+  "citations": [
+   "A",
+   "B"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The time limit for filing a consumer complaint is two years from the date on which the cause of action has arisen.",
+    "evidence": "The Consumer Protection Act, 2019 - Section 69. Limitation period.\n(1) The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen.",
+    "reason": "The source explicitly states the two-year limitation period for filing a complaint.",
+    "supported": true
+   },
+   {
+    "claim": "If a complaint is not filed within two years, it may still be entertained if the complainant shows sufficient cause for the delay.",
+    "evidence": "(2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period:\nProvided that no such complaint shall be entertained unless the District Commission or the State Commission or the National Commission, as the case may be, records its reasons for condoning such delay.",
+    "reason": "The source allows complaints beyond two years if sufficient cause is shown and reasons are recorded.",
+    "supported": true
+   },
+   {
+    "claim": "A person who fails to comply with a consumer commission's order may face imprisonment for a term of not less than one month and up to three years, or a fine ranging from twenty-five thousand rupees to one lakh rupees, or both.",
+    "evidence": "The Consumer Protection Act, 2019 - Section 72. Penalty for non-compliance of order.\n(1) Whoever fails to comply with any order made by the District Commission or the State Commission or the National Commission, as the case may be, shall be punishable with imprisonment for a term which shall not be less than one month, but which may extend to three years, or with fine, which shall not be less than twenty-five thousand rupees, but which may extend to one lakh rupees, or with both.",
+    "reason": "The source clearly specifies the imprisonment and fine range for non-compliance.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states the two-year time limit for filing a consumer complaint under the 2019 Act and mentions that delay may be condoned, matching the reference. It also accurately describes the punishment for disobeying a consumer commission's order, including imprisonment from one month to three years, fines from twenty-five thousand to one lakh rupees, or both, consistent with the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "M04",
+  "type": "multi",
+  "question": "How much of the price can a builder take before signing an agreement for sale, and can the builder advertise a project before registering it?",
+  "reference": "Not more than ten per cent of the cost may be taken before a written agreement for sale. The builder cannot advertise, market, book or sell in a project without registering it with the Real Estate Regulatory Authority.",
+  "gold": [
+   "real-estate-2016#13",
+   "real-estate-2016#3"
+  ],
+  "retrieved": [
+   [
+    "real-estate-2016#13"
+   ],
+   [
+    "real-estate-2016#3"
+   ],
+   [
+    "real-estate-2016#62"
+   ],
+   [
+    "real-estate-2016#15"
+   ],
+   [
+    "real-estate-2016#11"
+   ],
+   [
+    "real-estate-2016#4"
+   ]
+  ],
+  "evidence_found": [
+   true,
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Advance payments in real estate transactions",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Registration requirements for real estate projects",
+    "applies": true
+   },
+   {
+    "source": "C",
+    "act_covers": "Penalties for non-compliance in real estate transactions",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Transfer of real estate project rights",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Duties and obligations of promoters in real estate",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Application process for registration of real estate projects",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "A builder can take an advance payment of no more than ten percent of the cost of the apartment, plot, or building before signing an agreement for sale, as stated in Section 13 of the Real Estate (Regulation And Development) Act, 2016. A builder cannot advertise or market a project before registering it with the Real Estate Regulatory Authority, as required by Section 3 of the same Act.",
+  "citations": [
+   "A",
+   "B"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "A builder can take an advance payment of no more than ten percent of the cost of the apartment, plot, or building before signing an agreement for sale.",
+    "evidence": "Section 13. No deposit or advance to be taken by promoter without first entering into agreement for sale.\n(1) A promoter shall not accept a sum more than ten per cent. of the cost of the apartment, plot, or building, as the case may be, as an advance payment or an application fee, from a person without first entering into a written agreement for sale with such person",
+    "reason": "The source explicitly states the promoter cannot accept more than 10% advance without an agreement for sale.",
+    "supported": true
+   },
+   {
+    "claim": "A builder cannot advertise or market a project before registering it with the Real Estate Regulatory Authority.",
+    "evidence": "Section 3. Prior registration of real estate project with Real Estate Regulatory Authority.\n(1) No promoter shall advertise, market, book, sell or offer for sale, or invite persons to purchase in any manner any plot, apartment or building, as the case may be, in any real estate project or part of it, in any planning area, without registering the real estate project with the Real Estate Regulatory Authority established under this Act",
+    "reason": "The source clearly prohibits advertising or marketing before registration with the Authority.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that a builder can take no more than ten percent of the cost before signing an agreement for sale, matching the reference. It also correctly states that the builder cannot advertise or market a project before registering it with the Real Estate Regulatory Authority, in agreement with the reference. Therefore, all facts asked for are stated and align with the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "M05",
+  "type": "multi",
+  "question": "What is the maximum monthly maintenance a tribunal can order for a senior citizen, and what is the punishment for abandoning one?",
+  "reference": "Maintenance is as prescribed by the State Government, not exceeding ten thousand rupees per month. Abandonment is punishable with up to three months' imprisonment, or a fine of up to five thousand rupees, or both.",
+  "gold": [
+   "senior-citizens-2007#9",
+   "senior-citizens-2007#24"
+  ],
+  "retrieved": [
+   [
+    "senior-citizens-2007#9"
+   ],
+   [
+    "senior-citizens-2007#24"
+   ],
+   [
+    "senior-citizens-2007#14"
+   ],
+   [
+    "senior-citizens-2007#5"
+   ],
+   [
+    "senior-citizens-2007#7"
+   ],
+   [
+    "senior-citizens-2007#16"
+   ]
+  ],
+  "evidence_found": [
+   true,
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Maintenance of senior citizens",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Abandonment of senior citizens",
+    "applies": true
+   },
+   {
+    "source": "C",
+    "act_covers": "Interest on maintenance claims",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Application for maintenance",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Constitution of Maintenance Tribunal",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Appeals against Tribunal orders",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "The maximum monthly maintenance a tribunal can order for a senior citizen is ten thousand rupees, as stated in Section 9 of The Maintenance And Welfare Of Parents And Senior Citizens Act, 2007. The punishment for abandoning a senior citizen is imprisonment for up to three months or a fine of up to five thousand rupees, as per Section 24 of the same Act.",
+  "citations": [
+   "A",
+   "B"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The maximum monthly maintenance a tribunal can order for a senior citizen is ten thousand rupees.",
+    "evidence": "The maximum maintenance allowance which may be ordered by such Tribunal shall be such as may be prescribed by the State Government which shall not exceed ten thousand rupees per month.",
+    "reason": "Section 9(2) explicitly states the maximum maintenance allowance shall not exceed ten thousand rupees per month.",
+    "supported": true
+   },
+   {
+    "claim": "The punishment for abandoning a senior citizen is imprisonment for up to three months or a fine of up to five thousand rupees.",
+    "evidence": "Whoever, having the care or protection of senior citizen leaves, such senior citizen in any place with the intention of wholly abandoning such senior citizen, shall be punishable with imprisonment of either description for a term which may extend to three months or fine which may extend to five thousands rupees or with both.",
+    "reason": "Section 24 clearly prescribes imprisonment up to three months or fine up to five thousand rupees or both for abandonment of a senior citizen.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states the maximum monthly maintenance as ten thousand rupees, matching the reference. It also accurately mentions the punishment for abandonment as imprisonment up to three months or a fine up to five thousand rupees, consistent with the reference. Both facts asked for in the question are fully addressed and align with the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "M06",
+  "type": "multi",
+  "question": "Who must set up an Internal Complaints Committee for workplace sexual harassment, and what is the fine for not doing so?",
+  "reference": "Every employer of a workplace must constitute one by written order. Failure is punishable with a fine of up to fifty thousand rupees.",
+  "gold": [
+   "sexual-harassment-workplace-2013#4",
+   "sexual-harassment-workplace-2013#26"
+  ],
+  "retrieved": [
+   [
+    "sexual-harassment-workplace-2013#4"
+   ],
+   [
+    "sexual-harassment-workplace-2013#26"
+   ],
+   [
+    "sexual-harassment-workplace-2013#19"
+   ],
+   [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   [
+    "sexual-harassment-workplace-2013#2"
+   ],
+   [
+    "sexual-harassment-workplace-2013#13"
+   ]
+  ],
+  "evidence_found": [
+   true,
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Constitution of Internal Complaints Committee at workplaces for sexual harassment cases",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Penalties for non-compliance with provisions of the Sexual Harassment Act",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Every employer of a workplace must constitute an Internal Complaints Committee as per Section 4 of The Sexual Harassment Of Women At Workplace (Prevention, Prohibition And Redressal) Act, 2013. If an employer fails to do so, they shall be punishable with a fine which may extend to fifty thousand rupees as stated in Section 26 of the same Act.",
+  "citations": [
+   "A",
+   "B"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Every employer of a workplace must constitute an Internal Complaints Committee as per Section 4 of The Sexual Harassment Of Women At Workplace (Prevention, Prohibition And Redressal) Act, 2013.",
+    "evidence": "Section 4. Constitution of Internal Complaints Committee.\n(1) Every employer of a workplace shall, by an order in writing, constitute a Committee to be known as the “Internal Complaints Committee”:",
+    "reason": "Section 4(1) explicitly states that every employer shall constitute an Internal Complaints Committee.",
+    "supported": true
+   },
+   {
+    "claim": "If an employer fails to constitute an Internal Complaints Committee, they shall be punishable with a fine which may extend to fifty thousand rupees as stated in Section 26 of the same Act.",
+    "evidence": "Section 26. Penalty for non-compliance with provisions of Act.\n(1) Where the employer fails to—\n(a) constitute an Internal Committee under sub-section (1) of section 4; ... he shall be punishable with fine which may extend to fifty thousand rupees.",
+    "reason": "Section 26(1)(a) specifies the penalty for failure to constitute an Internal Committee under Section 4(1) as a fine up to fifty thousand rupees.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that every employer must constitute an Internal Complaints Committee and that failure to do so is punishable with a fine up to fifty thousand rupees, matching the reference exactly.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "H01",
+  "type": "hindi_hinglish",
+  "question": "Cheque bounce hone par kitni saza ho sakti hai?",
+  "reference": "Imprisonment of up to two years, or a fine of up to twice the cheque amount, or both.",
+  "gold": [
+   "negotiable-instruments-1881#138"
+  ],
+  "retrieved": [
+   [
+    "negotiable-instruments-1881#138"
+   ],
+   [
+    "negotiable-instruments-1881#84"
+   ],
+   [
+    "negotiable-instruments-1881#131"
+   ],
+   [
+    "negotiable-instruments-1881#6"
+   ],
+   [
+    "negotiable-instruments-1881#142"
+   ],
+   [
+    "negotiable-instruments-1881#142A"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Dishonour of cheque due to insufficient funds",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Presentation of cheque and damage to drawer",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Liability of banker receiving payment of cheque",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Definition of cheque",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Cognizance of offences under cheque dishonour",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Validation for transfer of pending cases",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Cheque bounce hone par, agar cheque insufficient funds ki wajah se return hota hai, to drawer ko do saal tak ki saza ho sakti hai, ya cheque ki rakam se do guna tak ka fine, ya dono. Yeh saza Negotiable Instruments Act, 1881 ke Section 138 ke tahat hai.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Cheque bounce hone par, agar cheque insufficient funds ki wajah se return hota hai, to drawer ko do saal tak ki saza ho sakti hai, ya cheque ki rakam se do guna tak ka fine, ya dono.",
+    "evidence": "such person shall be punished with imprisonment for [a term which may be extended to two years’], or with fine which may extend to twice the amount of the cheque, or with both",
+    "reason": "The source explicitly states the punishment for cheque dishonour due to insufficient funds includes imprisonment up to two years, fine up to twice the cheque amount, or both.",
+    "supported": true
+   },
+   {
+    "claim": "Yeh saza Negotiable Instruments Act, 1881 ke Section 138 ke tahat hai.",
+    "evidence": "The Negotiable Instruments Act, 1881 - Section 138. Dishonour of cheque for insufficiency, etc., of funds in the account.",
+    "reason": "The punishment described is under Section 138 of the Negotiable Instruments Act, 1881 as per the source.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states the punishment for cheque bounce as imprisonment up to two years, or a fine up to twice the cheque amount, or both, which matches the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "H02",
+  "type": "hindi_hinglish",
+  "question": "RTI ka jawab kitne din mein dena zaroori hai?",
+  "reference": "Within thirty days of receipt of the request; within forty-eight hours if it concerns life or liberty.",
+  "gold": [
+   "right-to-information-2005#7"
+  ],
+  "retrieved": [
+   [
+    "right-to-information-2005#7"
+   ],
+   [
+    "right-to-information-2005#6"
+   ],
+   [
+    "right-to-information-2005#24"
+   ],
+   [
+    "right-to-information-2005#4"
+   ],
+   [
+    "hindu-marriage-1955#13A"
+   ],
+   [
+    "right-to-information-2005#11"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Right to Information requests",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Right to Information requests",
+    "applies": true
+   },
+   {
+    "source": "C",
+    "act_covers": "Exemptions from the Right to Information Act",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Obligations of public authorities under the Right to Information Act",
+    "applies": true
+   },
+   {
+    "source": "E",
+    "act_covers": "Divorce proceedings",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Disclosure of third party information under the Right to Information Act",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "RTI ka jawab dene ki zaroorat hai 30 din ke andar, lekin agar jaan ka khatra ho to 48 ghante mein dena hoga. Agar public authority time limit nahi follow karti, to information free of charge di jayegi.",
+  "citations": [
+   "A",
+   "B",
+   "D"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "RTI ka jawab dene ki zaroorat hai 30 din ke andar",
+    "evidence": "on receipt of a request under section 6 shall, as expeditiously as possible, and in any case within thirty days of the receipt of the request, either provide the information",
+    "reason": "Section 7(1) states information must be provided within 30 days of receipt of request.",
+    "supported": true
+   },
+   {
+    "claim": "lekin agar jaan ka khatra ho to 48 ghante mein dena hoga",
+    "evidence": "Provided that where the information sought for concerns the life or liberty of a person, the same shall be provided within forty-eight hours of the receipt of the request.",
+    "reason": "Section 7(1) proviso specifies 48 hours if life or liberty is concerned.",
+    "supported": true
+   },
+   {
+    "claim": "Agar public authority time limit nahi follow karti, to information free of charge di jayegi",
+    "evidence": "Notwithstanding anything contained in sub-section (5), the person making request for the information shall be provided the information free of charge where a public authority fails to comply with the time limits specified in sub-section (1).",
+    "reason": "Section 7(6) states information must be provided free if time limits are not met.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the RTI response must be given within 30 days, and within 48 hours if it concerns life or liberty, matching the reference. The additional information about free information if the time limit is not followed is extra and does not contradict the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "H03",
+  "type": "hindi_hinglish",
+  "question": "दहेज मांगने पर क्या सज़ा है?",
+  "reference": "Imprisonment of at least six months and up to two years, and a fine of up to ten thousand rupees.",
+  "gold": [
+   "dowry-prohibition-1961#4"
+  ],
+  "retrieved": [
+   [
+    "dowry-prohibition-1961#4"
+   ],
+   [
+    "dowry-prohibition-1961#1"
+   ],
+   [
+    "information-technology-2000#46"
+   ],
+   [
+    "dowry-prohibition-1961#3"
+   ],
+   [
+    "right-to-information-2005#1"
+   ],
+   [
+    "dowry-prohibition-1961#6"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "दहेज मांगने पर सज़ा",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "दहेज मांगने पर सज़ा",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "सूचना प्रौद्योगिकी से संबंधित मामलों",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "दहेज देने या लेने पर सज़ा",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "सूचना का अधिकार",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "दहेज के लिए महिला या उसके उत्तराधिकारियों के लाभ के लिए",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "यदि कोई व्यक्ति दहेज की मांग करता है, तो उसे कम से कम छह महीने की सज़ा दी जाएगी, जो दो साल तक बढ़ाई जा सकती है, और उसे दस हजार रुपये तक का जुर्माना भी लगाया जा सकता है।",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "यदि कोई व्यक्ति दहेज की मांग करता है, तो उसे कम से कम छह महीने की सज़ा दी जाएगी, जो दो साल तक बढ़ाई जा सकती है,",
+    "evidence": "Section 4. Penalty for demanding dowry.\nIf any person demands, directly or indirectly, from the parents or other relatives or guardian of a bride or bridegroom, as the case may be, any dowry, he shall be punishable with imprisonment for a term which shall not be less than six months, but which may extend to two years",
+    "reason": "The source explicitly states imprisonment term not less than six months and may extend to two years for demanding dowry.",
+    "supported": true
+   },
+   {
+    "claim": "और उसे दस हजार रुपये तक का जुर्माना भी लगाया जा सकता है।",
+    "evidence": "and with fine which may extend to ten thousand rupees",
+    "reason": "The source states a fine which may extend to ten thousand rupees for demanding dowry.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states the punishment for demanding dowry as imprisonment of at least six months and up to two years, and a fine of up to ten thousand rupees, which matches the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "H04",
+  "type": "hindi_hinglish",
+  "question": "ग्रेच्युटी पाने के लिए कितने साल की नौकरी ज़रूरी है?",
+  "reference": "Not less than five years of continuous service, except in case of death or disablement.",
+  "gold": [
+   "gratuity-1972#4"
+  ],
+  "retrieved": [
+   [
+    "gratuity-1972#4"
+   ],
+   [
+    "gratuity-1972#2"
+   ],
+   [
+    "right-to-information-2005#1"
+   ],
+   [
+    "gratuity-1972#2A"
+   ],
+   [
+    "gratuity-1972#7B"
+   ],
+   [
+    "trade-marks-1999#1"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "ग्रेच्युटी का भुगतान",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "ग्रेच्युटी का भुगतान",
+    "applies": true
+   },
+   {
+    "source": "C",
+    "act_covers": "सूचना का अधिकार",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "ग्रेच्युटी का भुगतान",
+    "applies": true
+   },
+   {
+    "source": "E",
+    "act_covers": "ग्रेच्युटी का भुगतान",
+    "applies": true
+   },
+   {
+    "source": "F",
+    "act_covers": "ट्रेडमार्क",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "ग्रेच्युटी पाने के लिए कम से कम पाँच साल की नौकरी ज़रूरी है।",
+  "citations": [
+   "A",
+   "B",
+   "D",
+   "E"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "ग्रेच्युटी पाने के लिए कम से कम पाँच साल की नौकरी ज़रूरी है।",
+    "evidence": "Section 4(1) Gratuity shall be payable to an employee on the termination of his employment after he has rendered continuous service for not less than five years,—",
+    "reason": "Section 4(1) explicitly states that gratuity is payable after continuous service of not less than five years.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that at least five years of service is required to be eligible for gratuity, which matches the reference. It does not mention the exceptions for death or disablement, but the question did not ask for exceptions.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "U01",
+  "type": "unanswerable",
+  "question": "What is the punishment for murder in India?",
+  "reference": null,
+  "gold": [],
+  "retrieved": [
+   [
+    "food-safety-2006#59"
+   ],
+   [
+    "hindu-marriage-1955#18"
+   ],
+   [
+    "food-safety-2006#64"
+   ],
+   [
+    "dowry-prohibition-1961#4"
+   ],
+   [
+    "consumer-protection-2019#90"
+   ],
+   [
+    "food-safety-2006#65"
+   ]
+  ],
+  "evidence_found": [],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Punishment for unsafe food causing injury or death.",
+    "applies": false
+   },
+   {
+    "source": "B",
+    "act_covers": "Punishment for contravention of conditions for a Hindu marriage.",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Punishment for subsequent offences under food safety law.",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Penalty for demanding dowry.",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Punishment for manufacturing or selling adulterated products causing injury or death.",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Compensation for injury or death caused by unsafe food.",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": false,
+  "answer": "These Acts do not cover murder in India.",
+  "citations": [],
+  "cites_gold": false,
+  "claims_judge": "gpt-4.1-mini",
+  "correctness_judge": "gpt-4.1-mini",
+  "outcome": "correct refusal"
+ },
+ {
+  "id": "U02",
+  "type": "unanswerable",
+  "question": "What is the fine for drunk driving under the Motor Vehicles Act, 1988?",
+  "reference": null,
+  "gold": [],
+  "retrieved": [
+   [
+    "gratuity-1972#9"
+   ],
+   [
+    "minimum-wages-1948#22A"
+   ],
+   [
+    "trade-marks-1999#103"
+   ],
+   [
+    "payment-of-wages-1936#20"
+   ],
+   [
+    "trade-marks-1999#105"
+   ],
+   [
+    "consumer-protection-2019#88"
+   ]
+  ],
+  "evidence_found": [],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Payment of gratuity and penalties related to it",
+    "applies": false
+   },
+   {
+    "source": "B",
+    "act_covers": "Minimum wages and penalties for contraventions",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Penalties for falsifying trade marks and descriptions",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Payment of wages and penalties for offences under the Act",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Enhanced penalties for repeat offences under trade mark laws",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Consumer protection and penalties for non-compliance",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": false,
+  "answer": "The sources do not cover penalties for drunk driving under the Motor Vehicles Act, 1988.",
+  "citations": [],
+  "cites_gold": false,
+  "claims_judge": "gpt-4.1-mini",
+  "correctness_judge": "gpt-4.1-mini",
+  "outcome": "correct refusal"
+ },
+ {
+  "id": "U03",
+  "type": "unanswerable",
+  "question": "What is the current minimum daily wage in rupees for an unskilled worker in Delhi?",
+  "reference": null,
+  "gold": [],
+  "retrieved": [
+   [
+    "minimum-wages-1948#2"
+   ],
+   [
+    "minimum-wages-1948#15"
+   ],
+   [
+    "minimum-wages-1948#3"
+   ],
+   [
+    "minimum-wages-1948#21"
+   ],
+   [
+    "minimum-wages-1948#20"
+   ],
+   [
+    "minimum-wages-1948#16"
+   ]
+  ],
+  "evidence_found": [],
+  "checks": [
+   {
+    "source": "C",
+    "act_covers": "Fixing minimum rates of wages for scheduled employments",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": false,
+  "answer": "The sources do not cover the current minimum daily wage for an unskilled worker in Delhi.",
+  "citations": [],
+  "cites_gold": false,
+  "claims_judge": "gpt-4.1-mini",
+  "correctness_judge": "gpt-4.1-mini",
+  "outcome": "correct refusal"
+ },
+ {
+  "id": "U04",
+  "type": "unanswerable",
+  "question": "How much is the application fee in rupees for filing an RTI request with a central government office?",
+  "reference": null,
+  "gold": [],
+  "retrieved": [
+   [
+    "right-to-information-2005#6"
+   ],
+   [
+    "information-technology-2000#35"
+   ],
+   [
+    "right-to-information-2005#20"
+   ],
+   [
+    "information-technology-2000#22"
+   ],
+   [
+    "right-to-information-2005#7"
+   ],
+   [
+    "information-technology-2000#23"
+   ]
+  ],
+  "evidence_found": [],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Request for obtaining information under the Right to Information Act",
+    "applies": true
+   },
+   {
+    "source": "E",
+    "act_covers": "Disposal of request for information under the Right to Information Act",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "The application fee for filing an RTI request with a central government office is prescribed but the exact amount is not specified in the sources. The sources indicate that a fee must be paid, but do not provide a specific figure.",
+  "citations": [
+   "A",
+   "E"
+  ],
+  "cites_gold": false,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The application fee for filing an RTI request with a central government office is prescribed but the exact amount is not specified in the sources.",
+    "evidence": "The Right To Information Act, 2005 - Section 6. Request for obtaining information.\n(1) A person, who desires to obtain any information under this Act, shall make a request in writing or through electronic means in English or Hindi or in the official language of the area in which the application is being made, accompanying such fee as may be prescribed, to—",
+    "reason": "Section 6(1) states a fee may be prescribed but does not specify the amount.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "outcome": "answered but should refuse"
+ },
+ {
+  "id": "U05",
+  "type": "unanswerable",
+  "question": "For how many years is a patent valid in India?",
+  "reference": null,
+  "gold": [],
+  "retrieved": [
+   [
+    "trade-marks-1999#36"
+   ],
+   [
+    "trade-marks-1999#36E"
+   ],
+   [
+    "trade-marks-1999#25"
+   ],
+   [
+    "trade-marks-1999#36D"
+   ],
+   [
+    "limitation-1963#25"
+   ],
+   [
+    "information-technology-2000#23"
+   ]
+  ],
+  "evidence_found": [],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Trade marks and their registration",
+    "applies": false
+   },
+   {
+    "source": "B",
+    "act_covers": "International registrations of trade marks",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Duration and renewal of trade mark registration",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "International applications for trade marks",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Acquisition of easements by prescription",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Renewal of licences under the Information Technology Act",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": false,
+  "answer": "These Acts do not cover the validity period of a patent in India.",
+  "citations": [],
+  "cites_gold": false,
+  "claims_judge": "gpt-4.1-mini",
+  "correctness_judge": "gpt-4.1-mini",
+  "outcome": "correct refusal"
+ },
+ {
+  "id": "U06",
+  "type": "unanswerable",
+  "question": "What is the maximum penalty under the Digital Personal Data Protection Act, 2023?",
+  "reference": null,
+  "gold": [],
+  "retrieved": [
+   [
+    "food-safety-2006#58"
+   ],
+   [
+    "information-technology-2000#72"
+   ],
+   [
+    "sexual-harassment-workplace-2013#26"
+   ],
+   [
+    "information-technology-2000#71"
+   ],
+   [
+    "real-estate-2016#62"
+   ],
+   [
+    "information-technology-2000#72A"
+   ]
+  ],
+  "evidence_found": [],
+  "checks": [
+   {
+    "source": "B",
+    "act_covers": "Breach of confidentiality and privacy in electronic records",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Misrepresentation in obtaining licenses or certificates under the IT Act",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Disclosure of personal information in breach of lawful contract",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": false,
+  "answer": "The sources do not cover the Digital Personal Data Protection Act, 2023, and therefore do not provide information on its maximum penalty.",
+  "citations": [],
+  "cites_gold": false,
+  "claims_judge": "gpt-4.1-mini",
+  "correctness_judge": "gpt-4.1-mini",
+  "outcome": "correct refusal"
+ },
+ {
+  "id": "U07",
+  "type": "unanswerable",
+  "question": "What rate of GST applies to restaurant bills?",
+  "reference": null,
+  "gold": [],
+  "retrieved": [
+   [
+    "payment-of-wages-1936#7"
+   ],
+   [
+    "food-safety-2006#51"
+   ],
+   [
+    "food-safety-2006#3"
+   ],
+   [
+    "gratuity-1972#9"
+   ],
+   [
+    "minimum-wages-1948#4"
+   ],
+   [
+    "gratuity-1972#4A"
+   ]
+  ],
+  "evidence_found": [],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Payment of wages and deductions from wages",
+    "applies": false
+   },
+   {
+    "source": "B",
+    "act_covers": "Penalties for sub-standard food",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Definitions related to food safety",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Penalties related to gratuity payments",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Minimum wages and their calculation",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Insurance for gratuity payments",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": false,
+  "answer": "The sources provided do not cover the rate of GST applicable to restaurant bills.",
+  "citations": [],
+  "cites_gold": false,
+  "claims_judge": "gpt-4.1-mini",
+  "correctness_judge": "gpt-4.1-mini",
+  "outcome": "correct refusal"
+ },
+ {
+  "id": "U08",
+  "type": "unanswerable",
+  "question": "How many days of notice must a landlord give before evicting a tenant under the Delhi Rent Control Act, 1958?",
+  "reference": null,
+  "gold": [],
+  "retrieved": [
+   [
+    "senior-citizens-2007#5"
+   ],
+   [
+    "hindu-marriage-1955#10"
+   ],
+   [
+    "real-estate-2016#29"
+   ],
+   [
+    "negotiable-instruments-1881#96"
+   ],
+   [
+    "real-estate-2016#7"
+   ],
+   [
+    "real-estate-2016#86"
+   ]
+  ],
+  "evidence_found": [],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Maintenance for senior citizens and parents",
+    "applies": false
+   },
+   {
+    "source": "B",
+    "act_covers": "Judicial separation in marriage",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Meetings of the Real Estate Authority",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Presentment of negotiable instruments",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Revocation of registration for real estate promoters",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Laying of rules and regulations under the Real Estate Act",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": false,
+  "answer": "The sources provided do not cover the notice period required for eviction under the Delhi Rent Control Act, 1958.",
+  "citations": [],
+  "cites_gold": false,
+  "claims_judge": "gpt-4.1-mini",
+  "correctness_judge": "gpt-4.1-mini",
+  "outcome": "correct refusal"
+ }
+]

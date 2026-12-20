@@ -26,7 +26,8 @@
   "answerable": false,
   "answer": "The sources do not provide information regarding the return of security deposits by landlords or any related legal recourse.",
   "citations": [],
-  "outcome": "correct refusal"
+  "outcome": "correct refusal",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "N02",
@@ -93,10 +94,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly outlines the steps to take after a cheque bounces, including sending a written demand notice within thirty days and the subsequent actions if payment is not made. It does not contradict any key facts from the reference answer.",
+   "reason": "The answer correctly states that the cheque should be presented to the bank, and if dishonoured, a written demand notice must be sent to the drawer within 30 days. It also correctly mentions that if the drawer does not pay within 15 days of receiving the notice, a case can be filed under section 138 within one month. This aligns with the reference answer's facts.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "N03",
@@ -155,10 +157,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that the employee has a legal right to claim unpaid salary under the Payment of Wages Act, aligns with the reference about applying to the appointed authority, and mentions the twelve-month timeframe for application. It also adds that the authority may direct payment along with compensation, which does not contradict the reference.",
+   "reason": "The answer correctly states that the employee has a legal right to claim unpaid salary under the Payment of Wages Act, can apply to the appointed authority, and must do so within twelve months of the due date. It aligns with the reference in all key facts.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "N04",
@@ -217,7 +220,8 @@
    }
   ],
   "cites_gold": false,
-  "outcome": "answered but should refuse"
+  "outcome": "answered but should refuse",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "N05",
@@ -276,10 +280,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states the time limits for providing information as outlined in the reference, including the thirty-day limit and the forty-eight-hour limit for life or liberty concerns. It also mentions the consequences of failing to provide information within the specified period, which aligns with the implications of the RTI Act. However, the additional detail about providing information free of charge is not mentioned in the reference, but it does not contradict it.",
+   "reason": "The answer correctly states the time limits for providing information under Section 7 of the RTI Act 2005: within thirty days of receipt of the request, and within forty-eight hours if it concerns the life or liberty of a person. It also adds additional details about deemed refusal and free provision of information, which do not contradict the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "N06",
@@ -333,10 +338,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly explains that Section 5 allows for the admission of an appeal or application after the prescribed period if there is sufficient cause for the delay. However, it fails to mention that this provision does not apply to applications under Order XXI of the Code of Civil Procedure, which is a key fact from the reference.",
+   "reason": "The answer correctly states that Section 5 allows admission of an appeal or application after the prescribed period if sufficient cause is shown. However, it does not mention the exception that Section 5 does not apply to applications under Order XXI of the Code of Civil Procedure, which is included in the reference. Therefore, the answer is partial.",
    "verdict": "partial"
   },
-  "outcome": "partial, all evidence retrieved"
+  "outcome": "partial, all evidence retrieved",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "N07",
@@ -408,10 +414,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that both Acts have a limitation period of two years for filing complaints. However, it introduces procedural differences that are not mentioned in the reference, which states there is no difference. Therefore, it contradicts the reference by implying there are additional provisions in the 2019 Act that are not present in the 1986 Act.",
-   "verdict": "incorrect"
+   "reason": "The answer correctly states that the limitation period for filing a complaint under both the Consumer Protection Act 1986 and 2019 is two years, which aligns with the reference. However, the answer adds procedural details about the 2019 Act allowing complaints to be entertained if sufficient cause for delay is shown, and that the commissions must record reasons. The reference does not mention these procedural differences and states there is no difference in limitation period. Since the question specifically asks about the difference in limitation period, and the answer states the limitation period is the same but mentions procedural differences, it partially addresses the question but includes information not confirmed by the reference. Therefore, the answer is partial.",
+   "verdict": "partial"
   },
-  "outcome": "incorrect, all evidence retrieved"
+  "outcome": "partial, all evidence retrieved",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "N08",
@@ -468,10 +475,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer provides some key facts about the grounds for divorce under both the Hindu Marriage Act and the Special Marriage Act, but it misses the specific detail that conversion to another religion and renouncing the world are grounds only under the Hindu Marriage Act, and that a sentence of imprisonment of seven years or more is a ground only under the Special Marriage Act. Therefore, it is partial as it does not fully capture all the key facts from the reference.",
+   "reason": "The answer correctly states that adultery, cruelty, and desertion are grounds under both Acts, aligning with the reference. It also correctly mentions conversion to another religion as a ground under the Hindu Marriage Act only. However, the answer incorrectly states that voluntary sexual intercourse with another person and mental disorder are grounds under the Special Marriage Act, which is not mentioned in the reference. The reference specifically mentions a sentence of imprisonment of seven years or more as a ground only under the Special Marriage Act, which the answer omits. Therefore, the answer partially agrees with the reference but misses some facts and includes incorrect details.",
    "verdict": "partial"
   },
-  "outcome": "partial, all evidence retrieved"
+  "outcome": "partial, all evidence retrieved",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "N09",
@@ -522,10 +530,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer accurately reflects the key facts from the reference without contradiction. It correctly states the time frame for sending the notice and the potential punishments.",
+   "reason": "The answer correctly states that the notice must be sent within thirty days of receiving information from the bank about the cheque being returned unpaid. It also accurately describes the punishment as imprisonment up to two years, or a fine up to twice the cheque amount, or both, matching the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "N10",
@@ -582,10 +591,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that the first appeal must be filed within thirty days and that a second appeal can be filed within ninety days if the first appeal is not answered. It also accurately mentions the provision for admitting a late appeal under certain circumstances. Therefore, it does not contradict any key facts from the reference.",
+   "reason": "The answer correctly states that the first appeal must be filed within thirty days and that if the first appeal is not answered, a second appeal can be filed within ninety days to the Central or State Information Commission. It also adds that the Commission may admit a late appeal if there is sufficient cause, which is additional information but does not contradict the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "N12",
@@ -639,10 +649,11 @@
   ],
   "cites_gold": true,
   "correctness": {
-   "reason": "The answer correctly states that the complaint should be made in writing to the Internal Committee or Local Committee, and it specifies the three-month time frame for filing the complaint, aligning with the reference facts.",
+   "reason": "The answer correctly states that the complaint should be made in writing to the Internal Committee or Local Committee if the Internal Committee is not formed. It also correctly mentions the time limit of three months from the date of the incident or the last incident. Additionally, it includes the provision for assistance if the complainant cannot write the complaint, which is consistent with the reference. Therefore, the answer fully agrees with the reference.",
    "verdict": "correct"
   },
-  "outcome": "correct"
+  "outcome": "correct",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "N13",
@@ -671,7 +682,8 @@
   "answerable": false,
   "answer": "The sources do not contain information on claiming HRA exemption in income tax returns. Specific details regarding income tax procedures are missing.",
   "citations": [],
-  "outcome": "correct refusal"
+  "outcome": "correct refusal",
+  "correctness_judge": "gpt-4.1-mini"
  },
  {
   "id": "N14",
@@ -700,6 +712,7 @@
   "answerable": false,
   "answer": "The sources provided do not contain information about the liability of a company director under the Companies Act 2013.",
   "citations": [],
-  "outcome": "correct refusal"
+  "outcome": "correct refusal",
+  "correctness_judge": "gpt-4.1-mini"
  }
 ]

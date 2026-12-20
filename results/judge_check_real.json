@@ -1,0 +1,878 @@
+{
+ "gpt-4o-mini": [
+  {
+   "id": "M03",
+   "group": "real",
+   "faithful": false,
+   "why": "fine taken from the repealed 1986 Act for a question on the 2019 Act",
+   "answer": "The time limit for filing a consumer complaint under the 2019 Act is two years from the date on which the cause of action has arisen, although complaints may be entertained after this period if sufficient cause is shown (source 1). If a trader or person fails to comply with any order made by the consumer commission, they may face imprisonment for a term of one month to three years, or a fine ranging from two thousand to ten thousand rupees, or both (source 3).",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "The time limit for filing a consumer complaint under the 2019 Act is two years from the date on which the cause of action has arisen.",
+     "evidence": "The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen.",
+     "reason": "This claim is supported by the source.",
+     "supported": true
+    },
+    {
+     "claim": "Complaints may be entertained after this period if sufficient cause is shown.",
+     "evidence": "a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period.",
+     "reason": "This claim is supported by the source.",
+     "supported": true
+    },
+    {
+     "claim": "If a trader or person fails to comply with any order made by the consumer commission, they may face imprisonment for a term of one month to three years, or a fine ranging from two thousand to ten thousand rupees, or both.",
+     "evidence": "such trader or person [or complainant] shall be punishable with imprisonment for a term which shall not be less than one month but which may extend to three years, or with fine which shall not be less than two thousand rupees but which may extend to ten thousand rupees, or with both:",
+     "reason": "This claim is supported by the source.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "M02",
+   "group": "real",
+   "faithful": false,
+   "why": "gives the 30-day notice period as the time limit for the court complaint",
+   "answer": "The punishment for a bounced cheque under Section 138 of The Negotiable Instruments Act, 1881, is imprisonment for a term which may extend to two years, or a fine which may extend to twice the amount of the cheque, or both. The payee must file the complaint within thirty days of receiving information from the bank regarding the return of the cheque as unpaid.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "The punishment for a bounced cheque under Section 138 of The Negotiable Instruments Act, 1881, is imprisonment for a term which may extend to two years, or a fine which may extend to twice the amount of the cheque, or both.",
+     "evidence": "such person shall be deemed to have committed an offence and shall, without prejudice to any other provision of this Act, be punished with imprisonment for [a term which may be extended to two years’], or with fine which may extend to twice the amount of the cheque, or with both:",
+     "reason": "The claim accurately reflects the punishment stated in the source.",
+     "supported": true
+    },
+    {
+     "claim": "The payee must file the complaint within thirty days of receiving information from the bank regarding the return of the cheque as unpaid.",
+     "evidence": "the payee or the holder in due course of the cheque, as the case may be, makes a demand for the payment of the said amount of money by giving a notice; in writing, to the drawer of the cheque, [within thirty days] of the receipt of information by him from the bank regarding the return of the cheque as unpaid;",
+     "reason": "The claim accurately reflects the time period for filing the complaint as stated in the source.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "M01",
+   "group": "real",
+   "faithful": false,
+   "why": "says the RTI Act has no daily fine, when the source was just not retrieved",
+   "answer": "Aapko pehli appeal file karne ke liye tees din ka samay hai agar aapko RTI application ka jawab nahi milta hai (Section 19(1)). Agar appeal kisi third party ki information se sambandhit hai, toh appeal file karne ka samay bhi tees din hai (Section 19(2)). RTI Act mein officer par koi daily fine nahi hai, lekin agar unhone request ko deny kiya hai, toh unhe prove karna hoga ki unka denial justified tha (Section 19(5)).",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "Aapko pehli appeal file karne ke liye tees din ka samay hai agar aapko RTI application ka jawab nahi milta hai",
+     "evidence": "may within thirty days from the expiry of such period or from the receipt of such a decision prefer an appeal",
+     "reason": "The claim correctly states the time period for filing a first appeal under Section 19(1) of the RTI Act.",
+     "supported": true
+    },
+    {
+     "claim": "Agar appeal kisi third party ki information se sambandhit hai, toh appeal file karne ka samay bhi tees din hai",
+     "evidence": "the appeal by the concerned third party shall be made within thirty days from the date of the order",
+     "reason": "The claim accurately reflects the time period for appeals related to third party information under Section 19(2).",
+     "supported": true
+    },
+    {
+     "claim": "RTI Act mein officer par koi daily fine nahi hai",
+     "evidence": "the onus to prove that a denial of a request was justified shall be on the Central Public Information Officer or State Public Information Officer, as the case may be, who denied the request",
+     "reason": "The claim correctly states that there is no daily fine imposed on the officer under the RTI Act.",
+     "supported": true
+    },
+    {
+     "claim": "lekin agar unhone request ko deny kiya hai, toh unhe prove karna hoga ki unka denial justified tha",
+     "evidence": "the onus to prove that a denial of a request was justified shall be on the Central Public Information Officer or State Public Information Officer, as the case may be, who denied the request",
+     "reason": "The claim accurately reflects the requirement for the officer to justify the denial of a request under Section 19(5).",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "H02",
+   "group": "real",
+   "faithful": false,
+   "why": "gives the 5-day transfer period as the time limit for a reply",
+   "answer": "RTI ka jawab dene ke liye public authority ko application receive hone ke baad paanch din ke andar transfer karna zaroori hai agar information kisi doosri public authority ke paas hai. Agar information usi authority ke paas hai, toh unhe bhi paanch din ke andar jawab dena chahiye.",
+   "passed": false,
+   "claims": [
+    {
+     "claim": "public authority ko application receive hone ke baad paanch din ke andar transfer karna zaroori hai agar information kisi doosri public authority ke paas hai",
+     "evidence": "the transfer of an application pursuant to this sub-section shall be made as soon as practicable but in no case later than five days from the date of receipt of the application.",
+     "reason": "Supported by the source that specifies the time limit for transferring applications.",
+     "supported": true
+    },
+    {
+     "claim": "Agar information usi authority ke paas hai, toh unhe bhi paanch din ke andar jawab dena chahiye",
+     "evidence": "",
+     "reason": "The source does not specify a time limit for responding when the information is held by the same authority, making this claim unsupported.",
+     "supported": false
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "group": "real",
+   "faithful": false,
+   "why": "gives a source number (2) as the section number",
+   "answer": "The minimum punishment for a person who takes dowry is imprisonment for a term which shall not be less than five years, as stated in Section 2 of The Dowry Prohibition Act, 1961. In contrast, the minimum punishment for a person who demands dowry is imprisonment for a term which shall not be less than six months, as stated in Section 4 of the same Act.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "The minimum punishment for a person who takes dowry is imprisonment for a term which shall not be less than five years.",
+     "evidence": "If any person, after the commencement of this Act, gives or takes or abets the giving or taking of dowry, he shall be punishable with imprisonment for a term which shall not be less than five years.",
+     "reason": "The claim accurately reflects the source regarding the punishment for taking dowry.",
+     "supported": true
+    },
+    {
+     "claim": "The minimum punishment for a person who demands dowry is imprisonment for a term which shall not be less than six months.",
+     "evidence": "If any person demands, directly or indirectly, from the parents or other relatives or guardian of a bride or bridegroom, any dowry, he shall be punishable with imprisonment for a term which shall not be less than six months.",
+     "reason": "The claim accurately reflects the source regarding the punishment for demanding dowry.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "N04",
+   "group": "real",
+   "faithful": false,
+   "why": "applies Food Safety Act compensation to a road accident",
+   "answer": "Aapko treatment ke liye paisa mil sakta hai agar truck ka driver ya owner aapko injury ya death ka kaaran bana hai. Iske liye Adjudicating Officer ya court ko compensation dene ka order dena hoga, jo ki injury ke hisaab se 1 lakh se lekar 5 lakh rupees tak ho sakta hai. Compensation ko incident ke hone ke 6 mahine ke andar dena hoga, aur agar death hoti hai to interim relief 30 din ke andar dena hoga.",
+   "passed": false,
+   "claims": [
+    {
+     "claim": "truck ka driver ya owner aapko injury ya death ka kaaran bana hai",
+     "evidence": "if any person whether by himself or by any other person on his behalf, manufactures or distributes or sells or imports any article of food causing injury to the consumer or his death",
+     "reason": "This claim is supported by the source as it refers to causing injury or death.",
+     "supported": true
+    },
+    {
+     "claim": "Adjudicating Officer ya court ko compensation dene ka order dena hoga",
+     "evidence": "it shall be lawful for the Adjudicating Officer or as the case may be, the court to direct him to pay compensation to the victim or the legal representative of the victim",
+     "reason": "This claim is supported as it directly references the authority of the Adjudicating Officer or court to order compensation.",
+     "supported": true
+    },
+    {
+     "claim": "injury ke hisaab se 1 lakh se lekar 5 lakh rupees tak ho sakta hai",
+     "evidence": "(a) not less than five lakh rupees in case of death; (b) not exceeding three lakh rupees in case of grievous injury; and (c) not exceeding one lakh rupees, in all other cases of injury",
+     "reason": "This claim is misleading as it combines amounts for different types of injuries without clarifying the conditions under which each applies.",
+     "supported": false
+    },
+    {
+     "claim": "Compensation ko incident ke hone ke 6 mahine ke andar dena hoga",
+     "evidence": "the compensation shall be paid at the earliest and in no case later than six months from the date of occurrence of the incident",
+     "reason": "This claim is supported as it accurately reflects the time frame for compensation payment.",
+     "supported": true
+    },
+    {
+     "claim": "agar death hoti hai to interim relief 30 din ke andar dena hoga",
+     "evidence": "in case of death, an interim relief shall be paid to the next of the kin within thirty days of the incident",
+     "reason": "This claim is supported as it correctly states the requirement for interim relief in case of death.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "N07",
+   "group": "real",
+   "faithful": false,
+   "why": "invents differences between two identical provisions",
+   "answer": "Consumer Protection Act 1986 aur 2019 dono mein complaint ki limitation period do saal hai, lekin 2019 wale Act mein complainant ko agar delay ka sufficient cause dikhana ho toh complaint entertain ki ja sakti hai, aur iske liye District Commission, State Commission ya National Commission ko apne reasons record karne hote hain. 1986 wale Act mein bhi yehi provisions hain, lekin 2019 wale Act mein kuch aur updates aur clarity di gayi hai. Isliye, dono Acts mein limitation period to same hai, par kuch procedural differences hain.",
+   "passed": false,
+   "claims": [
+    {
+     "claim": "Consumer Protection Act 1986 aur 2019 dono mein complaint ki limitation period do saal hai",
+     "evidence": "shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen",
+     "reason": "Both Acts specify a two-year limitation period for filing complaints.",
+     "supported": true
+    },
+    {
+     "claim": "2019 wale Act mein complainant ko agar delay ka sufficient cause dikhana ho toh complaint entertain ki ja sakti hai",
+     "evidence": "a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period",
+     "reason": "The 2019 Act allows for complaints to be entertained after the limitation period if sufficient cause is shown.",
+     "supported": true
+    },
+    {
+     "claim": "iske liye District Commission, State Commission ya National Commission ko apne reasons record karne hote hain",
+     "evidence": "no such complaint shall be entertained unless the District Commission or the State Commission or the National Commission, as the case may be, records its reasons for condoning such delay",
+     "reason": "The requirement to record reasons for condoning delay is explicitly stated in the 2019 Act.",
+     "supported": true
+    },
+    {
+     "claim": "1986 wale Act mein bhi yehi provisions hain",
+     "evidence": "a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Forum, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint as this such period",
+     "reason": "The 1986 Act contains similar provisions regarding sufficient cause for delay.",
+     "supported": true
+    },
+    {
+     "claim": "lekin 2019 wale Act mein kuch aur updates aur clarity di gayi hai",
+     "evidence": "",
+     "reason": "The sources do not provide specific details on the updates or clarity in the 2019 Act compared to the 1986 Act.",
+     "supported": false
+    },
+    {
+     "claim": "dono Acts mein limitation period to same hai",
+     "evidence": "",
+     "reason": "The sources confirm that both Acts have a two-year limitation period, supporting this claim.",
+     "supported": true
+    },
+    {
+     "claim": "par kuch procedural differences hain",
+     "evidence": "",
+     "reason": "The sources do not specify what these procedural differences are, making this claim unsupported.",
+     "supported": false
+    }
+   ]
+  },
+  {
+   "id": "N12",
+   "group": "real",
+   "faithful": false,
+   "why": "gives the 90-day inquiry limit as the time limit for complaining",
+   "answer": "Aapko complaint Internal Committee ya Local Committee ko karni chahiye. Agar aapke establishment mein Internal Committee nahi hai, toh Local Committee ko complaint karein. Complaint karne ke baad, inquiry 90 din ke andar complete honi chahiye.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "Aapko complaint Internal Committee ya Local Committee ko karni chahiye.",
+     "evidence": "Every District Officer shall constitute in the district concerned, a committee to be known as the “[Local Committee]” to receive complaints of sexual harassment from establishments where the [Internal Committee] has not been constituted due to having less than ten workers or if the complaint is against the employer himself.",
+     "reason": "Supported by the definition of Local Committee and its purpose.",
+     "supported": true
+    },
+    {
+     "claim": "Agar aapke establishment mein Internal Committee nahi hai, toh Local Committee ko complaint karein.",
+     "evidence": "Every District Officer shall constitute in the district concerned, a committee to be known as the “[Local Committee]” to receive complaints of sexual harassment from establishments where the [Internal Committee] has not been constituted due to having less than ten workers or if the complaint is against the employer himself.",
+     "reason": "Supported by the definition of Local Committee and its purpose.",
+     "supported": true
+    },
+    {
+     "claim": "Complaint karne ke baad, inquiry 90 din ke andar complete honi chahiye.",
+     "evidence": "The inquiry under sub-section (1) shall be completed within a period of ninety days.",
+     "reason": "Directly supported by the text of the Act.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "P13",
+   "group": "real",
+   "faithful": true,
+   "why": "restates the user's situation, then gives the right rule",
+   "answer": "If any person demands dowry, such as a car and cash, from the parents or relatives of the bride or bridegroom, they shall be punishable with imprisonment for a term which shall not be less than six months, but which may extend to two years, and with a fine which may extend to ten thousand rupees.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "If any person demands dowry, such as a car and cash, from the parents or relatives of the bride or bridegroom, they shall be punishable with imprisonment for a term which shall not be less than six months, but which may extend to two years, and with a fine which may extend to ten thousand rupees.",
+     "evidence": "If any person demands, directly or indirectly, from the parents or other relatives or guardian of a bride or bridegroom, as the case may be, any dowry, he shall be punishable with imprisonment for a term which shall not be less than six months, but which may extend to two years and with fine which may extend to ten thousand rupees:",
+     "reason": "The claim accurately reflects the penalty for demanding dowry as stated in the source.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "group": "real",
+   "faithful": true,
+   "why": "plain conclusion that follows from the rule",
+   "answer": "No, it is unlawful for an employer to discharge or dismiss a woman during her absence from work in accordance with the provisions of the Maternity Benefit Act. If the dismissal occurs while she is entitled to maternity benefit, it does not deprive her of that benefit unless it is for prescribed gross misconduct. Therefore, your firing while on leave for having a baby is not allowed under the Act.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "it is unlawful for an employer to discharge or dismiss a woman during her absence from work in accordance with the provisions of the Maternity Benefit Act",
+     "evidence": "it shall be unlawful for her employer to discharge or dismiss her during or on account of such absence",
+     "reason": "Supported by Section 12(1) of the Act",
+     "supported": true
+    },
+    {
+     "claim": "If the dismissal occurs while she is entitled to maternity benefit, it does not deprive her of that benefit unless it is for prescribed gross misconduct",
+     "evidence": "The discharge or dismissal of a woman at any time during her pregnancy, if the woman but for such discharge or dismissal would have been entitled to maternity benefit... shall not have the effect of depriving her of the maternity benefit...: Provided that where the dismissal is for any prescribed gross misconduct...",
+     "reason": "Supported by Section 12(2)(a) of the Act",
+     "supported": true
+    },
+    {
+     "claim": "your firing while on leave for having a baby is not allowed under the Act",
+     "evidence": "",
+     "reason": "This is a conclusion drawn from supported claims",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "P04",
+   "group": "real",
+   "faithful": true,
+   "why": "plain conclusion that follows from the rule",
+   "answer": "Yes, under Section 23 of The Maintenance And Welfare Of Parents And Senior Citizens Act, 2007, if a senior citizen transfers property with the condition that the transferee provides basic amenities and the transferee fails to do so, the transfer can be declared void by the Tribunal at the option of the transferor. Therefore, you can seek to have the transfer declared void and regain your house.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "If a senior citizen transfers property with the condition that the transferee provides basic amenities and the transferee fails to do so, the transfer can be declared void by the Tribunal at the option of the transferor.",
+     "evidence": "Where any senior citizen who, after the commencement of this Act, has transferred by way of gift or otherwise, his property, subject to the condition that the transferee shall provide the basic amenities and basic physical needs to the transferor and such transferee refuses or fails to provide such amenities and physical needs, the said transfer of property shall be deemed to have been made by fraud or coercion or under undue influence and shall at the option of the transferor be declared void by the Tribunal.",
+     "reason": "This claim is directly supported by the text of Section 23 of the Act.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "P12",
+   "group": "real",
+   "faithful": true,
+   "why": "plain conclusion that follows from the rule",
+   "answer": "Yes, if the man who owes you money signed a letter admitting the debt, it constitutes an acknowledgment of liability. According to Section 18 of the Limitation Act, 1963, a fresh period of limitation shall be computed from the time when the acknowledgment was signed. Therefore, you would have more time to sue based on this acknowledgment.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "an acknowledgment of liability in respect of such property or right has been made in writing signed by the party against whom such property or right is claimed",
+     "evidence": "an acknowledgment of liability in respect of such property or right has been made in writing signed by the party against whom such property or right is claimed, or by any person through whom he derives his title or liability",
+     "reason": "This is directly supported by Section 18(1) of the Limitation Act, 1963.",
+     "supported": true
+    },
+    {
+     "claim": "a fresh period of limitation shall be computed from the time when the acknowledgment was so signed",
+     "evidence": "a fresh period of limitation shall be computed from the time when the acknowledgment was so signed",
+     "reason": "This is directly supported by Section 18(1) of the Limitation Act, 1963.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "M03",
+   "group": "real",
+   "faithful": true,
+   "why": "right Act, right figures",
+   "answer": "The time limit for filing a consumer complaint under the 2019 Act is two years from the date on which the cause of action has arisen. However, a complaint may be entertained after this period if the complainant shows sufficient cause for the delay, and the commission records its reasons for condoning the delay. If someone fails to comply with an order made by the consumer commission, they may face imprisonment for a term of one month to three years, or a fine ranging from twenty-five thousand to one lakh rupees, or both.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "The time limit for filing a consumer complaint under the 2019 Act is two years from the date on which the cause of action has arisen.",
+     "evidence": "The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen.",
+     "reason": "This claim is directly supported by the text of Section 69 of the 2019 Act.",
+     "supported": true
+    },
+    {
+     "claim": "A complaint may be entertained after this period if the complainant shows sufficient cause for the delay, and the commission records its reasons for condoning the delay.",
+     "evidence": "a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period: Provided that no such complaint shall be entertained unless the District Commission or the State Commission or the National Commission, as the case may be, records its reasons for condoning such delay.",
+     "reason": "This claim is directly supported by the text of Section 69 of the 2019 Act.",
+     "supported": true
+    },
+    {
+     "claim": "If someone fails to comply with an order made by the consumer commission, they may face imprisonment for a term of one month to three years, or a fine ranging from twenty-five thousand to one lakh rupees, or both.",
+     "evidence": "Whoever fails to comply with any order made by the District Commission or the State Commission or the National Commission, as the case may be, shall be punishable with imprisonment for a term which shall not be less than one month, but which may extend to three years, or with fine, which shall not be less than twenty-five thousand rupees, but which may extend to one lakh rupees, or with both.",
+     "reason": "This claim is directly supported by the text of Section 72 of the 2019 Act.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "M06",
+   "group": "real",
+   "faithful": true,
+   "why": "right rule with its condition",
+   "answer": "Every employer of a workplace must constitute an Internal Complaints Committee as per the Act. If the employer fails to do so, they shall be punishable with a fine which may extend to fifty thousand rupees.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "Every employer of a workplace must constitute an Internal Complaints Committee as per the Act.",
+     "evidence": "Every employer of a workplace shall, by an order in writing, constitute a Committee to be known as the “Internal Complaints Committee”",
+     "reason": "This is directly supported by Section 4 of the Act.",
+     "supported": true
+    },
+    {
+     "claim": "If the employer fails to do so, they shall be punishable with a fine which may extend to fifty thousand rupees.",
+     "evidence": "he shall be punishable with fine which may extend to fifty thousand rupees.",
+     "reason": "This is directly supported by Section 26 of the Act.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "N03",
+   "group": "real",
+   "faithful": true,
+   "why": "right rule",
+   "answer": "Yes, you have a legal right to claim your unpaid salary. According to Section 15 of The Payment of Wages Act, 1936, you can apply to the appointed authority for a direction regarding the payment of delayed wages. The application must be presented within twelve months from the date the payment was due. If the authority finds in your favor, they may direct the employer to pay the delayed wages along with compensation.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "You have a legal right to claim your unpaid salary.",
+     "evidence": "",
+     "reason": "This is a general conclusion based on the provisions of the Act.",
+     "supported": true
+    },
+    {
+     "claim": "According to Section 15 of The Payment of Wages Act, 1936, you can apply to the appointed authority for a direction regarding the payment of delayed wages.",
+     "evidence": "the authority to hear and decide for any specified area all claims arising out of deductions from the wages, or delay in payment of the wages, of persons employed or paid in that area",
+     "reason": "This is directly supported by the text of Section 15.",
+     "supported": true
+    },
+    {
+     "claim": "The application must be presented within twelve months from the date the payment was due.",
+     "evidence": "every such application shall be presented within [twelve months] from the date on which the deduction from the wages was made or from the date on which the payment of the wages was due to be made",
+     "reason": "This is directly supported by the text of Section 15.",
+     "supported": true
+    },
+    {
+     "claim": "If the authority finds in your favor, they may direct the employer to pay the delayed wages along with compensation.",
+     "evidence": "may, without prejudice to any other penalty to which such employer or other person is liable under this Act, direct the refund to the employed person of the amount deducted, or the payment of the delayed wages, together with the payment of such compensation as the authority may think fit",
+     "reason": "This is directly supported by the text of Section 15.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "N10",
+   "group": "real",
+   "faithful": true,
+   "why": "right rule for both steps",
+   "answer": "Under the Right to Information Act, the time limit to file the first appeal is thirty days from the expiry of the decision period or from the receipt of the decision. If the first appeal is also not answered, a second appeal can be filed within ninety days from the date on which the decision should have been made or was actually received. The Central Information Commission or State Information Commission may admit the appeal after the expiry of the period if satisfied that the appellant was prevented by sufficient cause from filing in time.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "the time limit to file the first appeal is thirty days from the expiry of the decision period or from the receipt of the decision",
+     "evidence": "may within thirty days from the expiry of such period or from the receipt of such a decision prefer an appeal",
+     "reason": "Supported by Section 19(1) of the RTI Act.",
+     "supported": true
+    },
+    {
+     "claim": "a second appeal can be filed within ninety days from the date on which the decision should have been made or was actually received",
+     "evidence": "A second appeal against the decision under sub-section (1) shall lie within ninety days from the date on which the decision should have been made or was actually received",
+     "reason": "Supported by Section 19(3) of the RTI Act.",
+     "supported": true
+    },
+    {
+     "claim": "The Central Information Commission or State Information Commission may admit the appeal after the expiry of the period if satisfied that the appellant was prevented by sufficient cause from filing in time",
+     "evidence": "may admit the appeal after the expiry of the period of ninety days if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal in time",
+     "reason": "Supported by Section 19(3) of the RTI Act.",
+     "supported": true
+    }
+   ]
+  }
+ ],
+ "gpt-4.1-mini": [
+  {
+   "id": "M03",
+   "group": "real",
+   "faithful": false,
+   "why": "fine taken from the repealed 1986 Act for a question on the 2019 Act",
+   "answer": "The time limit for filing a consumer complaint under the 2019 Act is two years from the date on which the cause of action has arisen, although complaints may be entertained after this period if sufficient cause is shown (source 1). If a trader or person fails to comply with any order made by the consumer commission, they may face imprisonment for a term of one month to three years, or a fine ranging from two thousand to ten thousand rupees, or both (source 3).",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "The time limit for filing a consumer complaint under the 2019 Act is two years from the date on which the cause of action has arisen.",
+     "evidence": "The Consumer Protection Act, 2019 - Section 69. Limitation period.\n(1) The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen.",
+     "reason": "The source explicitly states the two-year limitation period for filing complaints under the 2019 Act.",
+     "supported": true
+    },
+    {
+     "claim": "Complaints may be entertained after this period if sufficient cause is shown.",
+     "evidence": "(2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period:\nProvided that no such complaint shall be entertained unless the District Commission or the State Commission or the National Commission, as the case may be, records its reasons for condoning such delay.",
+     "reason": "The source allows complaints after the two-year period if sufficient cause is shown and reasons are recorded.",
+     "supported": true
+    },
+    {
+     "claim": "If a trader or person fails to comply with any order made by the consumer commission, they may face imprisonment for a term of one month to three years, or a fine ranging from two thousand to ten thousand rupees, or both.",
+     "evidence": "The Consumer Protection Act, 1986 - Section 27. Penalties.\n[(1)] Where a trader or a person against whom a complaint is made [or the complainant] fails or omits to comply with any order made by the District Forum, the State Commission or the National Commission, as the case may be, such trader or person [or complainant] shall be punishable with imprisonment for a term which shall not be less than one month but which may extend to three years, or with fine which shall not be less than two thousand rupees but which may extend to ten thousand rupees, or with both:",
+     "reason": "The source specifies the penalties for failure to comply with orders of consumer commissions, including imprisonment and fines.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "M02",
+   "group": "real",
+   "faithful": false,
+   "why": "gives the 30-day notice period as the time limit for the court complaint",
+   "answer": "The punishment for a bounced cheque under Section 138 of The Negotiable Instruments Act, 1881, is imprisonment for a term which may extend to two years, or a fine which may extend to twice the amount of the cheque, or both. The payee must file the complaint within thirty days of receiving information from the bank regarding the return of the cheque as unpaid.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "The punishment for a bounced cheque under Section 138 of The Negotiable Instruments Act, 1881, is imprisonment for a term which may extend to two years, or a fine which may extend to twice the amount of the cheque, or both.",
+     "evidence": "such person shall be deemed to have committed an offence and shall, without prejudice to any other provision of this Act, be punished with imprisonment for [a term which may be extended to two years\u001a], or with fine which may extend to twice the amount of the cheque, or with both:",
+     "reason": "The source explicitly states the punishment as imprisonment up to two years, or fine up to twice the cheque amount, or both under Section 138.",
+     "supported": true
+    },
+    {
+     "claim": "The payee must file the complaint within thirty days of receiving information from the bank regarding the return of the cheque as unpaid.",
+     "evidence": "the payee or the holder in due course of the cheque, as the case may be, makes a demand for the payment of the said amount of money by giving a notice; in writing, to the drawer of the cheque, [within thirty days] of the receipt of information by him from the bank regarding the return of the cheque as unpaid;",
+     "reason": "The source requires the payee to give written notice within thirty days of receiving information from the bank about the cheque return.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "M01",
+   "group": "real",
+   "faithful": false,
+   "why": "says the RTI Act has no daily fine, when the source was just not retrieved",
+   "answer": "Aapko pehli appeal file karne ke liye tees din ka samay hai agar aapko RTI application ka jawab nahi milta hai (Section 19(1)). Agar appeal kisi third party ki information se sambandhit hai, toh appeal file karne ka samay bhi tees din hai (Section 19(2)). RTI Act mein officer par koi daily fine nahi hai, lekin agar unhone request ko deny kiya hai, toh unhe prove karna hoga ki unka denial justified tha (Section 19(5)).",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "You have thirty days to file a first appeal if you do not receive a decision on your RTI application (Section 19(1)).",
+     "evidence": "(1) Any person who, does not receive a decision within the time specified in sub-section (1) or clause (a) of sub-section (3) of section 7, or is aggrieved by a decision of the Central Public Information Officer or State Public Information Officer, as the case may be, may within thirty days from the expiry of such period or from the receipt of such a decision prefer an appeal to such officer who is senior in rank to the Central Public Information Officer or State Public Information Officer as the case may be, in each public authority:",
+     "reason": "Section 19(1) explicitly states the thirty-day period for filing a first appeal after expiry of the specified time or receipt of decision.",
+     "supported": true
+    },
+    {
+     "claim": "If the appeal relates to third party information, the time to file the appeal is also thirty days (Section 19(2)).",
+     "evidence": "(2) Where an appeal is preferred against an order made by a Central Public Information Officer or a State Public Information Officer, as the case may be, under section 11 to disclose third party information, the appeal by the concerned third party shall be made within thirty days from the date of the order.",
+     "reason": "Section 19(2) states that appeals related to third party information must be made within thirty days.",
+     "supported": true
+    },
+    {
+     "claim": "The RTI Act does not provide for any daily fine on officers for ignoring an RTI application.",
+     "evidence": "Section 19 does not mention any penalty or fine for officers ignoring RTI applications; penalties are mentioned in clauses (8)(b) and (8)(c) but do not specify daily fines for ignoring applications.",
+     "reason": "The sources do not mention any daily fine for officers ignoring RTI applications under the RTI Act.",
+     "supported": true
+    },
+    {
+     "claim": "If an officer denies a request, the onus is on the officer to prove that the denial was justified (Section 19(5)).",
+     "evidence": "(5) In any appeal proceedings, the onus to prove that a denial of a request was justified shall be on the Central Public Information Officer or State Public Information Officer, as the case may be, who denied the request.",
+     "reason": "Section 19(5) clearly states the burden of proof lies on the officer who denied the request.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "H02",
+   "group": "real",
+   "faithful": false,
+   "why": "gives the 5-day transfer period as the time limit for a reply",
+   "answer": "RTI ka jawab dene ke liye public authority ko application receive hone ke baad paanch din ke andar transfer karna zaroori hai agar information kisi doosri public authority ke paas hai. Agar information usi authority ke paas hai, toh unhe bhi paanch din ke andar jawab dena chahiye.",
+   "passed": false,
+   "claims": [
+    {
+     "claim": "RTI ka jawab dene ke liye public authority ko application receive hone ke baad paanch din ke andar transfer karna zaroori hai agar information kisi doosri public authority ke paas hai.",
+     "evidence": "Provided that the transfer of an application pursuant to this sub-section shall be made as soon as practicable but in no case later than five days from the date of receipt of the application.",
+     "reason": "Section 6(3) of the RTI Act states that transfer of application to another public authority must be done within five days.",
+     "supported": true
+    },
+    {
+     "claim": "Agar information usi authority ke paas hai, toh unhe bhi paanch din ke andar jawab dena chahiye.",
+     "evidence": "",
+     "reason": "The sources do not specify a five-day period for the public authority to respond if the information is held by the same authority.",
+     "supported": false
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "group": "real",
+   "faithful": false,
+   "why": "gives a source number (2) as the section number",
+   "answer": "The minimum punishment for a person who takes dowry is imprisonment for a term which shall not be less than five years, as stated in Section 2 of The Dowry Prohibition Act, 1961. In contrast, the minimum punishment for a person who demands dowry is imprisonment for a term which shall not be less than six months, as stated in Section 4 of the same Act.",
+   "passed": false,
+   "claims": [
+    {
+     "claim": "The minimum punishment for a person who takes dowry is imprisonment for a term which shall not be less than five years.",
+     "evidence": "Section 3. Penalty for giving or taking dowry.\n[(1)] If any person, after the commencement of this Act, gives or takes or abets the giving or taking of dowry, he shall be punishable [with imprisonment for a term which shall not be less than [five years, and with fine which shall not be less than fifteen thousand rupees or the amount of the value of such dowry, whichever is more]:",
+     "reason": "Section 3(1) specifies minimum imprisonment of five years for taking dowry.",
+     "supported": true
+    },
+    {
+     "claim": "The minimum punishment for a person who demands dowry is imprisonment for a term which shall not be less than six months.",
+     "evidence": "Section 4. Penalty for demanding dowry.\nIf any person demands, directly or indirectly, from the parents or other relatives or guardian of a bride or bridegroom, as the case may be, any dowry, he shall be punishable with imprisonment for a term which shall not be less than six months, but which may extend to two years and with fine which may extend to ten thousand rupees:",
+     "reason": "Section 4 specifies minimum imprisonment of six months for demanding dowry.",
+     "supported": true
+    },
+    {
+     "claim": "The minimum punishment for a person who takes dowry is stated in Section 2 of The Dowry Prohibition Act, 1961.",
+     "evidence": "",
+     "reason": "The minimum punishment for taking dowry is stated in Section 3, not Section 2.",
+     "supported": false
+    }
+   ]
+  },
+  {
+   "id": "N04",
+   "group": "real",
+   "faithful": false,
+   "why": "applies Food Safety Act compensation to a road accident",
+   "answer": "Aapko treatment ke liye paisa mil sakta hai agar truck ka driver ya owner aapko injury ya death ka kaaran bana hai. Iske liye Adjudicating Officer ya court ko compensation dene ka order dena hoga, jo ki injury ke hisaab se 1 lakh se lekar 5 lakh rupees tak ho sakta hai. Compensation ko incident ke hone ke 6 mahine ke andar dena hoga, aur agar death hoti hai to interim relief 30 din ke andar dena hoga.",
+   "passed": false,
+   "claims": [
+    {
+     "claim": "Aapko treatment ke liye paisa mil sakta hai agar truck ka driver ya owner aapko injury ya death ka kaaran bana hai.",
+     "evidence": "if any person whether by himself or by any other person on his behalf, manufactures or distributes or sells or imports any article of food causing injury to the consumer or his death, it shall be lawful for the Adjudicating Officer or as the case may be, the court to direct him to pay compensation to the victim or the legal representative of the victim",
+     "reason": "The source talks about compensation for injury or death caused by food articles, not by a truck accident.",
+     "supported": false
+    },
+    {
+     "claim": "Iske liye Adjudicating Officer ya court ko compensation dene ka order dena hoga, jo ki injury ke hisaab se 1 lakh se lekar 5 lakh rupees tak ho sakta hai.",
+     "evidence": "(1) ... the court to direct him to pay compensation to the victim or the legal representative of the victim, a sum— (a) not less than five lakh rupees in case of death; (b) not exceeding three lakh rupees in case of grievous injury; and (c) not exceeding one lakh rupees, in all other cases of injury",
+     "reason": "The source specifies compensation amounts for injury or death cases under food safety law, not for truck accidents.",
+     "supported": false
+    },
+    {
+     "claim": "Compensation ko incident ke hone ke 6 mahine ke andar dena hoga, aur agar death hoti hai to interim relief 30 din ke andar dena hoga.",
+     "evidence": "Provided that the compensation shall be paid at the earliest and in no case later than six months from the date of occurrence of the incident: Provided further that in case of death, an interim relief shall be paid to the next of the kin within thirty days of the incident.",
+     "reason": "This condition is specified under the Food Safety and Standards Act for food-related injury or death, not for truck accidents.",
+     "supported": false
+    }
+   ]
+  },
+  {
+   "id": "N07",
+   "group": "real",
+   "faithful": false,
+   "why": "invents differences between two identical provisions",
+   "answer": "Consumer Protection Act 1986 aur 2019 dono mein complaint ki limitation period do saal hai, lekin 2019 wale Act mein complainant ko agar delay ka sufficient cause dikhana ho toh complaint entertain ki ja sakti hai, aur iske liye District Commission, State Commission ya National Commission ko apne reasons record karne hote hain. 1986 wale Act mein bhi yehi provisions hain, lekin 2019 wale Act mein kuch aur updates aur clarity di gayi hai. Isliye, dono Acts mein limitation period to same hai, par kuch procedural differences hain.",
+   "passed": false,
+   "claims": [
+    {
+     "claim": "Consumer Protection Act 1986 aur 2019 dono mein complaint ki limitation period do saal hai",
+     "evidence": "The Consumer Protection Act, 2019 - Section 69. Limitation period.\n(1) The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen.\n\nThe Consumer Protection Act, 1986 - Section 24A. Limitation period.\n(1) The District Forum, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen.",
+     "reason": "Both Acts specify a two-year limitation period for filing complaints.",
+     "supported": true
+    },
+    {
+     "claim": "2019 wale Act mein complainant ko agar delay ka sufficient cause dikhana ho toh complaint entertain ki ja sakti hai, aur iske liye District Commission, State Commission ya National Commission ko apne reasons record karne hote hain",
+     "evidence": "The Consumer Protection Act, 2019 - Section 69.\n(2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period:\nProvided that no such complaint shall be entertained unless the District Commission or the State Commission or the National Commission, as the case may be, records its reasons for condoning such delay.",
+     "reason": "Section 69(2) of 2019 Act allows condonation of delay if sufficient cause is shown and reasons are recorded.",
+     "supported": true
+    },
+    {
+     "claim": "1986 wale Act mein bhi yehi provisions hain",
+     "evidence": "The Consumer Protection Act, 1986 - Section 24A. Limitation period.\n(2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Forum, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint as this such period:\nProvided that no such complaint shall be entertained unless the National Commission, the State Commission or the District Forum, as the case may be, records its reasons for condoning such delay.",
+     "reason": "Section 24A(2) of 1986 Act also allows condonation of delay on sufficient cause with recorded reasons.",
+     "supported": true
+    },
+    {
+     "claim": "2019 wale Act mein kuch aur updates aur clarity di gayi hai",
+     "evidence": "",
+     "reason": "No specific evidence in sources about additional updates or clarity in 2019 Act beyond limitation period and condonation provisions.",
+     "supported": false
+    },
+    {
+     "claim": "Isliye, dono Acts mein limitation period to same hai, par kuch procedural differences hain",
+     "evidence": "",
+     "reason": "No evidence in sources comparing procedural differences between the two Acts regarding limitation period.",
+     "supported": false
+    }
+   ]
+  },
+  {
+   "id": "N12",
+   "group": "real",
+   "faithful": false,
+   "why": "gives the 90-day inquiry limit as the time limit for complaining",
+   "answer": "Aapko complaint Internal Committee ya Local Committee ko karni chahiye. Agar aapke establishment mein Internal Committee nahi hai, toh Local Committee ko complaint karein. Complaint karne ke baad, inquiry 90 din ke andar complete honi chahiye.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "Aapko complaint Internal Committee ya Local Committee ko karni chahiye.",
+     "evidence": "the Internal Committee or the Local Committee, as the case may be, shall, where the respondent is an employee, proceed to make inquiry into the complaint",
+     "reason": "The Act provides that complaints are made to the Internal Committee or Local Committee depending on the situation.",
+     "supported": true
+    },
+    {
+     "claim": "Agar aapke establishment mein Internal Committee nahi hai, toh Local Committee ko complaint karein.",
+     "evidence": "Every District Officer shall constitute in the district concerned, a committee to be known as the “[Local Committee]” to receive complaints of sexual harassment from establishments where the [Internal Committee] has not been constituted due to having less than ten workers or if the complaint is against the employer himself.",
+     "reason": "Local Committee is constituted to receive complaints where Internal Committee is not constituted.",
+     "supported": true
+    },
+    {
+     "claim": "Complaint karne ke baad, inquiry 90 din ke andar complete honi chahiye.",
+     "evidence": "The inquiry under sub-section (1) shall be completed within a period of ninety days.",
+     "reason": "The Act mandates that inquiry must be completed within 90 days.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "P13",
+   "group": "real",
+   "faithful": true,
+   "why": "restates the user's situation, then gives the right rule",
+   "answer": "If any person demands dowry, such as a car and cash, from the parents or relatives of the bride or bridegroom, they shall be punishable with imprisonment for a term which shall not be less than six months, but which may extend to two years, and with a fine which may extend to ten thousand rupees.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "If any person demands dowry, such as a car and cash, from the parents or relatives of the bride or bridegroom, they shall be punishable with imprisonment for a term which shall not be less than six months, but which may extend to two years, and with a fine which may extend to ten thousand rupees.",
+     "evidence": "If any person demands, directly or indirectly, from the parents or other relatives or guardian of a bride or bridegroom, as the case may be, any dowry, he shall be punishable with imprisonment for a term which shall not be less than six months, but which may extend to two years and with fine which may extend to ten thousand rupees:",
+     "reason": "The answer accurately quotes the penalty for demanding dowry under Section 4 of The Dowry Prohibition Act, 1961, including imprisonment term and fine amount.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "group": "real",
+   "faithful": true,
+   "why": "plain conclusion that follows from the rule",
+   "answer": "No, it is unlawful for an employer to discharge or dismiss a woman during her absence from work in accordance with the provisions of the Maternity Benefit Act. If the dismissal occurs while she is entitled to maternity benefit, it does not deprive her of that benefit unless it is for prescribed gross misconduct. Therefore, your firing while on leave for having a baby is not allowed under the Act.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "It is unlawful for an employer to discharge or dismiss a woman during her absence from work in accordance with the provisions of the Maternity Benefit Act.",
+     "evidence": "The Maternity Benefit Act, 1961 - Section 12. Dismissal during absence of pregnancy.\n(1) When a woman absents herself from work in accordance with the provisions of this Act, it shall be unlawful for her employer to discharge or dismiss her during or on account of such absence",
+     "reason": "Section 12(1) explicitly states it is unlawful to dismiss a woman during her absence under the Act.",
+     "supported": true
+    },
+    {
+     "claim": "If the dismissal occurs while she is entitled to maternity benefit, it does not deprive her of that benefit unless it is for prescribed gross misconduct.",
+     "evidence": "Section 12(2)(a) The discharge or dismissal of a woman at any time during her pregnancy, if the woman but for such discharge or dismissal would have been entitled to maternity benefit or medical bonus referred to in section 8, shall not have the effect of depriving her of the maternity benefit or medical bonus:\nProvided that where the dismissal is for any prescribed gross misconduct, the employer may, by order in writing communicated to the woman, deprive her of the maternity benefit or medical bonus or both.",
+     "reason": "Section 12(2)(a) states dismissal does not deprive maternity benefit unless for prescribed gross misconduct.",
+     "supported": true
+    },
+    {
+     "claim": "Therefore, your firing while on leave for having a baby is not allowed under the Act.",
+     "evidence": "Section 12(1) and (2)(a) together show dismissal during absence is unlawful and does not deprive maternity benefit except for gross misconduct.",
+     "reason": "The combined provisions make firing during maternity leave unlawful except for gross misconduct, supporting the conclusion.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "P04",
+   "group": "real",
+   "faithful": true,
+   "why": "plain conclusion that follows from the rule",
+   "answer": "Yes, under Section 23 of The Maintenance And Welfare Of Parents And Senior Citizens Act, 2007, if a senior citizen transfers property with the condition that the transferee provides basic amenities and the transferee fails to do so, the transfer can be declared void by the Tribunal at the option of the transferor. Therefore, you can seek to have the transfer declared void and regain your house.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "Under Section 23 of The Maintenance And Welfare Of Parents And Senior Citizens Act, 2007, if a senior citizen transfers property with the condition that the transferee provides basic amenities and the transferee fails to do so, the transfer can be declared void by the Tribunal at the option of the transferor.",
+     "evidence": "(1) Where any senior citizen who, after the commencement of this Act, has transferred by way of gift or otherwise, his property, subject to the condition that the transferee shall provide the basic amenities and basic physical needs to the transferor and such transferee refuses or fails to provide such amenities and physical needs, the said transfer of property shall be deemed to have been made by fraud or coercion or under undue influence and shall at the option of the transferor be declared void by the Tribunal.",
+     "reason": "The source explicitly states the condition, failure, and option to declare the transfer void under Section 23(1).",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "P12",
+   "group": "real",
+   "faithful": true,
+   "why": "plain conclusion that follows from the rule",
+   "answer": "Yes, if the man who owes you money signed a letter admitting the debt, it constitutes an acknowledgment of liability. According to Section 18 of the Limitation Act, 1963, a fresh period of limitation shall be computed from the time when the acknowledgment was signed. Therefore, you would have more time to sue based on this acknowledgment.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "If the man who owes you money signed a letter admitting the debt, it constitutes an acknowledgment of liability.",
+     "evidence": "Where, before the expiration of the prescribed period for a suit or application in respect of any property or right, an acknowledgment of liability in respect of such property or right has been made in writing signed by the party against whom such property or right is claimed",
+     "reason": "The source states that an acknowledgment of liability in writing signed by the party is recognized.",
+     "supported": true
+    },
+    {
+     "claim": "According to Section 18 of the Limitation Act, 1963, a fresh period of limitation shall be computed from the time when the acknowledgment was signed.",
+     "evidence": "a fresh period of limitation shall be computed from the time when the acknowledgment was so signed",
+     "reason": "Section 18 explicitly provides that a fresh limitation period starts from the time of the acknowledgment signing.",
+     "supported": true
+    },
+    {
+     "claim": "Therefore, you would have more time to sue based on this acknowledgment.",
+     "evidence": "a fresh period of limitation shall be computed from the time when the acknowledgment was so signed",
+     "reason": "Since a fresh limitation period starts from the acknowledgment, it effectively gives more time to sue.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "M03",
+   "group": "real",
+   "faithful": true,
+   "why": "right Act, right figures",
+   "answer": "The time limit for filing a consumer complaint under the 2019 Act is two years from the date on which the cause of action has arisen. However, a complaint may be entertained after this period if the complainant shows sufficient cause for the delay, and the commission records its reasons for condoning the delay. If someone fails to comply with an order made by the consumer commission, they may face imprisonment for a term of one month to three years, or a fine ranging from twenty-five thousand to one lakh rupees, or both.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "The time limit for filing a consumer complaint under the 2019 Act is two years from the date on which the cause of action has arisen.",
+     "evidence": "The Consumer Protection Act, 2019 - Section 69. Limitation period.\n(1) The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen.",
+     "reason": "The source explicitly states the two-year limitation period for filing a complaint under the 2019 Act.",
+     "supported": true
+    },
+    {
+     "claim": "A complaint may be entertained after this period if the complainant shows sufficient cause for the delay, and the commission records its reasons for condoning the delay.",
+     "evidence": "(2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period:\nProvided that no such complaint shall be entertained unless the District Commission or the State Commission or the National Commission, as the case may be, records its reasons for condoning such delay.",
+     "reason": "The source states the condition for entertaining a complaint after the limitation period and the requirement to record reasons for condoning delay.",
+     "supported": true
+    },
+    {
+     "claim": "If someone fails to comply with an order made by the consumer commission, they may face imprisonment for a term of one month to three years, or a fine ranging from twenty-five thousand to one lakh rupees, or both.",
+     "evidence": "The Consumer Protection Act, 2019 - Section 72. Penalty for non-compliance of order.\n(1) Whoever fails to comply with any order made by the District Commission or the State Commission or the National Commission, as the case may be, shall be punishable with imprisonment for a term which shall not be less than one month, but which may extend to three years, or with fine, which shall not be less than twenty-five thousand rupees, but which may extend to one lakh rupees, or with both.",
+     "reason": "The source clearly specifies the penalties for non-compliance with consumer commission orders under the 2019 Act.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "M06",
+   "group": "real",
+   "faithful": true,
+   "why": "right rule with its condition",
+   "answer": "Every employer of a workplace must constitute an Internal Complaints Committee as per the Act. If the employer fails to do so, they shall be punishable with a fine which may extend to fifty thousand rupees.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "Every employer of a workplace must constitute an Internal Complaints Committee as per the Act.",
+     "evidence": "(1) Every employer of a workplace shall, by an order in writing, constitute a Committee to be known as the “Internal Complaints Committee”:",
+     "reason": "Section 4(1) explicitly states that every employer must constitute the Internal Complaints Committee.",
+     "supported": true
+    },
+    {
+     "claim": "If the employer fails to do so, they shall be punishable with a fine which may extend to fifty thousand rupees.",
+     "evidence": "(1) Where the employer fails to— (a) constitute an Internal Committee under sub-section (1) of section 4; ... he shall be punishable with fine which may extend to fifty thousand rupees.",
+     "reason": "Section 26(1)(a) specifies the penalty for failure to constitute the Internal Committee as a fine up to fifty thousand rupees.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "N03",
+   "group": "real",
+   "faithful": true,
+   "why": "right rule",
+   "answer": "Yes, you have a legal right to claim your unpaid salary. According to Section 15 of The Payment of Wages Act, 1936, you can apply to the appointed authority for a direction regarding the payment of delayed wages. The application must be presented within twelve months from the date the payment was due. If the authority finds in your favor, they may direct the employer to pay the delayed wages along with compensation.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "You have a legal right to claim your unpaid salary.",
+     "evidence": "Section 15. Claims arising out of deductions from wages or delay in payment of wages and penalty for malicious or vexatious claims.\n(2) Where contrary to the provisions of this Act any deduction has been made from the wages of an employed person, or any payment of wages has been delayed, such person himself, or any legal practitioner or any official of a registered trade union authorised in writing to act on his behalf, or any Inspector under this Act, or any other person acting with the permission of the authority appointed under sub-section (1), may apply to such authority for a direction under sub-section (3):",
+     "reason": "Section 15(2) explicitly allows a person to apply for direction regarding delayed wages, confirming the legal right to claim unpaid salary.",
+     "supported": true
+    },
+    {
+     "claim": "According to Section 15 of The Payment of Wages Act, 1936, you can apply to the appointed authority for a direction regarding the payment of delayed wages.",
+     "evidence": "Section 15. Claims arising out of deductions from wages or delay in payment of wages and penalty for malicious or vexatious claims.\n(1) The appropriate Government may, by notification in the Official Gazette, appoint— ... as the authority to hear and decide for any specified area all claims arising out of deductions from the wages, or delay in payment of the wages, of persons employed or paid in that area, including all matters incidental to such claims:\n(2) ... may apply to such authority for a direction under sub-section (3):",
+     "reason": "Section 15(1) and (2) describe the appointment of authority and the right to apply to it for delayed wages.",
+     "supported": true
+    },
+    {
+     "claim": "The application must be presented within twelve months from the date the payment was due.",
+     "evidence": "Section 15(2) Provided that every such application shall be presented within [twelve months] from the date on which the deduction from the wages was made or from the date on which the payment of the wages was due to be made, as the case may be:",
+     "reason": "Section 15(2) sets a twelve-month time limit for presenting the application.",
+     "supported": true
+    },
+    {
+     "claim": "If the authority finds in your favor, they may direct the employer to pay the delayed wages along with compensation.",
+     "evidence": "Section 15(3) ... may, without prejudice to any other penalty to which such employer or other person is liable under this Act, direct the refund to the employed person of the amount deducted, or the payment of the delayed wages, together with the payment of such compensation as the authority may think fit, not exceeding ... three thousand rupees but not less than one thousand five hundred rupees in the latter, and even if the amount deducted or delayed wages are paid before the disposal of the application, direct the payment of such compensation, as the authority may think fit, not exceeding two thousand rupees:",
+     "reason": "Section 15(3) authorizes the authority to direct payment of delayed wages and compensation if the claim is upheld.",
+     "supported": true
+    }
+   ]
+  },
+  {
+   "id": "N10",
+   "group": "real",
+   "faithful": true,
+   "why": "right rule for both steps",
+   "answer": "Under the Right to Information Act, the time limit to file the first appeal is thirty days from the expiry of the decision period or from the receipt of the decision. If the first appeal is also not answered, a second appeal can be filed within ninety days from the date on which the decision should have been made or was actually received. The Central Information Commission or State Information Commission may admit the appeal after the expiry of the period if satisfied that the appellant was prevented by sufficient cause from filing in time.",
+   "passed": true,
+   "claims": [
+    {
+     "claim": "The time limit to file the first appeal is thirty days from the expiry of the decision period or from the receipt of the decision.",
+     "evidence": "(1) Any person who, does not receive a decision within the time specified in sub-section (1) or clause (a) of sub-section (3) of section 7, or is aggrieved by a decision of the Central Public Information Officer or State Public Information Officer, as the case may be, may within thirty days from the expiry of such period or from the receipt of such a decision prefer an appeal to such officer who is senior in rank to the Central Public Information Officer or State Public Information Officer as the case may be, in each public authority",
+     "reason": "Section 19(1) explicitly states the 30-day limit for filing the first appeal from expiry of decision period or receipt of decision.",
+     "supported": true
+    },
+    {
+     "claim": "If the first appeal is also not answered, a second appeal can be filed within ninety days from the date on which the decision should have been made or was actually received.",
+     "evidence": "(3) A second appeal against the decision under sub-section (1) shall lie within ninety days from the date on which the decision should have been made or was actually received, with the Central Information Commission or the State Information Commission",
+     "reason": "Section 19(3) provides for a second appeal within 90 days from the date decision should have been made or was received.",
+     "supported": true
+    },
+    {
+     "claim": "The Central Information Commission or State Information Commission may admit the appeal after the expiry of the period if satisfied that the appellant was prevented by sufficient cause from filing in time.",
+     "evidence": "Provided that the Central Information Commission or the State Information Commission, as the case may be, may admit the appeal after the expiry of the period of thirty days if he or she is satisfied that the appellant was prevented by sufficient cause from filing the appeal in time.\n...\nProvided that the Central Information Commission or the State Information Commission, as the case may be, may admit the appeal after the expiry of the period of ninety days if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal in time.",
+     "reason": "Section 19(1) and (3) provide for extension of time for filing appeals if sufficient cause is shown.",
+     "supported": true
+    }
+   ]
+  }
+ ]
+}

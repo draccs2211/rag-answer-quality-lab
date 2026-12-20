@@ -1,6 +1,6 @@
-## Answers: section + dense + rewrite, heldout questions
+## Answers: version 1, section + dense + rewrite, top 5, heldout questions
 
-Answers by gpt-4o-mini, judged by gpt-4o-mini, top 5 whole sections.
+Answers by gpt-4o-mini. Faithfulness judged by gpt-4o-mini (version 1 prompt), correctness by gpt-4.1-mini.
 
 | Metric | Result |
 |---|---|
@@ -18,5 +18,4 @@ Answers by gpt-4o-mini, judged by gpt-4o-mini, top 5 whole sections.
 | answered but should refuse | 1 | 0 | 0 | 0 | 0 | 0 | N04 |
 | correct | 0 | 2 | 1 | 0 | 2 | 1 |  |
 | correct refusal | 3 | 0 | 0 | 0 | 0 | 0 |  |
-| incorrect, all evidence retrieved | 0 | 0 | 0 | 1 | 0 | 0 | N07 |
-| partial, all evidence retrieved | 0 | 0 | 1 | 1 | 0 | 0 | N06, N08 |
+| partial, all evidence retrieved | 0 | 0 | 1 | 2 | 0 | 0 | N06, N07, N08 |

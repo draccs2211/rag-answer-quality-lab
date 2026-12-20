@@ -1,61 +1,55 @@
 # What failed, and why
 
-The system answers questions over 26 Indian Acts. I measured it, read the failures, fixed three causes and
-measured again. The best setup rose from **73% to 82%** correct on the questions I developed it with. On
-**fresh questions it got 67%** (6 of 9). That lower number is the one to believe, although 9 is a small sample.
+The system answers questions over 26 Indian Acts. I built it, measured it, read the failures, and built a
+second version around them.
 
-| Correct answers | Before fixes | After fixes | Fresh questions |
+| | Version 1 | Version 1 + rewriting | Version 2 |
 |---|---|---|---|
-| Without rewriting | 28/44 (64%) | 27/44 (61%) | 3/9 (33%) |
-| With rewriting | 32/44 (73%) | 36/44 (82%) | **6/9 (67%)** |
+| Correct, 44 development questions | 28 (64%) | 36 (82%) | **41 (93%)** |
+| Correct, 9 later questions | 2 (22%) | 6 (67%) | **8 (89%)** |
+| Refused, 12 questions the Acts cannot answer | 12 | 11 | 11 |
 
-"Rewriting" turns the question into legal English before searching. The fresh questions were committed to Git
-before the system was run on them.
+The same judge marked all three columns. **The last column is optimistic.** The later questions were new to
+version 1, but I designed version 2 after reading its failures on them. Version 1's 67% is the only score here
+on questions the system had never met.
 
-**The main lesson: faithfulness is not correctness.** On the development questions at least 90% of answers
-were fully supported by their sources, yet many were wrong or incomplete, because the source itself was
-the wrong one.
+**The main lesson: faithfulness is not correctness.** Most of version 1's answers matched their sources, yet
+many were wrong, because the source itself was the wrong one.
 
-## What I fixed
+## What failed in version 1, and the fix
 
-1. **A cut section lost its legal condition (M06).** Cancelling a business licence applies only to an
-   employer convicted before. Chunking cut the text just after that, so the model gave cancellation as the
-   normal penalty. *Fix:* search small chunks, but give the model whole sections.
-2. **Regional law passed as national law (D09).** The dataset mixes state amendments into the section text,
-   so the model gave a Jammu and Kashmir deadline as the national one. *Fix:* split them out (20 sections).
-3. **Over half the answers to English questions came back in Hindi.** *Fix:* code now chooses the script. This only
-   half worked: about a fifth of them now come back in Hinglish.
+1. **Law from the wrong Act, the most dangerous failure (N04).** Asked about a truck accident, which no Act here
+   covers, it promised 1 to 5 lakh rupees, taken from the Food Safety Act. *Fix:* the model must first check
+   each source against the user's situation, and a second model can stop the answer.
+2. **Everyday language, Hindi and two-part questions.** People say "my son"; the Act says "transferee".
+   *Fix:* a planner writes one search per legal rule, in legal English, inside the likely Act. The exact
+   evidence is now in the top five for 43 of 44 questions, up from 32.
+3. **Cut-off and mixed-up text.** Chunking separated a penalty from its condition (M06), and a Jammu and Kashmir
+   deadline passed as national law (D09). *Fix:* the model reads whole sections, and state amendments are
+   split out.
+4. **English questions answered in Hindi.** *Fix:* code checks the script, and the planner names the language.
 
 ## What still fails
 
-- **Law from the wrong Act, the most dangerous failure (N04).** Asked about a truck accident, which no Act
-  here covers, the system promised 1 to 5 lakh rupees. That comes from the Food Safety Act. It happened only
-  with rewriting, which made the question sound like a section on compensation. Without it, the system refused.
-- **Everyday language.** People say "my son"; the Act says "transferee". Adding keyword search made this
-  worse, not better (hit@5 of 68% against 77%).
-- **Hindi and Hinglish need rewriting.** Without it, 0 of 4 development questions were right; with it, 3 of 4.
-- **Comparing two Acts (N07, N08).** Both sections were found, but the model invented a difference between
-  two identical time limits, and missed the real differences between two divorce laws.
+- **Wrong details (D04, D08).** One answer starts a ten-year period on the wrong day. The other applies a
+  five-year minimum to death and disablement, which the Act exempts. The judge passed both.
+- **Comparing two Acts (N08).** Both divorce laws were found, but the real differences were mostly missed.
+- **One question is still not found (P08):** can a 16-year-old sign a contract?
+- **A fix that I removed.** I let the second model correct drafts. It repaired one answer, then wrongly wrote
+  that desertion had been deleted from a divorce law. Now it can only stop an answer.
 
-## Failures in the measurement
+## The measurement failed too
 
-- **A perfect judge check proved little.** The judge scored 30 out of 30 on planted errors, then passed real
-  ones. It accepted the food-law answer above as fully supported. It also marked N12 correct, although the answer
-  gave the 90-day limit for the inquiry instead of the three months allowed for complaining. By my reading
-  the fresh scores are nearer 2/9 and 5/9.
-- **Correctness punishes short answers.** "Thirty days." got only "partial" because my reference also
-  mentions extensions.
-- **Hit-rate was too generous.** It counted the right section even when the retrieved part lacked the
-  answer, so I added a stricter check for the exact supporting quote.
+- **A perfect judge check proved little.** The first judge scored 30 out of 30 on planted errors. On 8 real
+  wrong answers, the same model caught 3, and a stronger one caught 4. So version 2's 100% faithfulness
+  score is not believable, and every answer was also read by hand. That reading gives 40 of 44, not 41.
+- **Hit-rate was too generous.** It counted the right section even when the retrieved part lacked the answer,
+  so I added a check for the exact supporting quote.
 - **A parser bug hid 244 sections** without any error. A check for gaps in section numbers found it.
 
 ## How far to trust this
 
-- Only 13 fresh questions: 9 answerable and 4 not. Five of the 9 use sections already covered in development.
-- The same model, gpt-4o-mini, writes and judges the answers.
-- An AI assistant wrote the reference answers and did the error review. No lawyer has checked them.
+The question sets are small, and version 2 has not yet been tested on unseen questions. An AI assistant wrote
+the reference answers and did the hand reading. No lawyer has checked them.
 
-## Next
-
-Check that the retrieved Act actually covers the situation before answering, use a different model as
-judge, and collect a larger set of fresh questions.
+**Next:** a larger set of unseen questions, a judge that catches real errors, and a lawyer's review.

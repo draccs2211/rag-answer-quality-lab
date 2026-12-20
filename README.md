@@ -10,25 +10,50 @@ struck down in part, or replaced.
 
 What failed and why, in one page: **[WRITEUP.md](WRITEUP.md)**
 
-### Fresh questions
+### Answer quality
 
-13 questions added after the fixes, and committed before the system was run on them: 9 answerable, 4 not.
-Scores are lower than on the development questions below, and are the fairer estimate.
+Version 1 searches once and answers. Version 2 plans its searches, checks that the law applies, and can be
+stopped by a second model. `gpt-4o-mini` writes the answers in all three setups.
 
-| Metric | Baseline | With rewriting |
-|---|---|---|
-| Exact evidence in the top 5 sections | 7/9 (78%) | 8/9 (89%) |
-| Correct against the reference | 3/9 (33%) | 6/9 (67%) |
-| Faithfulness: claims supported by the sources | 18/19 (95%) | 33/38 (87%) |
-| Faithfulness: answers with every claim supported | 6/7 (86%) | 6/10 (60%) |
-| Unanswerable questions correctly refused | 4/4 | 3/4 |
+| Metric | Version 1 | Version 1 + rewriting | Version 2 |
+|---|---|---|---|
+| **Development set:** correct against the reference | 28/44 (64%) | 36/44 (82%) | **41/44 (93%)** |
+| Faithfulness: claims supported by the sources* | 67/70 (96%) | 71/75 (95%) | 85/85 (100%) |
+| Faithfulness: answers with every claim supported* | 33/36 (92%) | 37/41 (90%) | 44/44 (100%) |
+| Unanswerable questions correctly refused | 8/8 | 8/8 | 7/8 |
+| **Later set:** correct against the reference | 2/9 (22%) | 6/9 (67%) | **8/9 (89%)** |
+| Faithfulness: claims supported by the sources* | 18/19 (95%) | 33/38 (87%) | 29/29 (100%) |
+| Faithfulness: answers with every claim supported* | 6/7 (86%) | 6/10 (60%) | 9/9 (100%) |
+| Unanswerable questions correctly refused | 4/4 | 3/4 | 4/4 |
 
-### Development questions: retrieval hit-rate
+How to read this table:
 
-44 answerable questions. *hit@k*: the correct section *of the correct Act* is in the top k.
+- **The version 2 scores are optimistic.** The later set was new to version 1, but version 2 was designed after
+  seeing failures on it. Version 2 has not been tested on unseen questions.
+- **\* Do not compare faithfulness across versions.** Version 1 was judged by `gpt-4o-mini`, version 2 by
+  `gpt-4.1-mini` with a stricter prompt. Correctness was judged by `gpt-4.1-mini` everywhere.
+- **The 100% is not believable.** The faithfulness judge catches only about half of real errors (next table).
+  Reading every answer by hand found two wrong ones that it passed, D04 and D08, and one that the correctness
+  judge marked too strictly, D07. That makes 40/44.
+- The one missed refusal (U04) says that the sources do not give the fee, but it is not flagged as a refusal.
+
+### Is the judge reliable?
+
+Faithful and unfaithful answers with known labels, and how many each judge got right:
+
+| Judge | Planted: faithful | Planted: unfaithful | Real: faithful | Real: unfaithful |
+|---|---|---|---|---|
+| `gpt-4o-mini`, version 1 prompt | 15/15 | 15/15 | not run | not run |
+| `gpt-4o-mini`, stricter prompt | not run | not run | 8/8 | 3/8 |
+| `gpt-4.1-mini`, stricter prompt (used for version 2) | not run | not run | 8/8 | 4/8 |
+
+*Planted* errors were written on purpose. *Real* ones are answers that this system gave.
+
+### Retrieval hit-rate
+
+44 answerable development questions. *hit@k*: the correct section *of the correct Act* is in the top k.
 *evidence@5*: the top 5 contain the exact supporting quotes, which is stricter. *rewrite*: the question is
-first rewritten into legal English by `gpt-4o-mini`. *whole sections*: search small chunks, return the
-full sections they came from.
+first rewritten into legal English. *whole sections*: search small chunks, return the full sections.
 
 | Setup | hit@1 | hit@3 | hit@5 | evidence@5 | mrr@10 |
 |---|---|---|---|---|---|
@@ -38,30 +63,13 @@ full sections they came from.
 | section + bm25 | 0.34 | 0.57 | 0.59 | 0.55 | 0.45 |
 | section + dense | 0.64 | 0.77 | 0.77 | 0.68 | 0.71 |
 | section + hybrid | 0.57 | 0.68 | 0.68 | 0.61 | 0.64 |
-| section + dense -> whole sections (default) | 0.64 | 0.80 | 0.82 | 0.73 | 0.72 |
-| section + dense + rewrite -> whole sections | **0.68** | 0.84 | 0.93 | **0.93** | **0.78** |
-| section + hybrid + rewrite -> whole sections | 0.64 | **0.86** | **0.95** | **0.93** | 0.76 |
+| version 1: section + dense -> whole sections | 0.64 | 0.80 | 0.82 | 0.73 | 0.72 |
+| version 1 + rewrite | 0.68 | 0.84 | 0.93 | 0.93 | 0.78 |
+| **version 2: planned searches -> whole sections** | **0.80** | **0.98** | **0.98** | **0.98** | **0.88** |
 
-All 18 setups, and a breakdown by question type: [results/retrieval.md](results/retrieval.md)
-
-### Development questions: answer quality
-
-All 52 questions, dense retrieval, top 5 whole sections. "Before" is the version before the three fixes
-described in the write-up.
-
-| Metric | Before | After | Before + rewrite | After + rewrite |
-|---|---|---|---|---|
-| Faithfulness: claims supported by the sources | 69/72 (96%) | 67/70 (96%) | 85/88 (97%) | 71/75 (95%) |
-| Faithfulness: answers with every claim supported | 31/34 (91%) | 33/36 (92%) | 38/40 (95%) | 37/41 (90%) |
-| Correct against the reference | 28/44 (64%) | 27/44 (61%) | 32/44 (73%) | **36/44 (82%)** |
-| Unanswerable questions correctly refused | 8/8 | 8/8 | 8/8 | 8/8 |
-| English questions answered in Hindi or Hinglish* | 19/34 | 8/35 | 23/37 | 8/37 |
-
-Faithfulness covers only the questions the system answered.
-\* Counted by reading the answers. The automatic check only sees Hindi *script*, so it reports 0 after the fix.
-
-Every answer, its claims and its verdicts are in [results/](results/), with the earlier run in
-[results/before_fixes/](results/before_fixes/).
+All setups, by question type: [development set](results/retrieval.md), [later set](results/heldout_retrieval.md).
+Every answer, claim and verdict is in [results/](results/). [results/before_fixes/](results/before_fixes/) holds
+the first run of version 1, marked by the old judge.
 
 ## Run it
 
@@ -77,36 +85,45 @@ Free, no API key (the first run downloads a small embedding model):
 
 ```
 pytest
-python -m eval.run_retrieval           # add --set heldout for the fresh questions
+python -m eval.run_retrieval             # add --set heldout for the later set
 python -m eval.run_answers --rescore     # rebuild the answer tables from the saved answers
-python -m raglab.answer --retrieve-only "Can I appeal a Lok Adalat award?"
+python -m raglab.ask --retrieve-only "Can I appeal a Lok Adalat award?"
 ```
 
 Uses the OpenAI API. Copy `.env.example` to `.env` and add your key first:
 
 ```
-python -m raglab.answer "Can I appeal a Lok Adalat award?"
-python -m eval.check_judge             # is the faithfulness judge itself reliable?
-python -m eval.run_answers             # faithfulness, correctness, refusals
-python -m eval.run_answers --rewrite   # same, with query rewriting (best results)
-python -m eval.run_answers --set heldout --rewrite   # fresh questions
+python -m raglab.ask "Can I appeal a Lok Adalat award?"
+python -m eval.run_answers                   # version 2: faithfulness, correctness, refusals
+python -m eval.run_answers --set heldout     # the later set
+python -m eval.run_answers --mode rewrite    # version 1 with rewriting; or --mode baseline
+python -m eval.check_judge --real            # how many real errors does the judge catch?
 ```
+
+**Spending is capped.** Every call goes through `raglab/llm.py`, which stops before the total could pass
+`BUDGET_USD` (0.38 US dollars, set in `raglab/config.py`) and never pays twice for an identical call.
+Building and testing version 2 cost about $0.31.
 
 ## How it works
 
 1. **Corpus** (`raglab/build_corpus.py`): national text of 26 Acts, 1,865 sections, one JSON file per Act.
 2. **Chunking** (`raglab/chunking.py`): fixed 1,000-character windows, or one chunk per section with
    the Act title and heading attached.
-3. **Retrieval** (`raglab/retrieval.py`): BM25, dense (`bge-small-en-v1.5`, runs locally), or both
-   combined with reciprocal rank fusion.
-4. **Rewriting** (`raglab/rewrite.py`, optional): turns the question into legal English before searching.
-   Rewrites are cached and committed.
-5. **Answering** (`raglab/answer.py`): `gpt-4o-mini` reads the 5 best whole sections, and must cite them
-   or say that they do not contain the answer.
-6. **Evaluation** (`eval/`):
+3. **Plan** (`raglab/pipeline.py`): `gpt-4o-mini` names the language and writes up to three searches in legal
+   English, each with the Act that probably applies. Plans are cached and committed.
+4. **Retrieve** (`raglab/retrieval.py`): each search uses BM25 and dense vectors (`bge-small-en-v1.5`, runs
+   locally), combined with reciprocal rank fusion. The searches take turns to fill six places, so that each part of
+   a question gets its section. The question as written is also searched, in case the planner chose the wrong Act.
+5. **Answer**: `gpt-4o-mini` reads the six whole sections, notes whether each Act covers the user's situation,
+   then answers with citations or refuses.
+6. **Gate**: `gpt-4.1-mini` sees only the cited sections and can stop the answer, for example when a rule about
+   builders is applied to a landlord. It cannot rewrite the answer.
+7. **Evaluation** (`eval/`):
    - *Faithfulness*: a judge splits each answer into claims and checks each one against the sources only.
    - *Correctness*: a separate judge compares the answer with a reference answer.
-   - *Judge check*: 15 correct answers and 15 deliberately corrupted ones test the faithfulness judge.
+   - *Judge check*: answers with known labels test the faithfulness judge.
+
+Version 1 is kept in `raglab/answer.py` and `raglab/rewrite.py` so that the comparison can be repeated.
 
 ## The questions
 
@@ -115,7 +132,8 @@ section has a near-identical rule, 6 needing two sections, 4 in Hindi or Hinglis
 corpus cannot answer. They were written before any retrieval result was seen, but the
 fixes were designed after seeing failures on them.
 
-**Fresh set:** 13 questions in `eval/heldout.jsonl`, supplied by the project author after the fixes.
+**Later set:** 13 questions in `eval/heldout.jsonl`, supplied by the project author and committed before
+version 1 was run on them. Version 2 was designed after that run, so they are no longer unseen.
 
 Every answerable question has a quote that a test checks word for word against the cited section.
 
@@ -124,7 +142,7 @@ Every answerable question has a quote that a test checks word for word against t
 - **Claude Code (Claude Opus 5.5)** wrote the code, the tests, the 52 development questions, all
   reference answers, and the first drafts of this README and the write-up. It also did the manual
   review of the answers that the write-up describes.
-- **gpt-4o-mini** rewrites questions, writes the answers and judges them when the evaluation runs.
+- **gpt-4o-mini** plans and answers questions when the system runs. **gpt-4.1-mini** is the gate and the judge.
 
 ## Data source
 

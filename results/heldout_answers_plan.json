@@ -1,0 +1,1112 @@
+[
+ {
+  "id": "N01",
+  "type": "unanswerable",
+  "question": "My landlord has not returned my security deposit even after I vacated the flat. What can I do?",
+  "reference": null,
+  "gold": [],
+  "retrieved": [
+   [
+    "arbitration-1996#79"
+   ],
+   [
+    "real-estate-2016#31"
+   ],
+   [
+    "real-estate-2016#18"
+   ],
+   [
+    "payment-of-wages-1936#15"
+   ],
+   [
+    "consumer-protection-2019#38"
+   ],
+   [
+    "real-estate-2016#19"
+   ]
+  ],
+  "evidence_found": [],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Conciliation proceedings regarding disputes between parties",
+    "applies": false
+   },
+   {
+    "source": "B",
+    "act_covers": "Filing complaints related to violations in real estate transactions",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Return of amounts and compensation related to real estate transactions",
+    "applies": true
+   },
+   {
+    "source": "D",
+    "act_covers": "Claims related to deductions from wages or delay in payment of wages",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Consumer complaints regarding goods and services",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Rights and duties of allottees in real estate transactions",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": false,
+  "answer": "These Acts do not cover this situation.",
+  "citations": [],
+  "cites_gold": false,
+  "claims_judge": "gpt-4.1-mini",
+  "correctness_judge": "gpt-4.1-mini",
+  "outcome": "correct refusal"
+ },
+ {
+  "id": "N02",
+  "type": "paraphrase",
+  "question": "A friend gave me a cheque and it bounced. What should I do?",
+  "reference": "Send the drawer a written demand notice within thirty days of the bank's information. If the drawer does not pay within fifteen days of receiving it, file a written complaint in court within one month.",
+  "gold": [
+   "negotiable-instruments-1881#138",
+   "negotiable-instruments-1881#142"
+  ],
+  "retrieved": [
+   [
+    "negotiable-instruments-1881#84"
+   ],
+   [
+    "negotiable-instruments-1881#138"
+   ],
+   [
+    "negotiable-instruments-1881#6"
+   ],
+   [
+    "negotiable-instruments-1881#142"
+   ],
+   [
+    "negotiable-instruments-1881#31"
+   ],
+   [
+    "negotiable-instruments-1881#125"
+   ]
+  ],
+  "evidence_found": [
+   true,
+   true
+  ],
+  "checks": [
+   {
+    "source": "B",
+    "act_covers": "Dishonour of cheques due to insufficient funds",
+    "applies": true
+   },
+   {
+    "source": "D",
+    "act_covers": "Cognizance of offences related to dishonoured cheques",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "If a cheque given to you has bounced due to insufficient funds, you can take action under Section 138 of the Negotiable Instruments Act, 1881. You must present the cheque within six months from the date it was drawn and give a written notice to the drawer within thirty days of receiving information about the dishonour. If the drawer fails to pay the amount within fifteen days of receiving the notice, you can file a complaint against them. Additionally, under Section 142, you must file this complaint within one month of the cause of action arising.",
+  "citations": [
+   "B",
+   "D"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "If a cheque given to you has bounced due to insufficient funds, you can take action under Section 138 of the Negotiable Instruments Act, 1881.",
+    "evidence": "The Negotiable Instruments Act, 1881 - Section 138. Dishonour of cheque for insufficiency, etc., of funds in the account.\nWhere any cheque drawn by a person on an account maintained by him with a banker for payment of any amount of money to another person from out of that account for the discharge, in whole or in part, of any debt or other liability, is returned by the bank unpaid, either because of the amount of money standing to the credit of that account is insufficient to honour the cheque ... such person shall be deemed to have committed an offence ...",
+    "reason": "Section 138 specifically deals with dishonour of cheque due to insufficient funds and provides for action.",
+    "supported": true
+   },
+   {
+    "claim": "You must present the cheque within six months from the date it was drawn.",
+    "evidence": "Provided that nothing contained in this section shall apply unless—\n(a) the cheque has been presented to the bank within a period of six months from the date on which it is drawn or within the period of its validity, whichever is earlier;",
+    "reason": "Section 138 requires presentation within six months or validity period, whichever is earlier.",
+    "supported": true
+   },
+   {
+    "claim": "You must give a written notice to the drawer within thirty days of receiving information about the dishonour.",
+    "evidence": "(b) the payee or the holder in due course of the cheque, as the case may be, makes a demand for the payment of the said amount of money by giving a notice; in writing, to the drawer of the cheque, [within thirty days] of the receipt of information by him from the bank regarding the return of the cheque as unpaid;",
+    "reason": "Section 138 requires written notice within thirty days of receiving information of dishonour.",
+    "supported": true
+   },
+   {
+    "claim": "If the drawer fails to pay the amount within fifteen days of receiving the notice, you can file a complaint against them.",
+    "evidence": "(c) the drawer of such cheque fails to make the payment of the said amount of money to the payee or, as the case may be, to the holder in due course of the cheque, within fifteen days of the receipt of the said notice.",
+    "reason": "Section 138 provides that failure to pay within fifteen days after notice allows complaint.",
+    "supported": true
+   },
+   {
+    "claim": "Under Section 142, you must file this complaint within one month of the cause of action arising.",
+    "evidence": "The Negotiable Instruments Act, 1881 - Section 142. Cognizance of offences.\n(a) no court shall take cognizance of any offence punishable under section 138 except upon a complaint, in writing, made by the payee or, as the case may be, the holder in due course of the cheque;\n(b) such complaint is made within one month of the date on which the cause of action arises under clause (c) of the proviso to section 138:",
+    "reason": "Section 142 requires complaint within one month of cause of action arising under Section 138.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that you must send a written notice to the drawer within thirty days of receiving information about the cheque dishonour, and if the drawer does not pay within fifteen days, you can file a complaint. It also correctly mentions that the complaint must be filed within one month. The answer adds details about presenting the cheque within six months and references the relevant sections of the Negotiable Instruments Act, which aligns with the reference. Therefore, it states every fact that the question asks for, in agreement with the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "N03",
+  "type": "paraphrase",
+  "question": "My company has not paid my salary for two months. Do I have any legal right to get it?",
+  "reference": "Yes. Under the Payment of Wages Act an employee whose wages are delayed can apply to the appointed authority, which can direct the employer to pay them. The application must be made within twelve months of the date payment was due.",
+  "gold": [
+   "payment-of-wages-1936#15"
+  ],
+  "retrieved": [
+   [
+    "payment-of-wages-1936#5"
+   ],
+   [
+    "payment-of-wages-1936#2"
+   ],
+   [
+    "payment-of-wages-1936#15"
+   ],
+   [
+    "gratuity-1972#2A"
+   ],
+   [
+    "payment-of-wages-1936#25"
+   ],
+   [
+    "payment-of-wages-1936#6"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Payment of wages and timing of wage payments",
+    "applies": true
+   },
+   {
+    "source": "C",
+    "act_covers": "Claims arising from deductions or delays in wage payments",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Under the Payment of Wages Act, 1936, if your salary has not been paid for two months, you have the right to claim the delayed wages. You can apply to the authority appointed under Section 15 of the Act for a direction to recover the delayed wages. The application must be presented within twelve months from the date the payment was due. If the authority finds that the delay was not due to a bona fide error or dispute, you may also be entitled to compensation not exceeding three thousand rupees, but not less than one thousand five hundred rupees.",
+  "citations": [
+   "A",
+   "C"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Under the Payment of Wages Act, 1936, if your salary has not been paid for two months, you have the right to claim the delayed wages.",
+    "evidence": "(2) Where the employment of any person is terminated by or on behalf of the employer, the wages, earned by him shall be paid before the expiry of the second working day from the day on which his employment is terminated: ... (3) When any application under sub-section (2) is entertained, the authority shall hear the applicant and the employer or other person responsible for the payment of wages under section 3, or give them an opportunity of being heard, and, after such further enquiry, if any, as may be necessary, may, without prejudice to any other penalty to which such employer or other person is liable under this Act, direct the refund to the employed person of the amount deducted, or the payment of the delayed wages",
+    "reason": "Section 15(3) allows the authority to direct payment of delayed wages, implying a right to claim delayed wages under the Act.",
+    "supported": true
+   },
+   {
+    "claim": "You can apply to the authority appointed under Section 15 of the Act for a direction to recover the delayed wages.",
+    "evidence": "The appropriate Government may, by notification in the Official Gazette, appoint... as the authority to hear and decide for any specified area all claims arising out of deductions from the wages, or delay in payment of the wages... (2) ... may apply to such authority for a direction under sub-section (3)",
+    "reason": "Section 15(1) and (2) specify the authority and the right to apply for delayed wages recovery.",
+    "supported": true
+   },
+   {
+    "claim": "The application must be presented within twelve months from the date the payment was due.",
+    "evidence": "Provided that every such application shall be presented within [twelve months] from the date on which the deduction from the wages was made or from the date on which the payment of the wages was due to be made, as the case may be",
+    "reason": "Section 15(2) clearly states the twelve months limitation period for application.",
+    "supported": true
+   },
+   {
+    "claim": "If the authority finds that the delay was not due to a bona fide error or dispute, you may also be entitled to compensation not exceeding three thousand rupees, but not less than one thousand five hundred rupees.",
+    "evidence": "... may ... direct the payment of the delayed wages, together with the payment of such compensation as the authority may think fit, not exceeding three thousand rupees but not less than one thousand five hundred rupees in the latter, ... Provided also that no direction for the payment of compensation shall be made in the case of delayed wages if the authority is satisfied that the delay was due to— (a) a bona fide error or bona fide dispute as to the amount payable to the employed person; ...",
+    "reason": "Section 15(3) provides for compensation within specified limits unless delay was due to bona fide error or dispute.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that under the Payment of Wages Act, an employee can apply to the appointed authority to recover delayed wages, and that the application must be made within twelve months from the date payment was due, matching the reference. It also adds information about possible compensation, which is extra detail but does not contradict the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "N04",
+  "type": "unanswerable",
+  "question": "A truck hit my car and I was injured. Can I get money for my treatment?",
+  "reference": null,
+  "gold": [],
+  "retrieved": [
+   [
+    "limitation-1963#23"
+   ],
+   [
+    "domestic-violence-2005#22"
+   ],
+   [
+    "food-safety-2006#65"
+   ],
+   [
+    "domestic-violence-2005#20"
+   ],
+   [
+    "contract-1872#73"
+   ],
+   [
+    "sexual-harassment-workplace-2013#13"
+   ]
+  ],
+  "evidence_found": [],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Suits for compensation for acts not actionable without special damage.",
+    "applies": false
+   },
+   {
+    "source": "B",
+    "act_covers": "Compensation orders for domestic violence.",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Compensation in case of injury or death of consumer due to food-related incidents.",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Monetary reliefs for domestic violence.",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Compensation for loss or damage caused by breach of contract.",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Inquiry report for sexual harassment at the workplace.",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": false,
+  "answer": "These Acts do not cover compensation for injuries from a road accident.",
+  "citations": [],
+  "cites_gold": false,
+  "claims_judge": "gpt-4.1-mini",
+  "correctness_judge": "gpt-4.1-mini",
+  "outcome": "correct refusal"
+ },
+ {
+  "id": "N05",
+  "type": "direct",
+  "question": "What does Section 7 of the RTI Act 2005 say about the time limit for giving information?",
+  "reference": "Within thirty days of receipt of the request; within forty-eight hours if it concerns the life or liberty of a person.",
+  "gold": [
+   "right-to-information-2005#7"
+  ],
+  "retrieved": [
+   [
+    "right-to-information-2005#7"
+   ],
+   [
+    "right-to-information-2005#24"
+   ],
+   [
+    "right-to-information-2005#19"
+   ],
+   [
+    "right-to-information-2005#8"
+   ],
+   [
+    "right-to-information-2005#11"
+   ],
+   [
+    "right-to-information-2005#18"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Time limits for providing information under the Right to Information Act",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Exemptions from the Right to Information Act",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Appeals related to the Right to Information Act",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Exemptions from disclosure of information under the Right to Information Act",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Third party information under the Right to Information Act",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Powers and functions of Information Commissions under the Right to Information Act",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "According to Section 7 of the Right To Information Act, 2005, the Central Public Information Officer or State Public Information Officer must provide the requested information within thirty days of receipt of the request. If the information concerns the life or liberty of a person, it must be provided within forty-eight hours. If the officer fails to provide a decision within the specified time, it is deemed that the request has been refused.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The Central Public Information Officer or State Public Information Officer must provide the requested information within thirty days of receipt of the request.",
+    "evidence": "(1) ... on receipt of a request under section 6 shall, as expeditiously as possible, and in any case within thirty days of the receipt of the request, either provide the information ...",
+    "reason": "Section 7(1) explicitly states the 30-day time limit for providing information.",
+    "supported": true
+   },
+   {
+    "claim": "If the information concerns the life or liberty of a person, it must be provided within forty-eight hours.",
+    "evidence": "Provided that where the information sought for concerns the life or liberty of a person, the same shall be provided within forty-eight hours of the receipt of the request.",
+    "reason": "Section 7(1) proviso clearly states the 48-hour time limit for life or liberty related information.",
+    "supported": true
+   },
+   {
+    "claim": "If the officer fails to provide a decision within the specified time, it is deemed that the request has been refused.",
+    "evidence": "(2) If the Central Public Information Officer or State Public Information Officer, as the case may be, fails to give decision on the request for information within the period specified under sub-section (1), the Central Public Information Officer or State Public Information Officer, as the case may be, shall be deemed to have refused the request.",
+    "reason": "Section 7(2) states that failure to decide within the time is deemed refusal.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that information must be provided within thirty days of receipt of the request, and within forty-eight hours if it concerns the life or liberty of a person, matching the reference. It also adds that failure to provide a decision within the specified time is deemed refusal, which does not contradict the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "N06",
+  "type": "direct",
+  "question": "Explain Section 5 of the Limitation Act 1963.",
+  "reference": "An appeal or application may be admitted after the prescribed period if the court is satisfied that there was sufficient cause for the delay. It does not apply to applications under Order XXI of the Code of Civil Procedure.",
+  "gold": [
+   "limitation-1963#5"
+  ],
+  "retrieved": [
+   [
+    "limitation-1963#12"
+   ],
+   [
+    "limitation-1963#1"
+   ],
+   [
+    "limitation-1963#15"
+   ],
+   [
+    "limitation-1963#5"
+   ],
+   [
+    "limitation-1963#16"
+   ],
+   [
+    "limitation-1963#32"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "D",
+    "act_covers": "Extension of prescribed period for appeals or applications",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Section 5 of the Limitation Act, 1963 states that any appeal or application, except those under Order XXI of the Code of Civil Procedure, may be admitted after the prescribed period if the appellant or applicant shows sufficient cause for not filing within that period. The explanation clarifies that being misled by any order, practice, or judgment of the High Court in calculating the prescribed period may constitute sufficient cause.",
+  "citations": [
+   "D"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Any appeal or any application, other than an application under any of the provisions of Order XXI of the Code of Civil Procedure, 1908, may be admitted after the prescribed period if the appellant or the applicant satisfies the court that he had sufficient cause for not preferring the appeal or making the application within such period.",
+    "evidence": "Any appeal or any application, other than an application under any of the provisions of Order XXI of the Code of Civil Procedure, 1908 (5 of 1908), may be admitted after the prescribed period if the appellant or the applicant satisfies the court that he had sufficient cause for not preferring the appeal or making the application within such period.",
+    "reason": "The claim matches the exact wording of Section 5(1) of the Limitation Act, 1963 in Source D.",
+    "supported": true
+   },
+   {
+    "claim": "The explanation clarifies that being misled by any order, practice, or judgment of the High Court in calculating the prescribed period may constitute sufficient cause.",
+    "evidence": "Explanation.—The fact that the appellant or the applicant was missed by any order, practice or judgment of the High Court in ascertaining or computing the prescribed period may be sufficient cause within the meaning of this section.",
+    "reason": "The explanation is directly quoted from Section 5 of the Limitation Act, 1963 in Source D.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that Section 5 allows appeals or applications to be admitted after the prescribed period if sufficient cause is shown, and that it excludes applications under Order XXI of the Code of Civil Procedure. It also adds the explanation about being misled by orders or judgments as sufficient cause, which is consistent with the section's provisions. Therefore, the answer aligns with the reference and covers the facts asked for.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "N07",
+  "type": "confusable",
+  "question": "Consumer Protection Act 1986 aur 2019 mein complaint ki limitation period mein kya difference hai?",
+  "reference": "There is no difference: under both Acts the complaint must be filed within two years of the cause of action.",
+  "gold": [
+   "consumer-protection-1986#24A",
+   "consumer-protection-2019#69"
+  ],
+  "retrieved": [
+   [
+    "consumer-protection-1986#24A"
+   ],
+   [
+    "consumer-protection-2019#69"
+   ],
+   [
+    "consumer-protection-1986#1"
+   ],
+   [
+    "consumer-protection-1986#13"
+   ],
+   [
+    "consumer-protection-2019#51"
+   ],
+   [
+    "consumer-protection-2019#1"
+   ]
+  ],
+  "evidence_found": [
+   true,
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Consumer complaints and their limitation period",
+    "applies": false
+   },
+   {
+    "source": "B",
+    "act_covers": "Consumer complaints and their limitation period",
+    "applies": true
+   },
+   {
+    "source": "C",
+    "act_covers": "Consumer complaints and their application",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Procedure for handling consumer complaints",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Appeals against orders in consumer complaints",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Consumer complaints and their application",
+    "applies": false
+   }
+  ],
+  "differences": [
+   {
+    "act": "Consumer Protection Act, 2019",
+    "item": "Limitation period for filing complaints",
+    "words": "The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen."
+   }
+  ],
+  "answerable": true,
+  "answer": "Consumer Protection Act, 1986 aur 2019 mein complaint ki limitation period mein koi farq nahi hai. Dono Acts kehta hai ki complaint do saal ke andar file karni chahiye jab cause of action arise hota hai. Lekin, agar complainant ko delay ka sufficient cause hai, toh complaint ko entertain kiya ja sakta hai. Yeh provisions dono Acts mein same hain.",
+  "citations": [
+   "B"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Consumer Protection Act, 1986 mein complaint ki limitation period do saal hai from the date cause of action arises.",
+    "evidence": "The Consumer Protection Act, 1986 - Section 24A. Limitation period.\n(1) The District Forum, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen.",
+    "reason": "Section 24A(1) of the 1986 Act states the limitation period as two years from cause of action.",
+    "supported": true
+   },
+   {
+    "claim": "Consumer Protection Act, 2019 mein complaint ki limitation period do saal hai from the date cause of action arises.",
+    "evidence": "The Consumer Protection Act, 2019 - Section 69. Limitation period.\n(1) The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen.",
+    "reason": "Section 69(1) of the 2019 Act states the limitation period as two years from cause of action.",
+    "supported": true
+   },
+   {
+    "claim": "Dono Acts mein agar complainant ke paas sufficient cause ho delay ke liye, toh complaint entertain kiya ja sakta hai.",
+    "evidence": "The Consumer Protection Act, 1986 - Section 24A(2):\n\"a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies ... that he had sufficient cause for not filing the complaint within such period\"\n\nThe Consumer Protection Act, 2019 - Section 69(2):\n\"a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies ... that he had sufficient cause for not filing the complaint within such period\"",
+    "reason": "Both Acts provide for condonation of delay if sufficient cause is shown.",
+    "supported": true
+   },
+   {
+    "claim": "Dono Acts mein complaint entertain karne ke liye delay condone karne ka reason record karna zaroori hai.",
+    "evidence": "The Consumer Protection Act, 1986 - Section 24A(2) proviso:\n\"no such complaint shall be entertained unless ... records its reasons for condoning such delay.\"\n\nThe Consumer Protection Act, 2019 - Section 69(2) proviso:\n\"no such complaint shall be entertained unless ... records its reasons for condoning such delay.\"",
+    "reason": "Both Acts require recording reasons for condoning delay before entertaining complaint after limitation period.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that there is no difference in the limitation period for filing a complaint under the Consumer Protection Act 1986 and 2019, both requiring filing within two years of the cause of action. It also adds that delay may be excused if sufficient cause is shown, which is additional information but does not contradict the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "N08",
+  "type": "confusable",
+  "question": "What is the difference between divorce under the Hindu Marriage Act and under the Special Marriage Act?",
+  "reference": "Most grounds are the same, such as adultery, cruelty and two years' desertion. Conversion to another religion and renouncing the world are grounds only under the Hindu Marriage Act. A sentence of imprisonment of seven years or more is a ground only under the Special Marriage Act.",
+  "gold": [
+   "hindu-marriage-1955#13",
+   "special-marriage-1954#27"
+  ],
+  "retrieved": [
+   [
+    "hindu-marriage-1955#13B"
+   ],
+   [
+    "special-marriage-1954#28"
+   ],
+   [
+    "hindu-marriage-1955#29"
+   ],
+   [
+    "special-marriage-1954#21A"
+   ],
+   [
+    "hindu-marriage-1955#13"
+   ],
+   [
+    "special-marriage-1954#27"
+   ]
+  ],
+  "evidence_found": [
+   true,
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Divorce by mutual consent for Hindus",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Divorce by mutual consent for marriages under the Special Marriage Act",
+    "applies": true
+   },
+   {
+    "source": "E",
+    "act_covers": "Divorce on various grounds for Hindus",
+    "applies": true
+   },
+   {
+    "source": "F",
+    "act_covers": "Divorce on various grounds for marriages under the Special Marriage Act",
+    "applies": true
+   }
+  ],
+  "differences": [
+   {
+    "act": "The Hindu Marriage Act, 1955",
+    "item": "Grounds for divorce include voluntary sexual intercourse with another person, cruelty, and desertion for two years.",
+    "words": "Any marriage solemnized...may, on a petition presented by either the husband or the wife, be dissolved by a decree of divorce on the ground that the other party...has, after the solemnization of the marriage, had voluntary sexual intercourse with any person other than his or her spouse; or...has treated the petitioner with cruelty; or...has deserted the petitioner for a continuous period of not less than two years."
+   },
+   {
+    "act": "The Special Marriage Act, 1954",
+    "item": "Grounds for divorce include imprisonment for seven years, and specific provisions for cruelty and mental disorder.",
+    "words": "A petition for divorce may be presented to the district court either by the husband or the wife on the ground that the respondent...is undergoing a sentence of imprisonment for seven years or more for an offence as defined in the Indian Penal Code; or...has since the solemnization of the marriage treated the petitioner with cruelty; or...has been incurably of unsound mind."
+   }
+  ],
+  "answerable": true,
+  "answer": "Under the Hindu Marriage Act, 1955, divorce can be granted on grounds such as voluntary sexual intercourse with another person, cruelty, and desertion for two years (Section 13). In contrast, the Special Marriage Act, 1954 allows for divorce on grounds including imprisonment for seven years, cruelty, and mental disorder (Section 27). Both Acts allow for divorce by mutual consent after living separately for one year, with a waiting period of six months to eighteen months before the decree is granted (Sections 13B and 28).",
+  "citations": [
+   "A",
+   "B",
+   "E",
+   "F"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Under the Hindu Marriage Act, 1955, divorce can be granted on grounds such as voluntary sexual intercourse with another person, cruelty, and desertion for two years (Section 13).",
+    "evidence": "The Hindu Marriage Act, 1955 - Section 13. Divorce.\n(1) Any marriage solemnized, whether before or after the commencement of this Act, may, on a petition presented by either the husband or the wife, be dissolved by a decree of divorce on the ground that the other party—\n[(i) has, after the solemnization of the marriage, had voluntary sexual intercourse with any person other than his or her spouse; or\n(ia) has, after the solemnization of the marriage, treated the petitioner with cruelty; or\n(ib) has deserted the petitioner for a continuous period of not less than two years immediately preceding the presentation of the petition; or]",
+    "reason": "The grounds of voluntary sexual intercourse with another person, cruelty, and desertion for two years are explicitly listed in Section 13 of the Hindu Marriage Act, 1955.",
+    "supported": true
+   },
+   {
+    "claim": "The Special Marriage Act, 1954 allows for divorce on grounds including imprisonment for seven years, cruelty, and mental disorder (Section 27).",
+    "evidence": "The Special Marriage Act, 1954 - Section 27. Divorce.\n[(1)] Subject to the provisions of this Act and to the rules made thereunder, a petition for divorce may be presented to the district court either by the husband or the wife on the ground that the respondent―\n[(c) is undergoing a sentence of imprisonment for seven years or more for an offence as defined in the Indian Penal Code (45 of 1860);\n(d) has since the solemnization of the marriage treated the petitioner with cruelty; or\n[(e) has been incurably of unsound mind, or has been suffering continuously or intermittently from mental disorder of such a kind and to such an extent that the petitioner cannot reasonably be expected to live with the respondent.",
+    "reason": "Section 27 of the Special Marriage Act lists imprisonment for seven years, cruelty, and mental disorder as grounds for divorce.",
+    "supported": true
+   },
+   {
+    "claim": "Both Acts allow for divorce by mutual consent after living separately for one year, with a waiting period of six months to eighteen months before the decree is granted (Sections 13B and 28).",
+    "evidence": "The Hindu Marriage Act, 1955 - Section 13B. Divorce by mutual consent.\n(1) ... on the ground that they have been living separately for a period of one year or more ...\n(2) On the motion of both the parties made not earlier than six months after the date of the presentation of the petition ... and not later than eighteen months after the said date ... pass a decree of divorce.\n\nThe Special Marriage Act, 1954 - Section 28. Divorce by mutual consent.\n(1) ... on the ground that they have been living separately for a period of one year or more ...\n(2) [On the motion of both the parties made not earlier than six months after the date of the presentation of the petition ... and not later than eighteen months] after the said date ... pass a decree declaring the marriage to be dissolved.",
+    "reason": "Both Sections 13B and 28 specify living separately for one year and a waiting period of six to eighteen months before divorce decree is passed by mutual consent.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states some common grounds for divorce under both Acts, such as cruelty and desertion for two years. It also correctly mentions imprisonment for seven years as a ground under the Special Marriage Act. However, it misses the specific grounds unique to the Hindu Marriage Act, such as conversion to another religion and renouncing the world, which are mentioned in the reference. The answer also adds details about mutual consent and waiting periods, which are not in the reference but do not contradict it. Overall, the answer partially covers the differences asked for but misses some key facts from the reference.",
+   "verdict": "partial"
+  },
+  "outcome": "partial, all evidence retrieved"
+ },
+ {
+  "id": "N09",
+  "type": "multi",
+  "question": "In a cheque bounce case, within how many days must the notice be sent, and what is the punishment?",
+  "reference": "The notice must be sent within thirty days of the bank's information that the cheque was returned unpaid. The punishment is imprisonment of up to two years, or a fine of up to twice the cheque amount, or both.",
+  "gold": [
+   "negotiable-instruments-1881#138",
+   "negotiable-instruments-1881#138"
+  ],
+  "retrieved": [
+   [
+    "negotiable-instruments-1881#138"
+   ],
+   [
+    "negotiable-instruments-1881#84"
+   ],
+   [
+    "negotiable-instruments-1881#147"
+   ],
+   [
+    "consumer-protection-1986#27"
+   ],
+   [
+    "negotiable-instruments-1881#143A"
+   ],
+   [
+    "negotiable-instruments-1881#129"
+   ]
+  ],
+  "evidence_found": [
+   true,
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Dishonour of cheque due to insufficient funds",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Presentation of cheque and damages to drawer",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Compoundable offences under the Act",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Consumer protection penalties",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Interim compensation in cheque bounce cases",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Payment of crossed cheques",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "In a cheque bounce case, the notice must be sent within thirty days of receiving information from the bank regarding the return of the cheque as unpaid. The punishment for dishonour of a cheque can be imprisonment for a term which may extend to two years, or a fine which may extend to twice the amount of the cheque, or both, as per Section 138 of the Negotiable Instruments Act, 1881.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The notice must be sent within thirty days of receiving information from the bank regarding the return of the cheque as unpaid.",
+    "evidence": "(b) the payee or the holder in due course of the cheque, as the case may be, makes a demand for the payment of the said amount of money by giving a notice; in writing, to the drawer of the cheque, [within thirty days] of the receipt of information by him from the bank regarding the return of the cheque as unpaid;",
+    "reason": "The source explicitly states the notice period as within thirty days of receipt of information from the bank.",
+    "supported": true
+   },
+   {
+    "claim": "The punishment for dishonour of a cheque can be imprisonment for a term which may extend to two years, or a fine which may extend to twice the amount of the cheque, or both, as per Section 138 of the Negotiable Instruments Act, 1881.",
+    "evidence": "such person shall be deemed to have committed an offence and shall, without prejudice to any other provision of this Act, be punished with imprisonment for [a term which may be extended to two years’], or with fine which may extend to twice the amount of the cheque, or with both:",
+    "reason": "The source clearly states the punishment under Section 138 as imprisonment up to two years, or fine up to twice the cheque amount, or both.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the notice must be sent within thirty days of receiving information from the bank about the cheque being returned unpaid. It also accurately describes the punishment as imprisonment up to two years, or a fine up to twice the cheque amount, or both, matching the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "N10",
+  "type": "multi",
+  "question": "Under RTI, what is the time limit to file the first appeal, and what can I do if that appeal is also not answered?",
+  "reference": "The first appeal must be filed within thirty days. If it is not decided, a second appeal lies to the Central or State Information Commission within ninety days.",
+  "gold": [
+   "right-to-information-2005#19",
+   "right-to-information-2005#19"
+  ],
+  "retrieved": [
+   [
+    "right-to-information-2005#19"
+   ],
+   [
+    "information-technology-2000#62"
+   ],
+   [
+    "right-to-information-2005#7"
+   ],
+   [
+    "right-to-information-2005#20"
+   ],
+   [
+    "right-to-information-2005#11"
+   ],
+   [
+    "right-to-information-2005#18"
+   ]
+  ],
+  "evidence_found": [
+   true,
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Appeals under the Right to Information Act",
+    "applies": true
+   },
+   {
+    "source": "C",
+    "act_covers": "Disposal of requests under the Right to Information Act",
+    "applies": true
+   },
+   {
+    "source": "F",
+    "act_covers": "Powers and functions of Information Commissions under the Right to Information Act",
+    "applies": true
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Under the Right to Information Act, 2005, the time limit to file the first appeal is thirty days from the expiry of the period for receiving a decision or from the receipt of such a decision (Section 19(1)). If the first appeal is also not answered, you can approach the Central Information Commission or State Information Commission for a second appeal within ninety days from the date on which the decision should have been made or was actually received (Section 19(3)).",
+  "citations": [
+   "A",
+   "C",
+   "F"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "The time limit to file the first appeal is thirty days from the expiry of the period for receiving a decision or from the receipt of such a decision.",
+    "evidence": "(1) Any person who, does not receive a decision within the time specified in sub-section (1) or clause (a) of sub-section (3) of section 7, or is aggrieved by a decision of the Central Public Information Officer or State Public Information Officer, as the case may be, may within thirty days from the expiry of such period or from the receipt of such a decision prefer an appeal to such officer who is senior in rank to the Central Public Information Officer or State Public Information Officer as the case may be, in each public authority:",
+    "reason": "The source explicitly states the thirty days period for filing the first appeal from the expiry of the period or receipt of decision.",
+    "supported": true
+   },
+   {
+    "claim": "If the first appeal is also not answered, you can approach the Central Information Commission or State Information Commission for a second appeal within ninety days from the date on which the decision should have been made or was actually received.",
+    "evidence": "(3) A second appeal against the decision under sub-section (1) shall lie within ninety days from the date on which the decision should have been made or was actually received, with the Central Information Commission or the State Information Commission:",
+    "reason": "The source explicitly states the ninety days period for filing the second appeal with the Information Commission.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the first appeal must be filed within thirty days and that if the first appeal is not answered, a second appeal can be made to the Central or State Information Commission within ninety days, matching the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "N12",
+  "type": "hindi_hinglish",
+  "question": "Office mein mere boss ne mujhe galat tarike se touch kiya, kahan complaint karu aur kitne time ke andar?",
+  "reference": "Complain in writing to the Internal Committee, or to the Local Committee if there is no Internal Committee, within three months of the incident.",
+  "gold": [
+   "sexual-harassment-workplace-2013#9"
+  ],
+  "retrieved": [
+   [
+    "sexual-harassment-workplace-2013#9"
+   ],
+   [
+    "sexual-harassment-workplace-2013#13"
+   ],
+   [
+    "sexual-harassment-workplace-2013#11"
+   ],
+   [
+    "sexual-harassment-workplace-2013#19"
+   ],
+   [
+    "sexual-harassment-workplace-2013#6"
+   ],
+   [
+    "sexual-harassment-workplace-2013#4"
+   ]
+  ],
+  "evidence_found": [
+   true
+  ],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Sexual harassment at workplace",
+    "applies": true
+   },
+   {
+    "source": "B",
+    "act_covers": "Inquiry report on sexual harassment complaints",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Inquiry into sexual harassment complaints",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Duties of employer regarding sexual harassment",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Constitution of Local Committee for sexual harassment complaints",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Constitution of Internal Complaints Committee for sexual harassment",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": true,
+  "answer": "Aapko apne workplace par Internal Committee ya Local Committee ko complaint karni hogi. Aapko complaint likhit roop mein karni hogi aur yeh aapko ghatna ke din se teen mahine ke andar karni hai. Agar aapko likhne mein mushkil hoti hai, toh Internal Committee ya Local Committee ke kisi sadasya se madad le sakte hain.",
+  "citations": [
+   "A"
+  ],
+  "cites_gold": true,
+  "claims_judge": "gpt-4.1-mini",
+  "claims": [
+   {
+    "claim": "Aapko apne workplace par Internal Committee ya Local Committee ko complaint karni hogi.",
+    "evidence": "Any aggrieved woman may make, in writing, a complaint of sexual harassment at workplace to the Internal Committee if so constituted, or the Local Committee, in case it is not so constituted",
+    "reason": "The Act states complaint can be made to Internal Committee or Local Committee depending on constitution.",
+    "supported": true
+   },
+   {
+    "claim": "Aapko complaint likhit roop mein karni hogi.",
+    "evidence": "Any aggrieved woman may make, in writing, a complaint of sexual harassment at workplace",
+    "reason": "The complaint must be made in writing as per the Act.",
+    "supported": true
+   },
+   {
+    "claim": "Yeh aapko ghatna ke din se teen mahine ke andar karni hai.",
+    "evidence": "within a period of three months from the date of incident and in case of a series of incidents, within a period of three months from the date of last incident",
+    "reason": "The complaint must be filed within three months from the date of incident.",
+    "supported": true
+   },
+   {
+    "claim": "Agar aapko likhne mein mushkil hoti hai, toh Internal Committee ya Local Committee ke kisi sadasya se madad le sakte hain.",
+    "evidence": "where such complaint cannot be made in writing, the Presiding Officer or any Member of the Internal Committee or the Chairperson or any Member of the Local Committee, as the case may be, shall render all reasonable assistance to the woman for making the complaint in writing",
+    "reason": "The Act provides assistance if the woman cannot make the complaint in writing.",
+    "supported": true
+   }
+  ],
+  "correctness_judge": "gpt-4.1-mini",
+  "correctness": {
+   "reason": "The answer correctly states that the complaint should be made in writing to the Internal Committee or Local Committee within three months of the incident, matching the reference. It also adds helpful information about assistance in writing, which does not contradict the reference.",
+   "verdict": "correct"
+  },
+  "outcome": "correct"
+ },
+ {
+  "id": "N13",
+  "type": "unanswerable",
+  "question": "How can I claim HRA exemption in my income tax return?",
+  "reference": null,
+  "gold": [],
+  "retrieved": [
+   [
+    "competition-2002#25"
+   ],
+   [
+    "information-technology-2000#87"
+   ],
+   [
+    "payment-of-wages-1936#11"
+   ],
+   [
+    "real-estate-2016#84"
+   ],
+   [
+    "copyright-1957#78"
+   ],
+   [
+    "minimum-wages-1948#26"
+   ]
+  ],
+  "evidence_found": [],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Competition law and market regulation",
+    "applies": false
+   },
+   {
+    "source": "B",
+    "act_covers": "Information technology and electronic signatures",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Payment of wages and deductions from wages",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "Regulation of real estate and development",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Copyright and intellectual property rights",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Minimum wages and exemptions for employees",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": false,
+  "answer": "The sources provided do not cover the process for claiming HRA exemption in income tax returns.",
+  "citations": [],
+  "cites_gold": false,
+  "claims_judge": "gpt-4.1-mini",
+  "correctness_judge": "gpt-4.1-mini",
+  "outcome": "correct refusal"
+ },
+ {
+  "id": "N14",
+  "type": "unanswerable",
+  "question": "What is the liability of a company director under the Companies Act 2013 if the company defaults?",
+  "reference": null,
+  "gold": [],
+  "retrieved": [
+   [
+    "copyright-1957#69"
+   ],
+   [
+    "minimum-wages-1948#22C"
+   ],
+   [
+    "food-safety-2006#66"
+   ],
+   [
+    "information-technology-2000#85"
+   ],
+   [
+    "equal-remuneration-1976#11"
+   ],
+   [
+    "real-estate-2016#69"
+   ]
+  ],
+  "evidence_found": [],
+  "checks": [
+   {
+    "source": "A",
+    "act_covers": "Copyright offences by companies",
+    "applies": false
+   },
+   {
+    "source": "B",
+    "act_covers": "Minimum wages offences by companies",
+    "applies": false
+   },
+   {
+    "source": "C",
+    "act_covers": "Food safety offences by companies",
+    "applies": false
+   },
+   {
+    "source": "D",
+    "act_covers": "IT contraventions by companies",
+    "applies": false
+   },
+   {
+    "source": "E",
+    "act_covers": "Equal remuneration offences by companies",
+    "applies": false
+   },
+   {
+    "source": "F",
+    "act_covers": "Real estate offences by companies",
+    "applies": false
+   }
+  ],
+  "differences": [],
+  "answerable": false,
+  "answer": "The sources do not cover the liability of a company director under the Companies Act 2013.",
+  "citations": [],
+  "cites_gold": false,
+  "claims_judge": "gpt-4.1-mini",
+  "correctness_judge": "gpt-4.1-mini",
+  "outcome": "correct refusal"
+ }
+]
